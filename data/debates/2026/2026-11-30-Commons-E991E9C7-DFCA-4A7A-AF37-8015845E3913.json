@@ -1,0 +1,1221 @@
+{
+ "ext_id": "E991E9C7-DFCA-4A7A-AF37-8015845E3913",
+ "date": "2026-11-30",
+ "house": "Commons",
+ "section": "Debate",
+ "title": "Curriculum and Assessment Reform",
+ "parents": [
+  "Commons Chamber"
+ ],
+ "location": "Commons Chamber",
+ "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform",
+ "subtitles": [],
+ "speakers": [
+  {
+   "name": "Chair",
+   "role": "Chair",
+   "member_id": 467
+  },
+  {
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education",
+   "member_id": 4263
+  },
+  {
+   "name": "Laura Trott",
+   "party": "Con",
+   "seat": "Sevenoaks",
+   "member_id": 4780
+  },
+  {
+   "name": "Patrick Spencer",
+   "party": "Con",
+   "seat": "Central Suffolk and North Ipswich",
+   "member_id": 5303
+  },
+  {
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood",
+   "member_id": 4510
+  },
+  {
+   "name": "Munira Wilson",
+   "party": "LD",
+   "seat": "Twickenham",
+   "member_id": 4776
+  },
+  {
+   "name": "Sureena Brackenridge",
+   "party": "Lab",
+   "seat": "Wolverhampton North East",
+   "member_id": 5152
+  },
+  {
+   "name": "Sir Desmond Swayne",
+   "party": "Con",
+   "seat": "New Forest West",
+   "member_id": 55
+  },
+  {
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen",
+   "member_id": 5270
+  },
+  {
+   "name": "Sir Roger Gale",
+   "party": "Con",
+   "seat": "Herne Bay and Sandwich",
+   "member_id": 87
+  },
+  {
+   "name": "Jodie Gosling",
+   "party": "Lab",
+   "seat": "Nuneaton",
+   "member_id": 5036
+  },
+  {
+   "name": "Greg Smith",
+   "party": "Con",
+   "seat": "Mid Buckinghamshire",
+   "member_id": 4778
+  },
+  {
+   "name": "Leigh Ingham",
+   "party": "Lab",
+   "seat": "Stafford",
+   "member_id": 5290
+  },
+  {
+   "name": "Tim Farron",
+   "party": "LD",
+   "seat": "Westmorland and Lonsdale",
+   "member_id": 1591
+  },
+  {
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell",
+   "member_id": 5165
+  },
+  {
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness",
+   "member_id": 1482
+  },
+  {
+   "name": "Jon Trickett",
+   "party": "Lab",
+   "seat": "Normanton and Hemsworth",
+   "member_id": 410
+  },
+  {
+   "name": "Olly Glover",
+   "party": "LD",
+   "seat": "Didcot and Wantage",
+   "member_id": 5318
+  },
+  {
+   "name": "Gareth Snell",
+   "party": "Lab/Co-op",
+   "seat": "Stoke-on-Trent Central",
+   "member_id": 4595
+  },
+  {
+   "name": "Dr Ellie Chowns",
+   "party": "Green",
+   "seat": "North Herefordshire",
+   "member_id": 5249
+  },
+  {
+   "name": "Janet Daby",
+   "party": "Lab",
+   "seat": "Lewisham East",
+   "member_id": 4698
+  },
+  {
+   "name": "Sir Julian Lewis",
+   "party": "Con",
+   "seat": "New Forest East",
+   "member_id": 54
+  },
+  {
+   "name": "Callum Anderson",
+   "party": "Lab",
+   "seat": "Buckingham and Bletchley",
+   "member_id": 5193
+  },
+  {
+   "name": "Danny Kruger",
+   "party": "Reform",
+   "seat": "East Wiltshire",
+   "member_id": 4858
+  },
+  {
+   "name": "Dr Marie Tidball",
+   "party": "Lab",
+   "seat": "Penistone and Stocksbridge",
+   "member_id": 5098
+  },
+  {
+   "name": "Sir Ashley Fox",
+   "party": "Con",
+   "seat": "Bridgwater",
+   "member_id": 5101
+  },
+  {
+   "name": "Ms Julie Minns",
+   "party": "Lab",
+   "seat": "Carlisle",
+   "member_id": 5094
+  },
+  {
+   "name": "Vikki Slade",
+   "party": "LD",
+   "seat": "Mid Dorset and North Poole",
+   "member_id": 5327
+  },
+  {
+   "name": "Matt Rodda",
+   "party": "Lab",
+   "seat": "Reading Central",
+   "member_id": 4654
+  },
+  {
+   "name": "Ayoub Khan",
+   "party": "Ind",
+   "seat": "Birmingham Perry Barr",
+   "member_id": 5357
+  },
+  {
+   "name": "Chris Vince",
+   "party": "Lab/Co-op",
+   "seat": "Harlow",
+   "member_id": 5237
+  },
+  {
+   "name": "Mr Joshua Reynolds",
+   "party": "LD",
+   "seat": "Maidenhead",
+   "member_id": 5343
+  },
+  {
+   "name": "Josh Fenton-Glynn",
+   "party": "Lab",
+   "seat": "Calder Valley",
+   "member_id": 5295
+  },
+  {
+   "name": "Jim Shannon",
+   "party": "DUP",
+   "seat": "Strangford",
+   "member_id": 4131
+  },
+  {
+   "name": "Samantha Dixon",
+   "party": "Lab",
+   "seat": "Chester North and Neston",
+   "member_id": 4976
+  },
+  {
+   "name": "Alex Mayer",
+   "party": "Lab",
+   "seat": "Dunstable and Leighton Buzzard",
+   "member_id": 5141
+  },
+  {
+   "name": "Natasha Irons",
+   "party": "Lab",
+   "seat": "Croydon East",
+   "member_id": 5119
+  },
+  {
+   "name": "Dave Robertson",
+   "party": "Lab",
+   "seat": "Lichfield",
+   "member_id": 5126
+  },
+  {
+   "name": "Sonia Kumar",
+   "party": "Lab",
+   "seat": "Dudley",
+   "member_id": 5274
+  },
+  {
+   "name": "Tom Hayes",
+   "party": "Lab",
+   "seat": "Bournemouth East",
+   "member_id": 5210
+  },
+  {
+   "name": "Dr Lauren Sullivan",
+   "party": "Lab",
+   "seat": "Gravesham",
+   "member_id": 5269
+  },
+  {
+   "name": "Dr Peter Prinsley",
+   "party": "Lab",
+   "seat": "Bury St Edmunds and Stowmarket",
+   "member_id": 5163
+  },
+  {
+   "name": "Claire Hazelgrove",
+   "party": "Lab",
+   "seat": "Filton and Bradley Stoke",
+   "member_id": 5306
+  },
+  {
+   "name": "Steve Race",
+   "party": "Lab",
+   "seat": "Exeter",
+   "member_id": 5064
+  },
+  {
+   "name": "Laura Kyrke-Smith",
+   "party": "Lab",
+   "seat": "Aylesbury",
+   "member_id": 5341
+  },
+  {
+   "name": "Amanda Martin",
+   "party": "Lab",
+   "seat": "Portsmouth North",
+   "member_id": 5294
+  },
+  {
+   "name": "Josh Newbury",
+   "party": "Lab",
+   "seat": "Cannock Chase",
+   "member_id": 5034
+  },
+  {
+   "name": "Jonathan Davies",
+   "party": "Lab",
+   "seat": "Mid Derbyshire",
+   "member_id": 5256
+  },
+  {
+   "name": "Anna Dixon",
+   "party": "Lab",
+   "seat": "Shipley",
+   "member_id": 5281
+  },
+  {
+   "name": "David Williams",
+   "party": "Lab",
+   "seat": "Stoke-on-Trent North",
+   "member_id": 5151
+  }
+ ],
+ "contributions": [
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Before we come to the statement from the Education Secretary, I have to say how disappointing it is that she has seen fit to trail so much of today’s announcement in the media this morning, on Sunday, on Saturday and even on Friday, before coming to the House. We worked together when she was Leader of the House, and we shared our frustration on this issue and called it out. Let us do as we say. I expect better. She should treat Members on both sides of the House with the respect that they deserve. They were elected to hear this first, not to read it in the Daily Mail or The Daily Telegraph or to hear it from Laura Kuenssberg—you name it; everybody seemed to get it first. Maybe we can all learn from this. That goes for Members across the Benches and those in other Departments.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "The Secretary of State for Education (Lucy Powell)",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "May I first apologise to you, Mr Speaker? You know how much I respect you and this House. I reassure you and Members that the documents are being published in the House in full today, and there is plenty more detail for people to look at. With permission, Mr Speaker, I will make a statement on the national curriculum and assessment reform. The world has moved on since the last major reform of the national curriculum, but what we teach our children has not. In this fast-changing world, technology continues to alter how we live and work. The economy is different, society is different and childhood is different. Our job is to prepare young people not for some bygone past, but for the future that they will inherit. We have a once-in-a-generation opportunity to modernise the curriculum so that every young person leaves school with the knowledge, skills and know-how that they need to navigate the future, becoming resilient adults, responsible citizens and adaptable lifelong learners. We want to make school unmissable. Thirteen years ago, when the curriculum was last updated, the then Secretary of State for Education made the case at this Dispatch Box: “As other nations modernise their ec",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Order. It seems to be a bad day. We have got to stick to the timings. If it is 10 minutes, that means 10 minutes. I do not want to pull up Secretaries of State or Ministers, but I will from now on. We have got to stick to the rules. They are not my rules; they are the ministerial rules, so please, let us stick to them. I call the shadow Secretary of State.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Laura Trott (Sevenoaks) (Con)",
+   "member_id": 4780,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for advance sight of her statement. Between 2000 and 2009, England’s ranking in education league tables plummeted, and academic standards in our schools declined. What was happening in our schools at that time? Oracy was assessed as part of GCSEs, with rampant grade inflation for that part of the exam. Children from deprived backgrounds were pushed down non-academic routes with vocational GCSEs or equivalent, and they were left behind, and Labour cut back content in favour of generic skills. Sound familiar? It should, because we are back to the future today, with failed approaches that only hit school standards, especially for those children from deprived backgrounds. After 2010, school standards in England rose not by accident, but because we followed what worked: a knowledge-rich curriculum, with a belief that every child is capable of mastering an academic core. It was the opposite of the approach taken in Scotland and Wales. Why do the Government think that we need to change? The Education Secretary has put forward two spurious grounds for it. The first is that we need children to engage more in the curriculum, presumably in an effort to address a",
+   "name": "Laura Trott",
+   "party": "Con",
+   "seat": "Sevenoaks"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Oh dear. That response just showed how much the Conservative party is stuck in the past, while we face the future. I do not need to look at the records of Scotland and Wales—we are absolutely not going down that road—because I can look at the record that the right hon. Lady’s Government left behind: the record of children also being left behind. The right hon. Lady talked about attendance. What about the 1.5 million children who, at the time of the general election, were persistently absent from school, not enrolled, not engaged and not doing the work? That is the Conservatives’ record, and that is a record of their policies. What about the 1 million children not in education, training or employment? Every single one of them was educated under the Conservative party. The right hon. Lady talked about disadvantaged children. Well, I am sorry, but I will not take any lectures from her on disadvantaged children when we see the disadvantage gap—stubborn under the Conservative Government—widening. [Interruption.] The hon. Member for Central Suffolk and North Ipswich (Patrick Spencer) is accusing me of lying, which I am not sure is—",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Order. We do not do that. We do not call another Member a liar. I expect the hon. Gentleman to stand up now and withdraw that immediately.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Patrick Spencer (Central Suffolk and North Ipswich) (Con)",
+   "member_id": 5303,
+   "type": "Contribution",
+   "text": "Withdrawn.",
+   "name": "Patrick Spencer",
+   "party": "Con",
+   "seat": "Central Suffolk and North Ipswich"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The hon. Gentleman accuses me of misleading the House. I know that the Conservatives do not want to accept all of their record—they just want to accept some of it—but they have to accept all of it, and they let a whole generation down after covid. They could have helped that generation to catch up, but they did not. They threw the covid catch-up plan in the bin, and we are having to deal with the legacy of that now. The right hon. Lady talked about oracy. I have had extensive conversations about that with Ofqual, which is very keen and very determined to ensure that assessment of oracy can be robust and will be rigorous. That is why we are going down that road, and that is what Ofqual’s job is. The right hon. Lady might want to direct Ofqual while she is sitting there, but I do not want to do that. We deal with this very ably in respect of modern foreign languages, something that the Conservatives used to trumpet. The right hon. Lady talked about taking an ideological approach to the curriculum. This is a new curriculum that has been developed through extensive conversations with the experts, with the sector and with everybody else. Might I remind the right hon. Lady of the last cu",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "I call the Chair of the Education Committee.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Helen Hayes (Dulwich and West Norwood) (Lab)",
+   "member_id": 4510,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for her statement. I welcome the reforms that she has announced today, and I am pleased to see a number of the Education Committee’s evidence-based recommendations reflected in them, including the focus on oracy and reading for pleasure; reducing the exam burden at GCSE level, which exam boards told the Committee could be done without affecting the integrity of qualifications; and putting technical and vocational routes on an equal footing with academic routes. My Committee looks forward to scrutinising the detail of the reforms in the coming weeks. The education sector is struggling with the sheer quantum of reform that it is being asked to implement at the moment—we are hearing that loud and clear from school leaders, teachers and support staff. How will the Education Secretary make sure that the sector is properly resourced to deliver these very important reforms?",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend and the Education Committee for the great work that they have done in looking in detail at some of these issues, especially reading for pleasure and oracy. We have taken on board all the Committee’s reports in designing the curriculum. She is right to ask about change and resources. Most teachers and headteachers really welcome a lot of the changes that we are making, which will allow for deeper, more secure teaching and learning, and will give them the guidance they need. At the same time, people always worry about change, which is why we are taking our time. The new national curriculum will not be coming in till 2028, and we will work with the sector over the coming months to make sure that the implementation can go smoothly.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "I call the Liberal Democrat spokesperson.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Munira Wilson (Twickenham) (LD)",
+   "member_id": 4776,
+   "type": "Contribution",
+   "text": "England’s world-class school system, which we Liberal Democrats helped to put in place, has proven that all children, no matter their background, can achieve extraordinary things when expectations are high and the right support is in place. Many of these reforms send a different message: the Government are lowering expectations for every child. Some of today’s changes actually remove the right to a broad curriculum—for example, by making both humanities and languages optional—which confirms our deepest fears. I fear that the Government are hurtling towards a two-tier system of education in which disadvantaged children will be funnelled into vocational pathways at an increasingly young age, whereas their wealthier peers will have full access to a broad and diverse curriculum for longer. This future is all but confirmed as the Government water down one of the last remaining accountability measures that guarantee a broad and rigorous curriculum. Progress 8, which measures a young person’s progress across a range of subjects, is a progressive measure. It recognises that education should be about more than where a child finishes and should recognise how far they have come, yet the chang",
+   "name": "Munira Wilson",
+   "party": "LD",
+   "seat": "Twickenham"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Can I just say to the hon. Lady that “two minutes” means two minutes for the Liberal Democrats as well?",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I have a great deal of respect for the hon. Lady, although I do prefer the version of the Liberal Democrats where they put a bit of distance between themselves and the Conservative party! I will respond to her comments in full. Let me reassure the hon. Lady and this House that I am doing nothing that I would not want my own children to choose. That is the thing, and it is why I called myself the tiger mum for the country yesterday. My criterion for these new high-quality GCSEs is: would I want my own child to choose one of these GCSEs? The answer every time is a big yes. The hon. Lady is misunderstanding what is already happening in our schools. Most schools already offer a whole suite of tech awards. In fact, 45% of all children did a tech award last year, and we are now making those tech awards into proper, high-quality, Ofqual-regulated GCSEs. I have looked at Progress 8, and I think it is really important that we have a measure, which is why we are standing by it. There is English and maths, and for the first time science will count for two slots in Progress 8. The other four slots are for modern foreign languages, humanities, creative subjects, and vocational and technical sub",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sureena Brackenridge (Wolverhampton North East) (Lab)",
+   "member_id": 5152,
+   "type": "Contribution",
+   "text": "I have two brief questions. First, time and again, some of my former students asked me, “What’s the point of school?”, so I ask the Secretary of State whether the new curriculum will meet that test. Will it leave young people ready for work, ready for life and ready to be responsible citizens in a changing world? Secondly, many staff will wholeheartedly welcome moving away from a system fixated on what children can pass towards one that develops what they can become, but they are apprehensive about yet more change. What practical support and professional development will be available to help schools to deliver these much-needed reforms?",
+   "name": "Sureena Brackenridge",
+   "party": "Lab",
+   "seat": "Wolverhampton North East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I can absolutely assure my hon. Friend that these changes are about every young person being able to find their passion, explore and develop their talents, and engage and participate in a successful life as a resilient adult, a responsible citizen and, most importantly, a lifelong learner. My hon. Friend is absolutely right to ask how we can make sure these reforms are implemented in a way that does not put more pressure on schools and teachers. That is why we are taking our time, why the new curriculum will for the very first time be available as a digital curriculum, and why Oak National Academy will be producing lesson plans and teaching programmes for all these fantastic new subjects.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Desmond Swayne (New Forest West) (Con)",
+   "member_id": 55,
+   "type": "Contribution",
+   "text": "Having taxed the private sector to deliver more teachers, but delivered fewer, what is the Secretary of State’s plan to supply teachers for technical and vocational subjects, where schools are already having great difficulty recruiting?",
+   "name": "Sir Desmond Swayne",
+   "party": "Con",
+   "seat": "New Forest West"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "We have actually recruited 4,700 new teachers, so we are well on the way to our manifesto commitment. Those new teachers are focused in the areas of most need, particularly in design and technology, where we have put in a really good new incentive programme. The Conservatives saw a huge decline in design and technology—a subject that is even more relevant in the AI age, not less, which is why we are supporting it.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Darren Paffey (Southampton Itchen) (Lab)",
+   "member_id": 5270,
+   "type": "Contribution",
+   "text": "Does my right hon. Friend agree that the last people we are going to be taking lessons from are the Conservatives, who made education such a priority that they churned through more Education Secretaries than there are Members on their Benches today? In some of those days, they used to speak about parity of esteem between academic and vocational. Does she agree that the Conservatives have shown their true colours today by talking about dumbing down, and that they have left us with a system that has failed too many of the young people we are helping?",
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I must say that I hope to be in this position for longer than some of my Conservative predecessors, but my hon. Friend is absolutely right: there is a sense of snobbery, displayed in particular by the Opposition, about some of these subjects, and that is absolutely the wrong track. I, too, remember when the Conservative party used to be a pioneer of technical education, whether through the Baker reforms or Rob Halfon, the former Member for Harlow—just to give Harlow a mention from the Dispatch Box—who pioneered degree apprenticeships, fantastic new qualifications that are now really sought-after. The Conservatives once were the champions of technical education. Today, that is the Labour party.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Roger Gale (Herne Bay and Sandwich) (Con)",
+   "member_id": 87,
+   "type": "Contribution",
+   "text": "My father, who was a wiser man than his son, once said to me that an educated man was a man who knew everything about something and something about everything. It seems to me that we are in some danger of losing the something about everything. What comfort can the Secretary of State offer to those dedicated teachers in the humanities who feel that they are about to be thrown on the scrapheap?",
+   "name": "Sir Roger Gale",
+   "party": "Con",
+   "seat": "Herne Bay and Sandwich"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "That is, I am afraid, just scaremongering. We are rejuvenating the history, geography and humanities curriculum to make sure they are exciting for young people. There will be an extra focus on local history. I was at a fantastic school in Rochdale this morning. What great history they have in Rochdale, Mr Speaker—the founding of the co-operative movement, and all the local mills; it helps young people to understand their place and their history, and how they relate to the world. Great teachers, as we see all around the country, are the ones who inspire young people to choose those subjects at GCSE. I have no doubt that great history teachers around the country will continue to do that.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Jodie Gosling (Nuneaton) (Lab)",
+   "member_id": 5036,
+   "type": "Contribution",
+   "text": "I welcome my right hon. Friend’s statement. After many, many years at the chalkface, I think this is the fourth curriculum review I have seen come in, with varying degrees of trauma. The current curriculum is crammed, so much so that we have children as young as five stampeding through tick lists of hundreds of learning objectives. Does the Secretary of State think we have gone far enough to reinvigorate and re-engage the 400,000 children missing from education in 2024, or to reinspire the 40,000 teachers who voted with their feet and left educational settings?",
+   "name": "Jodie Gosling",
+   "party": "Lab",
+   "seat": "Nuneaton"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right. That is why we have really listened to the evidence. We have listened to teachers and to the sector, who have overwhelmingly said to us that we have got to put to the fore deeper learning, with more time for young people to become secure and develop mastery in the key subjects that we need our them to develop. That is why we have taken many difficult decisions to slim down the curriculum. As I said earlier, I strongly believe that high standards and rigour are achieved by deep mastery, not superficial box-ticking, working to a test. That is what this curriculum will deliver.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Greg Smith (Mid Buckinghamshire) (Con)",
+   "member_id": 4778,
+   "type": "Contribution",
+   "text": "I am very uncomfortable with the dumbing down of humanities. I am particularly perplexed as to how citizenship teaching will work without equally teaching children where we have come from as a country through the teaching of history. But let me turn to one of the positives. Will the Secretary of State, in her drive to put game design, programming and digital skills into a GCSE, look at the FUZE Centre in Haddenham in my constituency, which has already mastered this? It advised that the existing curriculum is a bit of throwing kids in at the deep end, teaching them too much of a basic subject at primary, and then throwing them in at the deep end, too complicated, later on.",
+   "name": "Greg Smith",
+   "party": "Con",
+   "seat": "Mid Buckinghamshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I am not quite sure whether the hon. Gentleman is backing our reforms or criticising them. Can we just deal with this once and for all? We are giving parity of esteem to the important creative vocational and technical subjects, alongside humanities and modern foreign languages. We have developed a fantastic new and interesting history curriculum. Whether it is British history and Magna Carta, local history or otherwise, I am sure he will be looking forward to reading that. I will take a look at the centre he mentions. We have sequenced the curriculum much better across every subject, working with experts, so that at every stage a young person can see their progression.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Leigh Ingham (Stafford) (Lab)",
+   "member_id": 5290,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for her statement. As someone who grew up as a child in the north-west but now represents a Staffordshire constituency, I am particularly proud to see ceramics coming into the curriculum. As someone who grew up learning about Clarice Cliff, even up in Burnley, I was quite shocked this weekend to hear some young people in Staffordshire who had no idea who she was, so this is really exciting for me. It is as though the Secretary of State has been overhearing conversations between me and the headteachers in my constituency, particularly Matt Mason at Sir Graham Balfour school, who only two weeks ago said to me that we need a broader curriculum that recognises that young people have a wide range of talents and that gives them confidence, but not in just a few subjects. Does the Secretary of State agree that it is so important that we empower young people by giving them confidence in subjects that traditionally some people have called dumb?",
+   "name": "Leigh Ingham",
+   "party": "Lab",
+   "seat": "Stafford"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for that; I am sure the new ceramics GCSE will go down particularly strongly in Stoke and Staffordshire—I am sure the lobbying there was very effective. She is absolutely right, and I know that the reforms will be strongly welcomed by heads, teachers and parents, who want to see their kids engaging much more enthusiastically with school. They want their kids to be happy and purposeful and to really feel they have found themselves, their talents and their passions in school, and that is what I am all about.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Madam Deputy Speaker (Ms Nusrat Ghani)",
+   "member_id": 4460,
+   "type": "Contribution",
+   "text": "Order. May I urge colleagues to keep their questions short, and the Secretary of State to be on point?",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Tim Farron (Westmorland and Lonsdale) (LD)",
+   "member_id": 1591,
+   "type": "Contribution",
+   "text": "Only 19% of children from the poorest areas get access to outdoor learning, yet it is essential to young people succeeding in all subjects, by building their physical and emotional resilience, and to them forming crucial soft skills for the workplace. But outdoor learning is not mentioned once in either the review or the statement. That is an appalling oversight. How will the Secretary of State put it right?",
+   "name": "Tim Farron",
+   "party": "LD",
+   "seat": "Westmorland and Lonsdale"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I can reassure the hon. Gentleman that outdoor learning is a strong feature in the new PE curriculum. I, too, want every young person to have the opportunity to take part in outdoor retreats. I am not quite sure whether Ghyll Head is in the hon. Gentleman’s constituency—",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Tim Farron",
+   "member_id": 1591,
+   "type": "Contribution",
+   "text": "indicated assent .",
+   "name": "Tim Farron",
+   "party": "LD",
+   "seat": "Westmorland and Lonsdale"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "It is. Ghyll Head was gifted to Manchester city council for the use of schoolchildren from Manchester. It is a great example of how our young people can really develop— [ Interruption. ] The hon. Gentleman says it is not used so much now, but it is an example of how young people can develop their confidence, independence and other important aspects of their learning, and outdoor learning is indeed in the new curriculum.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Peter Swallow (Bracknell) (Lab)",
+   "member_id": 5165,
+   "type": "Contribution",
+   "text": "The Opposition Front Benchers are so wrong about Progress 8 and the EBacc, which did not support parity of esteem, not only across disciplines but within humanities. It only prioritised geography and history. Other humanities subjects, such as classical civilisation, business and citizenship, did not count. Will the Secretary of State clarify that the updated Progress 8 will ensure parity of esteem within humanities and across the curriculum?",
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend has been a great champion —I have really enjoyed our conversations about the importance of classics in particular. I can give him an assurance today that the new Progress 8 will include classics and ancient history among the humanities.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Graham Stuart (Beverley and Holderness) (Con)",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "Professor Francis’s review recommended having three academic breadth slots. What is the evidence behind the Secretary of State’s decision to cast that recommendation aside? Will she publish her assessment of the impact on the take-up of history, geography and languages among disadvantaged pupils as a result of her proposals?",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "As part of the consultation we listened to headteachers around the country, who said that the current Progress 8 was far too restrictive of young people’s choices. We will publish the modelling we have done, but I assure the right hon. Gentleman that the model we have adopted is the one most akin to what young people choose today. Other models are more restrictive. The addition of more requirements means less choice and less opportunity for young people to go into the depths of their passion, by preventing them from choosing history and geography, for example, which many young people might want to do.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Jon Trickett (Normanton and Hemsworth) (Lab)",
+   "member_id": 410,
+   "type": "Contribution",
+   "text": "No child should leave school feeling like a failure, as I did when I was expelled at 15. That some do is the fault of a top-down, narrow and nationally based curriculum with no understanding of the richness and sensitivity that children should experience, which is why I welcome the Secretary of State’s statement. Does she remember the cuts that the Conservative party imposed on education authorities? Wakefield, my local authority, lost £100 million through cuts during the austerity years. Will the Secretary of State have a quiet word with the Treasury in due course—people there probably have other things on their minds at the moment—to see what can be done to help?",
+   "name": "Jon Trickett",
+   "party": "Lab",
+   "seat": "Normanton and Hemsworth"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I am sorry to hear about my hon. Friend’s experience at school. The way he conducts himself as the Member of Parliament for his home area shows that he is absolutely not a failure. Families and children saying that the school system just did not suit their needs is a story we hear all too often, is it not, Madam Deputy Speaker? That is why I want to ensure that no child is left behind, and that every child participates, engages and finds their passions and has their talents rewarded. That is what we are doing. I will, of course, always continue to make my case to the Treasury about funding.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Olly Glover (Didcot and Wantage) (LD)",
+   "member_id": 5318,
+   "type": "Contribution",
+   "text": "The focus in the Secretary of State’s statement on science and technology will be warmly welcomed by high-tech businesses on Culham campus, Milton Park and Harwell campus in my constituency. On the teaching of AI, given that it is understood by so few of us in this House—including me and, no doubt, many other Members—and so few people in wider society, how does the Secretary of State hope to find enough people who understand and can teach AI to fulfil her plans for schools?",
+   "name": "Olly Glover",
+   "party": "LD",
+   "seat": "Didcot and Wantage"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Gentleman for what he says about science and technology, which underpins our efforts to ensure that we are motoring ahead in those subjects. We need to teach the next generation about the new technologies that are before them, and it is a challenge for our generation to ensure we can do that. I really believe that young people today are the lifeblood of the economy of the future. They are the people who will be going into businesses large and small around the country and helping them to deal with the technological revolution that is coming across many businesses. We have a duty to ensure that our young people are equipped to do that.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Gareth Snell (Stoke-on-Trent Central) (Lab/Co-op)",
+   "member_id": 4595,
+   "type": "Contribution",
+   "text": "I draw the House’s attention to my entry in the Register of Members’ Financial Interests as a governor at three schools in Stoke-on-Trent. I welcome the statement. When multi-academy trust chief executives have spoken to me at the CEO Futures Forum in Stoke-on-Trent, they have talked about having flexibility so that the opportunities can meet the aspirations of young people in the city, so they will welcome the changes. I invite the Secretary of State to come to meet them to see what they have done already to pilot some of this work, because there is a lot to be learned on both sides. Separately, as the chair of the all-party parliamentary group on literacy, I ask the Secretary of State to say a bit more about the announcement on reading for pleasure, which is incredibly significant and has not had the attention it deserves. Will she say a bit more about how that will be rolled out?",
+   "name": "Gareth Snell",
+   "party": "Lab/Co-op",
+   "seat": "Stoke-on-Trent Central"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I am really happy to meet my hon. Friend and the MAT leaders he mentioned. I thank him for raising reading for pleasure. A young person’s ability to read fluently is the single biggest indicator of how well they will do across the rest of their lives. It really is the key that unlocks a life of learning, which is why we want to take reading to the next level. We have had a really good focus on phonics in the early years, but we want also to ensure that as children get older and become teenagers, they have access to great books, so we will be setting aside time in the school day for that. This morning I was at a great school in Rochdale that showed me just how that can be done.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Dr Ellie Chowns (North Herefordshire) (Green)",
+   "member_id": 5249,
+   "type": "Contribution",
+   "text": "Green MPs warmly welcome the plan to introduce vocational GCSEs and utterly reject the inaccurate and, quite frankly, insulting comments made by some opponents who continue to look down on vocational learning. By contrast, Greens strongly believe in the value of vocational learning, especially in terms of green skills, which need to run through the proposals like wording through a stick of rock, recognising the reality of how central they are to the future of our country, and our current 200,000-job green skills gap. Does the Secretary of State agree on that? Will she ensure that the funding and specialist teachers are in place to ensure that we equip young people with the green skills of the future?",
+   "name": "Dr Ellie Chowns",
+   "party": "Green",
+   "seat": "North Herefordshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Lady for her support for our measures. I think the Green party will like a number of other aspects of our curriculum as well; I am sure she will have a good look through some of that. She is right that the jobs of the future are where academic and vocational subjects really come together. For example, engineering has a strong core of maths and science, as well as a practical application and a focus on design. The changes to the curriculum can reimagine some subjects for young people. For example, some mathematical concepts can be reimagined for a young person learning construction, and the same is true for textiles. The Conservatives seem to want to funnel young people into one track or another. I am for making sure that all our young people have a blend and a mix in respect of their education and the pathways to succeed.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Janet Daby (Lewisham East) (Lab)",
+   "member_id": 4698,
+   "type": "Contribution",
+   "text": "I welcome the statement and agree with the measures in it. I also agree with the Secretary of State about this being a curriculum that builds up children rather than knocks them down. There should be mental health hubs in every single school, but does my right hon. Friend agree that giving children more choice through creative, technical and vocational education will be better for their health and wellbeing by giving them a happier and more confident future as a result of the choices they are able to make?",
+   "name": "Janet Daby",
+   "party": "Lab",
+   "seat": "Lewisham East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right. Having a sense of belonging, along with good social and emotional wellbeing, is at the core of ensuring that young people succeed, and it can unlock their participation in education as well. We all recognise that there is currently a crisis in young people’s mental health. Having an exciting and engaging curriculum is part of the answer, although not all of it. Getting more support into schools through our special educational needs reforms will help to solve that issue as well.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Julian Lewis (New Forest East) (Con)",
+   "member_id": 54,
+   "type": "Contribution",
+   "text": "Does the Secretary of State accept that when any subject is removed from a core curriculum, there is a danger that it will stop being taught in schools completely because not enough children will volunteer for it, and therefore those who want to study it will not be able to? Is she aware of the controversy at postgraduate research level about how to cope with the rise of AI? Is it wise to cut back on exams before we have worked out protocols against cheating in coursework?",
+   "name": "Sir Julian Lewis",
+   "party": "Con",
+   "seat": "New Forest East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I reassure the right hon. Gentleman that no subjects are being removed from the core curriculum—far from it. We are reimagining all the subjects. I have to say that I think some colleagues are confusing things. There is a core entitlement that young people have to be taught up to the age of 16, which includes modern foreign languages and humanities, alongside other subjects. Now, for the first time, it will include an entitlement to take triple science at GCSE. With the progress measures we are ensuring parity of esteem and that children will not be forced and shoehorned into taking certain subjects so that schools can get through their measures better, rather than children having choice. The right hon. Gentleman is right to raise the issue of AI in higher education, which we are absolutely watching. We are working with the sector on how we can ensure strong standards in higher education and how we can all be confident in the awards that are made.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Callum Anderson (Buckingham and Bletchley) (Lab)",
+   "member_id": 5193,
+   "type": "Contribution",
+   "text": "I very much welcome the stronger emphasis on financial literacy in the curriculum, and I thank the Secretary of State for her commitment to that. Can she say a bit more about how the Government will bring schools together with financial institutions and civil society to ensure that teachers have the information, confidence and skills to deliver this stronger, practical curriculum?",
+   "name": "Callum Anderson",
+   "party": "Lab",
+   "seat": "Buckingham and Bletchley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for all his campaigning on this issue and for our conversations about it in recent weeks. He is absolutely right, which is why we are working with the Richmond Project. The right hon. Member for Richmond and Northallerton (Rishi Sunak) is not present, but he has been very supportive of the measures in our new curriculum on financial literacy, which teachers will be able to teach in citizenship and maths lessons and in other relevant subjects.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Danny Kruger (East Wiltshire) (Reform)",
+   "member_id": 4858,
+   "type": "Contribution",
+   "text": "The Secretary of State says that she wants to be the champion of technical education. Perhaps the most successful innovation in education in recent decades was the university technical colleges, which she has not made mention of today. Does she agree that we should look hard at expanding the range of opportunities for 14 to 19-year-olds through the expansion of UTCs, perhaps funded by reducing the funding going into pointless higher education degrees?",
+   "name": "Danny Kruger",
+   "party": "Reform",
+   "seat": "East Wiltshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The development of UTCs and lots of the work that Ken Baker has pioneered in this area show a path to excellence in technical education and are proving to have really good outcomes. That is why we are developing and expanding T-levels alongside bringing in V-levels, which, as the hon. Member knows, are pathways into degree apprenticeships and level 4 and 5 apprenticeships. It is about bringing those pathways in earlier so that young people have a clearer line of sight into work while using the UTC model to bring about excellence in all our schools.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Dr Marie Tidball (Penistone and Stocksbridge) (Lab)",
+   "member_id": 5098,
+   "type": "Contribution",
+   "text": "Frankin Delano Roosevelt, Lord David Blunkett, Alison Lapper MBE and Baroness Tanni Grey-Thompson—from sports to politics and the arts, disabled people enrich our society, but for too long our voices have been silenced and our mark on history left unrecorded. As we celebrate Disability History Month, I am immensely proud that our Government’s new national curriculum means that schools will teach about disability and the lives of disabled people. I am grateful to the Schools Minister and the Education Secretary for working with me on the proposals. What will the Secretary of State do to ensure that teaching up and down our country includes representation of disability on subjects from our role in global politics and the disability rights movement to inclusive action on climate change, the creative industries, and inclusion in PE lessons?",
+   "name": "Dr Marie Tidball",
+   "party": "Lab",
+   "seat": "Penistone and Stocksbridge"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for all her campaigning and advocacy on these really important issues. Thanks to the work that she has done, the rights of people with disabilities, and removing barriers to inclusion and participation, are in the statutory content for citizenship, alongside content on the social model of disability. We have also strengthened accessibility by ensuring that disability sport is included.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Ashley Fox (Bridgwater) (Con)",
+   "member_id": 5101,
+   "type": "Contribution",
+   "text": "Progress 8 is widely respected as a fair way to judge school performance because it measures the progress of every student. The Secretary of State’s own expert, Professor Becky Francis, advised her to keep the measure unamended. Why is the Secretary of State ignoring Professor Francis and watering down the best measure we have for assessing excellence in schools?",
+   "name": "Sir Ashley Fox",
+   "party": "Con",
+   "seat": "Bridgwater"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "We are keeping Progress 8. We are strengthening it by ensuring that English and maths, along with, for the first time, science, are included in it. We are giving the flexibility that schools and parents as well as young people were asking for, to ensure that they have the opportunity to choose from a breadth of subjects and really follow their passions. Schools will still have their progress monitored—that is absolutely not in question—but we are making sure that creative subjects and our new high-quality vocational and technical GCSEs have parity of esteem.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Ms Julie Minns (Carlisle) (Lab)",
+   "member_id": 5094,
+   "type": "Contribution",
+   "text": "Having experienced the devastating consequences of a curriculum and an education system that fails to adapt to the needs of children with SEND, I particularly welcome the provisions for guidance in that regard. I also welcome the new vocational GCSE in agriculture and land-based training. Will the Secretary of State please assure us that schools in urban areas, as well as those in rural communities such as mine, will be encouraged to take up that GCSE?",
+   "name": "Ms Julie Minns",
+   "party": "Lab",
+   "seat": "Carlisle"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "One of the reasons why we identified that GCSE was that it is a popular subject post 16 and there are lots of job opportunities in it. I am sure that when schools are looking at the suite they will offer in their area, they will look at subjects for which there is high demand.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Vikki Slade (Mid Dorset and North Poole) (LD)",
+   "member_id": 5327,
+   "type": "Contribution",
+   "text": "Looking at both the new GCSEs and the new topics in the traditional ones, I cannot express how excited I am about the opportunities for the next generation of children —I just wish this had happened five years earlier so that my child could have benefited. But, given the very low funding for schools in places such as Dorset, I have concerns about how smaller schools will be able to manage that range of topics as well as coping with the existing package. Could the Secretary of State expand on that?",
+   "name": "Vikki Slade",
+   "party": "LD",
+   "seat": "Mid Dorset and North Poole"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Lady for that. I, too, am really excited about these engaging, exciting, cutting-edge subjects that I know my children would have wanted to do. My youngest is taking his options in a few weeks’ time, so sadly he will not get to choose from some of these exciting subjects. The hon. Lady makes a good point, and this is why we have increased the weighting for sparsity —as she has hopefully seen in our national funding formula—so that smaller schools will get the additional funding they need. We hope that schools will collaborate with each other in a local area, and with local colleges, in order to offer some of these exciting new subjects.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Matt Rodda (Reading Central) (Lab)",
+   "member_id": 4654,
+   "type": "Contribution",
+   "text": "I support the Secretary of State’s statement today and, in particular, I welcome the entitlements at 16 to modern foreign languages, humanities and, crucially, triple science. Can she say a little bit more about the entitlement to triple science?",
+   "name": "Matt Rodda",
+   "party": "Lab",
+   "seat": "Reading Central"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "We want to ensure that all young people, no matter where they live or what kind of school they go to, will have the entitlement to triple science. I did triple science, I did a science degree and I always encourage my children and everybody else I know to do triple science, because the wonders of science and science education are there for all to share. That is why we will now be asking all schools to ensure that there is provision to allow any child who wants to take triple science to do so.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Ayoub Khan (Birmingham Perry Barr) (Ind)",
+   "member_id": 5357,
+   "type": "Contribution",
+   "text": "I welcome the reforms, especially around digital and media literacy, particularly when we are living in an era with so much disinformation and misinformation, which is causing so many people out there in society to feel anxious. But with any reforms there will be the requirement to have additional resources. Given the struggles we have with resourcing for SEND provision, what assurances can the Minister give that there will be adequate resourcing when these reforms come into play?",
+   "name": "Ayoub Khan",
+   "party": "Ind",
+   "seat": "Birmingham Perry Barr"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Gentleman for welcoming the introduction of digital and media literacy. We all think that it is critical that our young people are able to understand the prejudices that may exist in AI models and elsewhere and that they can spot disinformation and misinformation and understand the motivation of people who share certain things online. He is right to raise the issue of resources. We will make sure that the schools have adequate resources, and we have put huge extra investment into SEND support, which is already delivering some good outcomes in our schools.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Chris Vince (Harlow) (Lab/Co-op)",
+   "member_id": 5237,
+   "type": "Contribution",
+   "text": "As a former maths teacher who has long since called for a broader curriculum, I absolutely welcome these reforms, which I know will make a big and positive difference to young people in Harlow. The Secretary of State is absolutely right to say that my predecessor recognised that as well. I am old enough to remember teaching when the previous Tory Government brought in curriculum changes that inexplicably included changing the GCSE grades from letters to numbers for no particular reason. When they did that, the resources just were not provided and we even had teachers teaching without textbooks. What reassurance can she give teachers in Harlow and across the country that this will not happen on this occasion?",
+   "name": "Chris Vince",
+   "party": "Lab/Co-op",
+   "seat": "Harlow"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for being a great maths teacher, which I know he was. I, too, remember the introduction of grades 1 to 9 instead of A, B and C. Right up until the last minute, the then Government could not even tell schools, parents or teachers whether a pass was a 4 or a 5, because they did not seem to know that themselves. That is why we will take no lectures on implementation from the Conservatives.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Joshua Reynolds (Maidenhead) (LD)",
+   "member_id": 5343,
+   "type": "Contribution",
+   "text": "Earlier this year, Beech Lodge school, the Independent Schools Association’s SEND school of the year 2025, opened Building Skills in Maidenhead, giving young people with SEND a pathway for bricklaying, plastering, joining, carpentry, plumbing, and health and safety in construction. Can I invite the Secretary of State to join me in meeting Daniela and Dan from Building Skills, so that she can see the fantastic work they are doing in providing vocational education for so many young people with SEND?",
+   "name": "Mr Joshua Reynolds",
+   "party": "LD",
+   "seat": "Maidenhead"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I have come across Building Skills before and would be really pleased if the hon. Gentleman facilitated a meeting; I would be happy to do that. I know that it does great work, and what it is doing with children with SEND in his area sounds really brilliant.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Josh Fenton-Glynn (Calder Valley) (Lab)",
+   "member_id": 5295,
+   "type": "Contribution",
+   "text": "The Milburn review made it clear that we will not solve our NEETs crisis without solving the problems in schools and colleges. We have to equip young people with skills that are tailored to the local economy. Calder Valley manufacturing company Denford Ltd runs an international STEM racing competition. Will the Secretary of State pay tribute to the work that the company has done, which shows the best of design and manufacturing education, and perhaps visit it with me to see what the rest of the country can learn from it?",
+   "name": "Josh Fenton-Glynn",
+   "party": "Lab",
+   "seat": "Calder Valley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Yes, I am sure I will come on a visit with my hon. Friend. I am a big fan of STEM and other competitions in which young students get together, collaborate and solve a problem, whether by building a robot, building an aircraft or doing what the business in his constituency does. Those are a great way for young people to develop their skills and knowledge.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Jim Shannon (Strangford) (DUP)",
+   "member_id": 4131,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for the focus on practical skills and on raising standards in literacy and oracy. Although education in Northern Ireland is devolved, thousands of young people from Strangford and across Ulster sit CCEA—Council for the Curriculum, Examinations and Assessment—examinations before applying to universities and apprenticeships right across the United Kingdom. People in the education system back home have asked me to ask this question: what discussions is the Secretary of State having with the Northern Ireland Department of Education and Ofqual to ensure full cross-the-water qualification equivalence, so that students from Northern Ireland face zero disadvantage under the reformed GCSEs?",
+   "name": "Jim Shannon",
+   "party": "DUP",
+   "seat": "Strangford"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The hon. Gentleman will be pleased to know that I recently met my Northern Irish counterpart, the Education Minister. We have much in common, and many of the things that he is bringing in are similar to what I have been talking about today. We will continue those conversations, and we will have a meeting early next year with counterparts from the rest of the UK.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Samantha Dixon (Chester North and Neston) (Lab)",
+   "member_id": 4976,
+   "type": "Contribution",
+   "text": "With Christmas approaching, parents’ thoughts are turning to the best present they can give their child, and without a doubt it is a book. A genuine love of reading will help all children succeed, so this year I visited every library, school library and bookshop in Chester North and Neston to support reading for pleasure. What more can the Secretary of State do to ensure that her reforms support every child in every postcode to enjoy reading, and what would be her recommendation for a book for a child for Christmas?",
+   "name": "Samantha Dixon",
+   "party": "Lab",
+   "seat": "Chester North and Neston"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I really am in awe of my hon. Friend visiting every library, bookshop and school in her constituency to discuss reading for pleasure. We are working closely with the National Literacy Trust and the National Year of Reading, which is now going to become a permanent organisation, and is bringing together our libraries, publishers, schools and others to bring this whole project to life. It depends on the age of the child, but I always think a Julia Donaldson is good for those in the early years—my particular favourite is “Room on the Broom”.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Alex Mayer (Dunstable and Leighton Buzzard) (Lab)",
+   "member_id": 5141,
+   "type": "Contribution",
+   "text": "I welcome the focus on reading. Across central Bedfordshire, half of disadvantaged children and a quarter of non-disadvantaged children do not reach the expected standards at key stage 2 in reading. What can the Minister do to address the shortcomings of local authorities that fail our children again and again?",
+   "name": "Alex Mayer",
+   "party": "Lab",
+   "seat": "Dunstable and Leighton Buzzard"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right that reading fluency is a real marker and that there is still a very stubborn disadvantage gap when it comes to reading fluency. We are bringing in a new reading check in year 8, so we can ensure that those who need extra support in their early teens are getting it, and we are bringing in an extra focus on reading for pleasure. We are setting a new target to close the disadvantage gap in reading at the end of primary.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Natasha Irons (Croydon East) (Lab)",
+   "member_id": 5119,
+   "type": "Contribution",
+   "text": "Labelling the expansion of technical, creative and financial education as a “dumbing down” demonstrates just how out of touch the Conservative party is. A system in which children are trained to pass tests but are not prepared for the world they are growing up in just does not work. Will the Secretary of State outline how she plans to ensure that technical and vocational qualifications have parity with academic qualifications, so that young people have genuine choices, whatever their background?",
+   "name": "Natasha Irons",
+   "party": "Lab",
+   "seat": "Croydon East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right. The measures that we are announcing today and that we have been developing are all about ensuring parity of esteem for our creative, vocational and technical subjects alongside academic ones. We do that in two ways: first, by making the qualifications themselves high quality and, secondly, by ensuring that they are measured equally alongside academic subjects. That will mean schools do not feel what they often feel at the moment—penalised for doing the right thing for their children but the wrong thing for their measures. That is something we just have to change.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Dave Robertson (Lichfield) (Lab)",
+   "member_id": 5126,
+   "type": "Contribution",
+   "text": "I was incredibly fortunate that my first job out of university was as a teacher, and I had the pleasure of working in the nation’s schools for almost 10 years. As a physics teacher, I taught an incredibly academic qualification, but I also ran the largest vocational course at the largest school in the country. That experience taught me very clearly that schools are not exam factories, nor should they never be seen as such. Frankly, some of the attitudes we have seen from Conservative Members should be shoved up a fronted adverbial, because the focus on academia at all costs is stealing a future from far too many children. We have a NEET crisis because the current curriculum does not meet the needs of the economy. Can the Secretary of State assure me that the review will ensure that the new curriculum meets the needs of the economy and gives a future to those kids, who deserve it?",
+   "name": "Dave Robertson",
+   "party": "Lab",
+   "seat": "Lichfield"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I could not have put it better myself. My hon. Friend, as a former physics teacher, is absolutely the person we should be listening to, not just on high academic standards, but on making sure that our young people have skills with practical and technical application. Where those things come together, in subjects like engineering, we will see a step change in standards and achievement for our young people.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sonia Kumar (Dudley) (Lab)",
+   "member_id": 5274,
+   "type": "Contribution",
+   "text": "I welcome the changes that my right hon. Friend has announced to our school curriculum. A recent study shows that 76% of teachers believe that children are leaving school with inadequate money management skills. How will the curriculum changes ensure that young people are financially literate and work-ready, and how will it be tailored to our children with special educational needs and disabilities?",
+   "name": "Sonia Kumar",
+   "party": "Lab",
+   "seat": "Dudley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "We have worked closely with the Richmond Project on the financial literacy curriculum, and have discussed it with Martin Lewis and others. We want young people to understand the “big three” concepts: inflation, compound interest and assessing risk. That is the foundation of what young people need to understand, so that they can navigate the financial world they are going into.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Tom Hayes (Bournemouth East) (Lab)",
+   "member_id": 5210,
+   "type": "Contribution",
+   "text": "Play is foundational to a child’s success, and paragraphs 362 to 364 of the Milburn review make that absolutely clear. How will this curriculum reform advance play in the school day? Will the Secretary of State support a new national strategy on play, given that the last one was produced way back in 2008, by the man who is now our Prime Minister?",
+   "name": "Tom Hayes",
+   "party": "Lab",
+   "seat": "Bournemouth East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "That play strategy by the now Prime Minister is something that he and I have discussed at length, and I thank my hon. Friend for all his campaigning on this issue. Play is an important way that our young people learn. They learn to take turns, to moderate themselves, resilience and a whole range of important attributes that they need. That is why play will continue to be at the heart of our curriculum.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Dr Lauren Sullivan (Gravesham) (Lab)",
+   "member_id": 5269,
+   "type": "Contribution",
+   "text": "I welcome the curriculum changes from the Secretary of State for Education. As a former science researcher and chemistry teacher, I welcome the more practical skills, because it is through those that young people can get their hands dirty and really come to understand science. How will this curriculum help young people in Gravesham and across the country in a fast-changing world?",
+   "name": "Dr Lauren Sullivan",
+   "party": "Lab",
+   "seat": "Gravesham"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend, as a former chemistry teacher, will know that the aspect of chemistry that young people usually engage with most, and that brings the whole subject to life, is doing the experiments in the lab. I know that from my own chemistry learning, and from my kids. That is the bit of science that our young people connect with the most. That is why we have to get over “academic” meaning pen-and-paper theory and not practical things; that is a false dichotomy and, of course, a ridiculous thing to say.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Dr Peter Prinsley (Bury St Edmunds and Stowmarket) (Lab)",
+   "member_id": 5163,
+   "type": "Contribution",
+   "text": "It is brilliant news that West Suffolk college has been awarded £1.8 million through the Government’s strategic priorities grant. Ofsted rated the college outstanding in all eight categories, including apprenticeships. Does my right hon. Friend agree that Bury St Edmunds is fortunate to have such a genuinely outstanding college, but also that we must incentivise our brilliant graduates to consider a brilliant teaching career?",
+   "name": "Dr Peter Prinsley",
+   "party": "Lab",
+   "seat": "Bury St Edmunds and Stowmarket"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Bury St Edmunds is lucky to have such an outstanding college, and my hon. Friend is right to say that we want more people to come into and stay in the teaching profession. That is why we are putting such a focus on recruitment and retention—so that more brilliant people come into the profession.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Claire Hazelgrove (Filton and Bradley Stoke) (Lab)",
+   "member_id": 5306,
+   "type": "Contribution",
+   "text": "I apologise for my voice, Madam Deputy Speaker. Having long campaigned for every child to have good financial education, I welcome the Government’s plans to start that education in primary school. When I was vice-chair of the all-party group on financial education for young people, we held an inquiry that found that provision was still a postcode lottery across the UK, despite the subject being on the secondary curriculum. How will these reforms be different? In particular, will there be anything further on assessment or measurement, to ensure that all young people receive a good financial education?",
+   "name": "Claire Hazelgrove",
+   "party": "Lab",
+   "seat": "Filton and Bradley Stoke"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Financial literacy and financial education now form a core part of our national curriculum. They are covered in citizenship, which is now compulsory, and there will be a join-up with what our young people learn—be it about compound interest or inflation—in maths and other subjects. Young people will learn about those things at the appropriate time, in both those subjects. When my hon. Friend gets to read the full curriculum, I am sure that she will be delighted with what is in it.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Steve Race (Exeter) (Lab)",
+   "member_id": 5064,
+   "type": "Contribution",
+   "text": "May I commend the work of John Laramy, the chief executive officer of Exeter college, who fed into the independent review? People like him and Moira Marder, CEO of the Ted Wragg multi-academy trust, have delivered an enormous turnaround in education in Exeter, building on the reforms of the last Labour Government. That is because they believe that every child can achieve their best. Will the Minister confirm that no matter a child’s background, course—be it vocational or academic—or SEND needs, this enhanced and more ambitious curriculum will deliver for every child?",
+   "name": "Steve Race",
+   "party": "Lab",
+   "seat": "Exeter"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend, and he is right. My philosophy, and the approach of this Government, is “No child left behind.” Every child matters, and every child, no matter their background or where they live, should have the opportunity to find their passions, explore their talents, and achieve, no matter where those talents take them.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Laura Kyrke-Smith (Aylesbury) (Lab)",
+   "member_id": 5341,
+   "type": "Contribution",
+   "text": "When I spoke to the Curriculum Skippers at the Grange school in Aylesbury, they emphasised the importance of being taught essential life skills, such as managing their personal finances, so I am pleased to see that financial, media and digital literacy will be in the curriculum from now on. Will the Secretary of State join me in thanking young people at the Grange for sharing their ideas? It is fantastic that young people are being listened to in this way. Will she share more about what the essential life skills in the curriculum will look like?",
+   "name": "Laura Kyrke-Smith",
+   "party": "Lab",
+   "seat": "Aylesbury"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the children at the Grange. Every one of us who speak to young people in schools in our constituency get asked same thing: every young person wants more of an education for life. I am pleased that digital, media and financial literacy will be fully in the national curriculum, where they belong. I am surprised by the Opposition’s opposition to citizenship being in the curriculum from primary for the first time.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Amanda Martin (Portsmouth North) (Lab)",
+   "member_id": 5294,
+   "type": "Contribution",
+   "text": "I draw the House’s attention to my entry in the Register of Members’ Financial Interests. On behalf of the young people of Portsmouth, I thank the Secretary of State for listening, and for her vision. Before entering this place, I was a proud teacher in Portsmouth for 24 years. Lord Gove, austerity cuts and damaging changes to the curriculum were the reasons why I entered this place. The loss of reading and oracy from children’s early schooling, as well as the loss of speaking and listening at GCSE, among other draconian changes, placed a ceiling on children’s opportunity and aspiration. How will the reforms that my right hon. Friend has announced today ensure that all children, no matter their background, grow up with confidence and good communication skills?",
+   "name": "Amanda Martin",
+   "party": "Lab",
+   "seat": "Portsmouth North"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for all the support and advice that she has given me over the last few months. I really value her insights and input. She is right: this is about taking away that ceiling on aspiration, so that every child from every background can find their talents and passion, and feels that school is somewhere they belong.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Josh Newbury (Cannock Chase) (Lab)",
+   "member_id": 5034,
+   "type": "Contribution",
+   "text": "I have lost count of the number of young people I have spoken to in Cannock Chase who had their self-belief destroyed by the one-size-fits-all education system that was introduced by the Conservatives. By stark contrast, this Government are bringing in high-quality vocational options—be they in automotives, ceramics, engineering, healthcare, or agriculture—with parity of esteem, to ensure that all our young people can succeed at school, regardless of how they learn or where their talents lie. Does the Secretary of State agree?",
+   "name": "Josh Newbury",
+   "party": "Lab",
+   "seat": "Cannock Chase"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is totally right. We have seen a one-size-fits-all straitjacket around too many of our young people, which is why so many are left behind. We are bringing in these exciting new subjects, with parity of esteem, at the cutting edge of technology, alongside more focus on the creative subjects, so that every young person can feel that school is absolutely unmissable.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Jonathan Davies (Mid Derbyshire) (Lab)",
+   "member_id": 5256,
+   "type": "Contribution",
+   "text": "I welcome the fact that the Secretary of State has the NEET crisis firmly in her sights, because it is the moral and economic scandal of our time. The agriculture and land-based qualification will be of interest to my colleagues in the Labour Rural Research Group. May I ask about her efforts to revive creative subjects in our schools? We have seen a 40% drop in the number of pupils taking GCSE music across our schools since 2010, and a similar drop in art, dance and drama. How will the newly established National Centre for Arts Education help to address that and deliver her goal?",
+   "name": "Jonathan Davies",
+   "party": "Lab",
+   "seat": "Mid Derbyshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is right that arts subjects in particular have seen a huge decline, especially since we have had the straitjacket of the EBacc measure, and since the former Progress 8 measure was brought in. That was detrimental to the young people who went through the school system in that time, and detrimental to the economy, as those subjects are central to our future economic needs. I will ensure that the National Centre for Arts Education is well involved in the development of the curriculum.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Anna Dixon (Shipley) (Lab)",
+   "member_id": 5281,
+   "type": "Contribution",
+   "text": "My constituent Danielle and I recently met the schools Minister. Danielle shared that access to functional maths and English skills had given her son, who has attention deficit hyperactivity disorder and autism, the opportunity to progress and get a place at Leeds College of Building. Will the Secretary of State explain how the curriculum reforms will support children with SEND, so that they can progress and access vocational training opportunities, like those offered at the fantastic Shipley college in my constituency?",
+   "name": "Anna Dixon",
+   "party": "Lab",
+   "seat": "Shipley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend’s story is unfortunately quite familiar, especially for children with SEND, who feel that they have barriers put in their way time and again, and are told many times over that they are a failure, rather than being helped to achieve and to get on the pathway to success. That is one reason why we are bringing in a new level 1 foundation qualification for 16 to 19-year-olds in English and maths, so that all our young people can progress to further study and training.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Madam Deputy Speaker (Ms Nusrat Ghani)",
+   "member_id": 4460,
+   "type": "Contribution",
+   "text": "I call David Williams to ask the final question.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "David Williams (Stoke-on-Trent North) (Lab)",
+   "member_id": 5151,
+   "type": "Contribution",
+   "text": "In Stoke-on-Trent, ceramics is in our DNA, from our world-class potbanks to our cutting-edge advanced ceramics. Indeed, many local schools once had pottery rooms and kilns, until a narrow system put technical skills to one side. As a Stokie MP, I warmly welcome today’s statement, which puts ceramics back into our GCSEs. How will the Secretary of State bring together schools, colleges and employers, and work across Government Departments, to further back our ceramics sector?",
+   "name": "David Williams",
+   "party": "Lab",
+   "seat": "Stoke-on-Trent North"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I could not have put it better myself. I am excited about the prospect of a new GCSE in ceramics, and I look forward to bringing together the Stokie MPs and the Staffordshire MPs with employers, schools, colleges and others to look at how we can bring the new GCSE to life, especially in Stoke and Staffordshire.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  }
+ ],
+ "fetched": "2026-12-02T00:18:36Z"
+}

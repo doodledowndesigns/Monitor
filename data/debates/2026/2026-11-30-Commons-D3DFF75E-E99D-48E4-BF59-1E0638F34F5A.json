@@ -1,0 +1,1936 @@
+{
+ "ext_id": "D3DFF75E-E99D-48E4-BF59-1E0638F34F5A",
+ "date": "2026-11-30",
+ "house": "Commons",
+ "section": "WestHall",
+ "title": "Children with SEND: Legal Right to Support",
+ "parents": [
+  "Westminster Hall"
+ ],
+ "location": "Westminster Hall",
+ "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/D3DFF75E-E99D-48E4-BF59-1E0638F34F5A/ChildrenWithSendLegalRightToSupport",
+ "subtitles": [],
+ "speakers": [
+  {
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair",
+   "member_id": 4602
+  },
+  {
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe",
+   "member_id": 5067
+  },
+  {
+   "name": "Chris Coghlan",
+   "party": "LD",
+   "seat": "Dorking and Horley",
+   "member_id": 5198
+  },
+  {
+   "name": "Gregory Stafford",
+   "party": "Con",
+   "seat": "Farnham and Bordon",
+   "member_id": 5351
+  },
+  {
+   "name": "Carla Denyer",
+   "party": "Green",
+   "seat": "Bristol Central",
+   "member_id": 5102
+  },
+  {
+   "name": "Gideon Amos",
+   "party": "LD",
+   "seat": "Taunton and Wellington",
+   "member_id": 5250
+  },
+  {
+   "name": "Bell Ribeiro-Addy",
+   "party": "Lab",
+   "seat": "Clapham and Brixton Hill",
+   "member_id": 4764
+  },
+  {
+   "name": "Jess Brown-Fuller",
+   "party": "LD",
+   "seat": "Chichester",
+   "member_id": 5335
+  },
+  {
+   "name": "Mr Will Forster",
+   "party": "LD",
+   "seat": "Woking",
+   "member_id": 5322
+  },
+  {
+   "name": "Brian Mathew",
+   "party": "LD",
+   "seat": "Melksham and Devizes",
+   "member_id": 5214
+  },
+  {
+   "name": "Mark Sewards",
+   "party": "Lab",
+   "seat": "Leeds South West and Morley",
+   "member_id": 5166
+  },
+  {
+   "name": "Phil Brickell",
+   "party": "Lab",
+   "seat": "Bolton West",
+   "member_id": 5128
+  },
+  {
+   "name": "Sarah Russell",
+   "party": "Lab",
+   "seat": "Congleton",
+   "member_id": 5324
+  },
+  {
+   "name": "Dr Danny Chambers",
+   "party": "LD",
+   "seat": "Winchester",
+   "member_id": 5304
+  },
+  {
+   "name": "Lincoln Jopp",
+   "party": "Con",
+   "seat": "Spelthorne",
+   "member_id": 5332
+  },
+  {
+   "name": "Dr Roz Savage",
+   "party": "LD",
+   "seat": "South Cotswolds",
+   "member_id": 5352
+  },
+  {
+   "name": "Linsey Farnsworth",
+   "party": "Lab",
+   "seat": "Amber Valley",
+   "member_id": 5107
+  },
+  {
+   "name": "Catherine Atkinson",
+   "party": "Lab",
+   "seat": "Derby North",
+   "member_id": 5143
+  },
+  {
+   "name": "John Milne",
+   "party": "LD",
+   "seat": "Horsham",
+   "member_id": 5329
+  },
+  {
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate",
+   "member_id": 5140
+  },
+  {
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury",
+   "member_id": 5310
+  },
+  {
+   "name": "Connor Naismith",
+   "party": "Lab",
+   "seat": "Crewe and Nantwich",
+   "member_id": 5273
+  },
+  {
+   "name": "David Simmonds",
+   "party": "Con",
+   "seat": "Ruislip, Northwood and Pinner",
+   "member_id": 4872
+  },
+  {
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood",
+   "member_id": 4510
+  },
+  {
+   "name": "Anneliese Dodds",
+   "party": "Lab/Co-op",
+   "seat": "Oxford East",
+   "member_id": 4657
+  },
+  {
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness",
+   "member_id": 1482
+  },
+  {
+   "name": "Sir Iain Duncan Smith",
+   "party": "Con",
+   "seat": "Chingford and Woodford Green",
+   "member_id": 152
+  },
+  {
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow",
+   "member_id": 4088
+  },
+  {
+   "name": "Warinder Juss",
+   "party": "Lab",
+   "seat": "Wolverhampton West",
+   "member_id": 5230
+  },
+  {
+   "name": "Alex Brewer",
+   "party": "LD",
+   "seat": "North East Hampshire",
+   "member_id": 5263
+  },
+  {
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil",
+   "member_id": 5191
+  },
+  {
+   "name": "Shockat Adam",
+   "party": "Ind",
+   "seat": "Leicester South",
+   "member_id": 5120
+  },
+  {
+   "name": "Andrew George",
+   "party": "LD",
+   "seat": "St Ives",
+   "member_id": 227
+  },
+  {
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire",
+   "member_id": 5150
+  },
+  {
+   "name": "Kevin Bonavia",
+   "party": "Lab",
+   "seat": "Stevenage",
+   "member_id": 5051
+  },
+  {
+   "name": "Baggy Shanker",
+   "party": "Lab/Co-op",
+   "seat": "Derby South",
+   "member_id": 5176
+  },
+  {
+   "name": "Alison Bennett",
+   "party": "LD",
+   "seat": "Mid Sussex",
+   "member_id": 5283
+  },
+  {
+   "name": "Sojan Joseph",
+   "party": "Lab",
+   "seat": "Ashford",
+   "member_id": 5247
+  },
+  {
+   "name": "Jacob Collier",
+   "party": "Lab",
+   "seat": "Burton and Uttoxeter",
+   "member_id": 5077
+  },
+  {
+   "name": "Sarah Dyke",
+   "party": "LD",
+   "seat": "Glastonbury and Somerton",
+   "member_id": 4995
+  },
+  {
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley",
+   "member_id": 5268
+  },
+  {
+   "name": "Helen Maguire",
+   "party": "LD",
+   "seat": "Epsom and Ewell",
+   "member_id": 5336
+  },
+  {
+   "name": "Daniel Francis",
+   "party": "Lab",
+   "seat": "Bexleyheath and Crayford",
+   "member_id": 5184
+  },
+  {
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell",
+   "member_id": 5165
+  },
+  {
+   "name": "Kerry McCarthy",
+   "party": "Lab",
+   "seat": "Bristol East",
+   "member_id": 1491
+  },
+  {
+   "name": "Esther McVey",
+   "party": "Con",
+   "seat": "Tatton",
+   "member_id": 4084
+  },
+  {
+   "name": "John McDonnell",
+   "party": "Lab",
+   "seat": "Hayes and Harlington",
+   "member_id": 178
+  },
+  {
+   "name": "Tessa Munt",
+   "party": "LD",
+   "seat": "Wells and Mendip Hills",
+   "member_id": 4089
+  },
+  {
+   "name": "Manuela Perteghella",
+   "party": "LD",
+   "seat": "Stratford-on-Avon",
+   "member_id": 5122
+  },
+  {
+   "name": "Lee Barron",
+   "party": "Lab",
+   "seat": "Corby and East Northamptonshire",
+   "member_id": 5315
+  },
+  {
+   "name": "Pippa Heylings",
+   "party": "LD",
+   "seat": "South Cambridgeshire",
+   "member_id": 5078
+  },
+  {
+   "name": "Ben Obese-Jecty",
+   "party": "Con",
+   "seat": "Huntingdon",
+   "member_id": 5089
+  },
+  {
+   "name": "Neil Duncan-Jordan",
+   "party": "Lab",
+   "seat": "Poole",
+   "member_id": 5359
+  },
+  {
+   "name": "Steff Aquarone",
+   "party": "LD",
+   "seat": "North Norfolk",
+   "member_id": 5164
+  },
+  {
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen",
+   "member_id": 5270
+  },
+  {
+   "name": "Mike Martin",
+   "party": "LD",
+   "seat": "Tunbridge Wells",
+   "member_id": 5219
+  },
+  {
+   "name": "Ian Byrne",
+   "party": "Lab",
+   "seat": "Liverpool West Derby",
+   "member_id": 4831
+  },
+  {
+   "name": "Victoria Collins",
+   "party": "LD",
+   "seat": "Harpenden and Berkhamsted",
+   "member_id": 5201
+  },
+  {
+   "name": "Tom Collins",
+   "party": "Lab",
+   "seat": "Worcester",
+   "member_id": 5087
+  },
+  {
+   "name": "Chris Hinchliff",
+   "party": "Lab",
+   "seat": "North East Hertfordshire",
+   "member_id": 5244
+  },
+  {
+   "name": "Jonathan Davies",
+   "party": "Lab",
+   "seat": "Mid Derbyshire",
+   "member_id": 5256
+  },
+  {
+   "name": "Rachael Maskell",
+   "party": "Lab/Co-op",
+   "seat": "York Central",
+   "member_id": 4471
+  },
+  {
+   "name": "Leigh Ingham",
+   "party": "Lab",
+   "seat": "Stafford",
+   "member_id": 5290
+  },
+  {
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon",
+   "member_id": 5216
+  },
+  {
+   "name": "Charlie Maynard",
+   "party": "LD",
+   "seat": "Witney",
+   "member_id": 5325
+  },
+  {
+   "name": "Saqib Bhatti",
+   "party": "Con",
+   "seat": "Meriden and Solihull East",
+   "member_id": 4818
+  },
+  {
+   "name": "Emma Lewell",
+   "role": "Chair",
+   "member_id": 4277
+  },
+  {
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards",
+   "member_id": 5305
+  },
+  {
+   "name": "Alistair Strathern",
+   "party": "Lab",
+   "seat": "Hitchin",
+   "member_id": 5000
+  },
+  {
+   "name": "David Reed",
+   "party": "Con",
+   "seat": "Exmouth and Exeter East",
+   "member_id": 5347
+  }
+ ],
+ "contributions": [
+  {
+   "who": "Wera Hobhouse (in the Chair)",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "While we wait for the nominated Chair to commence the debate, I am stepping in. We might change over but, in the meantime, I think we should start the debate, because there are a lot of people here.",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "Tony Vaughan (Folkestone and Hythe) (Lab)",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I beg to move, That this House has considered e-petition 764268 relating to the legal right to support for children with special educational needs and disabilities. Thank you, Mrs Hobhouse. I thank Tee-Jay, the 15-year-old campaigner who started this petition—I hope he is making his way to the Public Gallery—as well as the 117,336 people who signed it, including 218 in my constituency of Folkestone and Hythe. I also thank those in my special educational needs and disabilities parents’ group in my constituency, who have told me how painful the system often feels to them from the inside. Nobody seriously argues that the current system we have inherited actually works. More than one in five pupils have identified special educational needs—",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Chris Coghlan (Dorking and Horley) (LD)",
+   "member_id": 5198,
+   "type": "Contribution",
+   "text": "Will the hon. and learned Member give way?",
+   "name": "Chris Coghlan",
+   "party": "LD",
+   "seat": "Dorking and Horley"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I will take interventions in a bit. The number of education, health and care plans rose by 12.5% in a single year, and fewer than half of new plans arrive within the 20-week limit. When parents go to the tribunal, they win in full or in part in 95% of cases. But let us think about what that figure tells us. It means that a child’s legal rights are only as good as their parents’ ability to litigate and fight the local authority through a tribunal— [ Interruption. ] I will just make the point a bit more fully. It is unfair and it hits the most disadvantaged hardest, because there are countless children whose parents themselves have unsupported needs, or who simply do not have the mental energy or, frankly, the money to fight well-resourced councils in court. It is those children who lose out most from our current system.",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Chris Coghlan",
+   "member_id": 5198,
+   "type": "Contribution",
+   "text": "rose—",
+   "name": "Chris Coghlan",
+   "party": "LD",
+   "seat": "Dorking and Horley"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I will now take an intervention.",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Chris Coghlan",
+   "member_id": 5198,
+   "type": "Contribution",
+   "text": "On the point about legal rights, I have written to the independent adviser on ministerial standards today, because the Schools Minister has inadvertently provided me with false information, stating that vulnerable Surrey children like Tee-Jay have provision, when they do not. We know that that is false, because the families have mounted a legal challenge. I have repeatedly warned the Schools Minister about misconduct at Surrey county council, with no action being taken. Does the hon. and learned Member agree with me that the Minister should apologise to the families concerned, some of whose children are now suicidal, and that that situation illustrates why we must protect children’s legal right to support?",
+   "name": "Chris Coghlan",
+   "party": "LD",
+   "seat": "Dorking and Horley"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I thank the hon. Member for his intervention, although I cannot comment on the specific point he makes about his own county. Of course, legal rights must be to the fore when the Government look at the system. On the point about failing local authorities, the area I represent in Kent has a long history of county council failures on SEND support. Most recently, inspectors found “inconsistent experiences and outcomes”, and Kent county council refused around half of all requests for an assessment in 2025, against 29% nationally. In the face of this broken system, the Labour Government acted: an extra £1 billion for SEND in the first Budget; 90% of councils’ historical deficits covered, including around £267 million in Kent; £1.6 billion for inclusive mainstream schools; and £1.8 billion for Experts at Hand. For many children in my constituency, however, the system is still failing every single day. As per the White Paper, the Government propose a legal duty on every setting to write an individual support plan. National inclusion standards are proposed to end the postcode lottery, and EHCPs will remain for “the most complex needs”, tied to around seven specialist provision packages. A “",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Gregory Stafford (Farnham and Bordon) (Con)",
+   "member_id": 5351,
+   "type": "Contribution",
+   "text": "I thank the hon. and learned Member for giving way and for his very powerful speech so far. However, is it not the fact that, although EHCPs are clearly imperfect, they are legally enforceable? What concerns parents at the moment about the Government’s proposals is that the new individual support plans will not have the same legal enforceability as an EHCP. Does he share that concern? If he does, will he be writing to the Minister, as I already have, to ensure that we have legally enforceable rights?",
+   "name": "Gregory Stafford",
+   "party": "Con",
+   "seat": "Farnham and Bordon"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I thank the hon. Member for his intervention, and I agree that enforceability is fundamental. As I will go on to say, I believe that the mechanisms in the reforms that will ultimately be announced will need to be stronger than those set out in the White Paper. Tee-Jay fears that the reforms will, in his words, “raise thresholds for EHCPs, replace our tailored support with generic ‘specialist packages’ and make it harder for parents to choose the right school or appeal bad decisions.” He also made additional points about the policy, saying that: “We are not just names on a form, numbers in a report or statistics in a government document. A young person might appear to be doing well, communicating perfectly and getting on with their day, but that doesn’t mean they aren’t struggling underneath... Not asking for support doesn’t mean I don’t need support.” The parents and educators I have met tell me the same story. A local reception teacher has told me that she has at least 15 children who she believes need EHCPs, but only two actually have them. After a long teaching career, she now wants to leave the profession; teaching assistants have been removed and she is expected to carry out m",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Carla Denyer (Bristol Central) (Green)",
+   "member_id": 5102,
+   "type": "Contribution",
+   "text": "Does the hon. and learned Member therefore share my concern that we need to make sure that mainstream schools have the proper funding to ensure that the staff and specialist support are there, so that the problem does not just get moved on? Connected to that—he might be about to come on to this point—does he agree that individual support plans or ISPs must have the ability for parents to appeal where necessary? If schools are both defining the child’s needs and managing the budget to meet those needs, surely there is a risk that, under constrained budget, there is an incentive to under-describe a child’s needs.",
+   "name": "Carla Denyer",
+   "party": "Green",
+   "seat": "Bristol Central"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I thank the hon. Lady for her intervention; she is certainly right, in the same way that the hon. Member for Farnham and Bordon (Gregory Stafford) was right, about the enforceability of ISPs. That is because whatever mechanism is used, whether it is an appeal or some other mechanism, parents have to believe that the ISP means something rather than just being a piece of paper with some rights set out on it. Ultimately, rights do not mean anything unless they are enforceable. The hon. Lady’s points about funding are obviously well made. I think that healthcare is one of the elephants in the room here. For example, in Kent there are waits for cognitive behavioural therapy of around 12 to 18 months, even for a child in crisis, and the lack of mental health support from the NHS means that many children are unable to learn in school at all, or need a level of support that the school simply cannot provide. In the rest of the time that I have, I will talk about four different dimensions to these reforms through the experiences of my constituents Maya, Oliver and John. The first of those is the threshold for a plan. Maya’s council acknowledged: “the complexity and far-reaching impact” of he",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Gideon Amos (Taunton and Wellington) (LD)",
+   "member_id": 5250,
+   "type": "Contribution",
+   "text": "The hon. and learned Gentleman is underlining the point about packages being available and deliverable. Does he agree that successive Governments have willed the ends without willing the means? Any reformed system will be inadequate if local authorities are not funded to deliver on the services that EHCPs have promised and that ISPs should promise in future.",
+   "name": "Gideon Amos",
+   "party": "LD",
+   "seat": "Taunton and Wellington"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "Of course funding will be important here. My understanding—I am sure the Minister will explain it better than I can—is that these packages are funded with the intention of standardising what there is by way of provision across the board. At the moment, we rely entirely on people going to the tribunal, getting an order and getting an individual support plan for their particular child; but what about everyone else? That is what I understand these reforms are trying to address.",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Bell Ribeiro-Addy (Clapham and Brixton Hill) (Lab)",
+   "member_id": 4764,
+   "type": "Contribution",
+   "text": "Will my hon. and learned Friend give way?",
+   "name": "Bell Ribeiro-Addy",
+   "party": "Lab",
+   "seat": "Clapham and Brixton Hill"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I will make this point, then I will take my hon. Friend’s intervention. The third theme I want to talk about is the duty to deliver. Even after the tribunal, not everything agreed for my constituent Maya was put in place. Her mother had a plan that specified the provision, and she could hold the council to it, but under the proposals, much of that detail moves on to an ISP, with no tribunal and no mediation behind it. As one special educational needs co-ordinator put to me, the question is “whether any of the interventions on the piece of paper are actually done”. Will the Minister look again at making ISPs enforceable? We need a genuinely independent way to resolve disputes and a role for the ombudsman to act when schools do not deliver. Otherwise, families who can afford to go to court—including, I am afraid, judicial review under the new system—will use it, and families who cannot afford it will lose out, as we are currently seeing.",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Bell Ribeiro-Addy",
+   "member_id": 4764,
+   "type": "Contribution",
+   "text": "I thank my hon. and learned Friend for introducing this important debate. I recently met parents and carers of children with special educational needs in my constituency who are concerned about the potential impact of these changes. Securing support for their children should not be a full-time job, but the current system makes it that way, and there are concerns that it could be made even worse. Does he agree that any reforms should alleviate the burden that is already being placed on parents, not do the opposite?",
+   "name": "Bell Ribeiro-Addy",
+   "party": "Lab",
+   "seat": "Clapham and Brixton Hill"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right; we have to move away from a situation where people need an advocate to get what they need for their child to one where the system provides as of right the support that everybody needs. My understanding is that the reforms are trying to do that—obviously, the way they are implemented will be key. The fourth and last theme I want to talk about is the parents’ choice of school. My constituent John’s educational psychologist described his needs as “profound and complex.” His school said that it could not meet them, and the council named a mainstream school without specialist provision. His mother found an outdoor learning setting with online tutoring, and the council agreed to fund it shortly before the tribunal. He is now engaging and making progress, and the provision that she found was cheaper than the council’s choice. Although I agree that tackling profiteering is fundamentally right, choosing from the council’s menu is a different right. My question to the Minister is: how will the Government ensure that children such as John get the support they need if the right to choose a specific school is not being retained?",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Jess Brown-Fuller (Chichester) (LD)",
+   "member_id": 5335,
+   "type": "Contribution",
+   "text": "Will the hon. and learned Gentleman give way?",
+   "name": "Jess Brown-Fuller",
+   "party": "LD",
+   "seat": "Chichester"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "I can see the time, so I will close my speech, and it may be that the hon. Lady can contribute later. In closing, Government are absolutely right to want to reform our current failing system of SEND support. They rightly want to be there for every child who needs it, not only those with an EHCP or even those whose parents can enforce it through the courts. That situation has to change. Fundamentally, the petitioner’s question is whether the system can be changed for the better while leaving families in a better, not a worse, position to secure the support their children need. Many parents’ trust in the system has been worn down by years of systemic failure. Winning back that trust is the Government’s task here. That will include enforceable ISPs and a wider menu of support and flexibility within the packages being proposed. Without that, I fear that families may well conclude that the new plans would be too generic to be useful and, even where they could help, would be impossible to enforce without beefing up what I consider to be the safeguards. I urge the Minister to keep the ambition and improve the safeguards. I thank Tee-Jay again for his petition; as he put it: “We are people",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  },
+  {
+   "who": "Wera Hobhouse (in the Chair)",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "Order. The debate may last for three hours, and the Front-Bench speakers will be called at 7 pm. We originally had 40 Members down to speak, and many people are still lining up to intervene. I am inclined to set a formal time limit of two and a half minutes on speeches. That gives Members time for interventions—but please keep them short, because otherwise it is not fair on those Members who have put in to speak.",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "Mr Will Forster (Woking) (LD)",
+   "member_id": 5322,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. I thank you for chairing the debate, and it is a great honour to speak in it, because one of my constituents, Tee-Jay, brought the petition to Parliament. Tee-Jay is a 15-year-old autistic young person who attends Park school in Woking, and he is with us in the Public Gallery. Woking is very proud of him, I am very proud of him, and I know his mum is very proud of him. Earlier this year, I had the privilege of being invited to Park School by Tee-Jay. I saw at first hand how the school, with the right environment, allows a child to flourish, whether that is Tee-Jay or other children with special educational needs. Tee-Jay is now a relentless campaigner for SEND, and he was interviewed by The Guardian this morning and by my local paper, the Woking News and Mail , last week. It is that experience and that framework of support that have given him the confidence to talk about his experience. Unfortunately, not every child is as fortunate as Tee-Jay. Every MP in this Chamber knows that families can spend months, if not years, fighting for the support their child needs. We know that many children miss school and that some paren",
+   "name": "Mr Will Forster",
+   "party": "LD",
+   "seat": "Woking"
+  },
+  {
+   "who": "Brian Mathew (Melksham and Devizes) (LD)",
+   "member_id": 5214,
+   "type": "Contribution",
+   "text": "Does my hon. Friend agree that underfunded rural councils such as Wiltshire and Devon need not only a funding uplift and the high needs block debt written off, but certainty about when that will happen, so that support for SEND does not push them into bankruptcy?",
+   "name": "Brian Mathew",
+   "party": "LD",
+   "seat": "Melksham and Devizes"
+  },
+  {
+   "who": "Mr Forster",
+   "member_id": 5322,
+   "type": "Contribution",
+   "text": "I do agree with my hon. Friend. West Surrey council, which will take over looking after children in my constituency, will need much more funding than it has at the moment. The Surrey SEND budget shows that it cannot meet children’s needs. That is what I urge all MPs to talk about in this debate. Children do not need longer legal battles or more uncertainty; they need money and enforceable rights to ensure that these things are delivered for them.",
+   "name": "Mr Will Forster",
+   "party": "LD",
+   "seat": "Woking"
+  },
+  {
+   "who": "Mark Sewards (Leeds South West and Morley) (Lab)",
+   "member_id": 5166,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under you, Mrs Hobhouse. I declare an interest as a former teacher, a member of the Education Committee, the chair of the all-party parliamentary group for parents and, of course, a dad of three boys, the latest of whom arrived on the 9th of this month. [Hon. Members: “Hear, hear!”] Thank you very much. There is a lot to welcome in the reforms put forward by the Government: individual support plans, which can be delivered faster than EHCPs; national inclusion standards; and Experts at Hand—there is enough there to get to grips with the crisis facing our schools. Back in April, I held a roundtable with parents of children with SEND needs in my constituency. They, too, welcomed a lot of the Government proposals, and they talked about how early intervention would solve many of the problems we see in schools. But, but, but—they did have concerns about individual support plans. We know that no system is perfect, and we talked about that on the Education Committee a few weeks ago. We can design something well—something really robust that can deal with many of the problems we can predict are coming—but ultimately, it will still miss things and children will still",
+   "name": "Mark Sewards",
+   "party": "Lab",
+   "seat": "Leeds South West and Morley"
+  },
+  {
+   "who": "Phil Brickell (Bolton West) (Lab)",
+   "member_id": 5128,
+   "type": "Contribution",
+   "text": "Many parents across my constituency have been in touch in complete distress about SEND support and provision. In one case that I have been helping with, a child with SEND has had their one-to-one support taken away and has had multiple exclusions from school. Will my hon. Friend join me in urging the Government to ensure that all children’s needs are met?",
+   "name": "Phil Brickell",
+   "party": "Lab",
+   "seat": "Bolton West"
+  },
+  {
+   "who": "Mark Sewards",
+   "member_id": 5166,
+   "type": "Contribution",
+   "text": "I absolutely join my hon. Friend in calling on the Government to do that. I have a question about that for the Minister in a minute. When I was speaking with those parents at my roundtable, their question was simple: what happens if an ISP is in place, but the parents disagree with how it is applied or its content? What do we do if a school is not delivering what is in the ISP? The answer the Government have put forward is that there will be mediation between the school and the parents. The question then is, what happens if mediation fails to produce a satisfactory resolution? That is the problem inherent in these reforms, and the Minister needs to answer that question in the debate today or very soon in the future.",
+   "name": "Mark Sewards",
+   "party": "Lab",
+   "seat": "Leeds South West and Morley"
+  },
+  {
+   "who": "Sarah Russell (Congleton) (Lab)",
+   "member_id": 5324,
+   "type": "Contribution",
+   "text": "On that point, does my hon. Friend agree that the best solution would be for us to introduce the planned changes but retain the legal backstops and rights we have at the moment? We could have an interim period and then a review. If the changes have been successful, there will be a reduction in the number of tribunals anyway.",
+   "name": "Sarah Russell",
+   "party": "Lab",
+   "seat": "Congleton"
+  },
+  {
+   "who": "Mark Sewards",
+   "member_id": 5166,
+   "type": "Contribution",
+   "text": "I could not agree more. I think the Education Committee would agree with my hon. Friend’s intervention, because we recommended extending the powers of the Local Government and Social Care Ombudsman to cover the delivery of SEND support, EHCPs and ISPs in schools. The Government did not accept that recommendation; instead, they proposed a stronger complaints panel and disagreement resolution solution. Although that will resolve many cases, and I can see the arguments for it, it simply will not resolve them all. Parents need the certainty, if individual support plans are to become the norm, that when they wrong—and I am sorry to say that, in a few cases, they definitely will go wrong—there is a legal solution and backstop to provide the education their children deserve.",
+   "name": "Mark Sewards",
+   "party": "Lab",
+   "seat": "Leeds South West and Morley"
+  },
+  {
+   "who": "Dr Danny Chambers (Winchester) (LD)",
+   "member_id": 5304,
+   "type": "Contribution",
+   "text": "In Hampshire, the Conservative county council has had to pay over £40,000 due to ombudsman rulings to families that have had these problems. Does the hon. Member agree not only that it is terrible for the individuals and families who have to fight this, but that it is not cost-effective for taxpayers? Nobody is winning here.",
+   "name": "Dr Danny Chambers",
+   "party": "LD",
+   "seat": "Winchester"
+  },
+  {
+   "who": "Mark Sewards",
+   "member_id": 5166,
+   "type": "Contribution",
+   "text": "I thank the hon. Member for his intervention, and I sympathise with his argument. Time is short, and lots of Members want to speak, so I will conclude. There is still one solution that parents might choose to follow, should these reforms pass unamended, and that is judicial review. If parents with the means to do so seek judicial review, that could be incredibly costly, although we know that most parents are not in a position to do that. I urge the Minister to answer this question: what happens when individual support plans or mediation fail? What is the solution for parents in those situations? Our children deserve the very best education, whatever their abilities or needs.",
+   "name": "Mark Sewards",
+   "party": "Lab",
+   "seat": "Leeds South West and Morley"
+  },
+  {
+   "who": "Lincoln Jopp (Spelthorne) (Con)",
+   "member_id": 5332,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. I congratulate the hon. and learned Member for Folkestone and Hythe (Tony Vaughan) on securing the debate. So many parents in my Spelthorne constituency are alarmed by the Government’s proposal to reform the SEND system. Reform is desperately needed, just not in the way the Secretary of State has proposed. Despite her protestations that this will move us away from a one-size-fits-all system, the proposals are mired in the long-discredited dogma of an assumption for mainstream education. The reforms will set that in stone. Children’s legal right to an education that meets their individual needs will be replaced by nationally defined packages that do not reflect the wide spectrum of special educational needs and that have little scope for enforcement, appeal or input from parents and children.",
+   "name": "Lincoln Jopp",
+   "party": "Con",
+   "seat": "Spelthorne"
+  },
+  {
+   "who": "Dr Roz Savage (South Cotswolds) (LD)",
+   "member_id": 5352,
+   "type": "Contribution",
+   "text": "A grandmother in South Cerney is raising five grandchildren, all with complex needs. The youngest one, who is non-verbal, has just been refused a place at the same school as his siblings, in Cheltenham. Does the hon. Gentleman agree that, under these proposals, councils could refuse to place a child with their siblings purely on the grounds of cost? Does he also agree that the child’s needs must count for more than the cost?",
+   "name": "Dr Roz Savage",
+   "party": "LD",
+   "seat": "South Cotswolds"
+  },
+  {
+   "who": "Lincoln Jopp",
+   "member_id": 5332,
+   "type": "Contribution",
+   "text": "While I cannot comment on the individual case the hon. Member mentions, I sympathise greatly when siblings are denied that opportunity because of cost. Homogeneous individual support plans will, in most cases, replace education, health and care plans. EHCPs will be available only for those with the most complex needs, but there has been no clear explanation of the criteria. Joseph, who is 13, has a severe learning disability and autism and is non-verbal, and he requires immense support with all aspects of self-care. The local authority agrees that he requires a severe learning disability school, but his mother was told that there were not enough places at SLD schools, and that if a place cannot be found, he will have to be placed in mainstream education with “extra support”. With the best will in the world, that will never be feasible. Would Joseph be considered to have the most complex needs under this new system? We do not know. The Government’s one-size-fits-all reforms are in danger of making an already dire situation worse. Children who currently have an EHCP, which is supposed to be legally binding, are still not getting the right support. What will happen when EHCPs are all ",
+   "name": "Lincoln Jopp",
+   "party": "Con",
+   "seat": "Spelthorne"
+  },
+  {
+   "who": "Linsey Farnsworth (Amber Valley) (Lab)",
+   "member_id": 5107,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. I thank my hon. and learned Friend the Member for Folkestone and Hythe (Tony Vaughan) for his excellent opening speech. In September last year, we debated a petition relating to assessments and support for children with SEND. In that debate, I raised the continued failings of Derbyshire county council to adequately address SEND. The Minister knows from our many discussions the huge impact this issue has had on families in Amber Valley, but sadly not enough progress has been made since that debate, and parents still have to battle for their children to receive the SEND provision they are entitled to in Derbyshire.",
+   "name": "Linsey Farnsworth",
+   "party": "Lab",
+   "seat": "Amber Valley"
+  },
+  {
+   "who": "Catherine Atkinson (Derby North) (Lab)",
+   "member_id": 5143,
+   "type": "Contribution",
+   "text": "Parents and carers have to navigate a SEND system that too often requires them to fight for the support they are entitled to. Lengthy disputes and tribunal processes place them under huge emotional and often financial pressure, while their children are often out of education for months, if not years. Does my hon. Friend agree that we should not accept a system where exercising a legal right depends on a family’s ability to endure a long legal battle?",
+   "name": "Catherine Atkinson",
+   "party": "Lab",
+   "seat": "Derby North"
+  },
+  {
+   "who": "Linsey Farnsworth",
+   "member_id": 5107,
+   "type": "Contribution",
+   "text": "I agree entirely with my hon. Friend and neighbour. I cannot tell you, Mrs Hobhouse, how many families in Derbyshire talk about this being a fight and a battle, and about how exhausting it is. The situation in Derby and Derbyshire is unacceptable. I recently met the east midlands regional director at the Department for Education, and we discussed the recent monitoring inspection of Derbyshire’s SEND provision. That showed that ineffective action has been taken two of the priority actions identified at the initial inspection. The findings exactly mirrored what my office hears day in, day out: that children and young people with SEND still wait far too long for an assessment of their needs and for an EHCP, that more than half of annual reviews are not completed in the required timeframes and that communication with parents is still abysmal.",
+   "name": "Linsey Farnsworth",
+   "party": "Lab",
+   "seat": "Amber Valley"
+  },
+  {
+   "who": "John Milne (Horsham) (LD)",
+   "member_id": 5329,
+   "type": "Contribution",
+   "text": "After a period in which my own county of West Sussex was delivering no EHCPs at all within a 20-week period, things are now improving, which is great, but these promises mean nothing without proper funding. West Sussex faces an impossible deficit of £500 million by 2028, so does the hon. Member agree that we must look again at some formula for national funding? As it stands, this is literally unachievable.",
+   "name": "John Milne",
+   "party": "LD",
+   "seat": "Horsham"
+  },
+  {
+   "who": "Linsey Farnsworth",
+   "member_id": 5107,
+   "type": "Contribution",
+   "text": "I cannot comment on the details of the situation with the hon. Gentleman’s council, but the previous Government underfunded local authorities for many years, and I hope that will change in due course. At the meeting, I secured an agreement that MPs will be able to meet the Department regularly. That will ensure that the Government hear Amber Valley families’ voices. In the debate last September, I asked the Minister to confirm that the proposed reforms will contain legal protections for families who desperately need support. She said: “There will always be a legal right to additional support for children and young people with special educational needs.” —[ Official Report, 15 September 2026; Vol. 772, c. 524WH.] But residents in my constituency, including the nearly 200 who signed the petition, are still worried about the potential weakening of rights and legal support for children with SEND. Who can blame them, given that the legal protections are their only assurance in Derbyshire at present, and that the system is failing them time and again? How will the Minister ensure that Derbyshire county council is held to account for improving its delivery of SEND provision? What assuranc",
+   "name": "Linsey Farnsworth",
+   "party": "Lab",
+   "seat": "Amber Valley"
+  },
+  {
+   "who": "Claire Young (Thornbury and Yate) (LD)",
+   "member_id": 5140,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. I thank all my constituents who signed the petition and urged me to attend the debate. Earlier this year, I hosted a roundtable to help my constituents to submit evidence about their lived experience to the SEND White Paper consultation. They were concerned that the Government intend to strip away the legal rights that allow families to fight an unfair system. The child of my constituent Sophie has complex SEN needs. Although his needs were recognised in nursery as far back as 2022, he will start his placement in a specialist school next September after being out of education for two academic years. Sophie secured that place only after waiting 17 months for a tribunal. The tribunal told her that section 19 arrangements fall outside its jurisdiction and scope, so it could not make a decision about an interim education package to ensure he gets an education in the meantime. That responsibility remains with the local authority. The local authority has a separate legal duty under section 42 of the Children and Families Act 2014 to secure the special educational provision specified in section F of his EHCP. Neither duty is be",
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate"
+  },
+  {
+   "who": "Mr Lee Dillon (Newbury) (LD)",
+   "member_id": 5310,
+   "type": "Contribution",
+   "text": "My hon. Friend mentions the state’s failure rate at SEND tribunals. Surely the lesson is not that families have too many rights, but that too often they need those rights to get the support the child is entitled to.",
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury"
+  },
+  {
+   "who": "Claire Young",
+   "member_id": 5140,
+   "type": "Contribution",
+   "text": "I absolutely agree—100%. We cannot give the state all the tools and leave parents powerless. Most importantly, we cannot leave children without an education for prolonged periods. If, as the Government assert, missing a single day of school costs a child an estimated £750 in lifetime earnings, by their own logic the Government, local authorities and other state bodies owe a considerable debt to the children who have lost months of education because of their delays and failures. I urge the Government to retain and strengthen parents’ rights to ensure their children get an education. I urge them to fund schools, local authorities and other agencies so that they can fulfil their legal duties.",
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate"
+  },
+  {
+   "who": "Wera Hobhouse (in the Chair)",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "Order. I call David Simmonds—hang on, I think I need to call a Labour Member. I call Connor Naismith. I do apologise; I was not paying attention. David Simmonds is next.",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "Connor Naismith (Crewe and Nantwich) (Lab)",
+   "member_id": 5273,
+   "type": "Contribution",
+   "text": "I thank every single one of the 764 of my constituents who signed the petition. That is the second highest number of signatures by constituency in the entire country, which reflects the fact that the legal right of children with SEND to access support is a pressing issue that affects many families across my constituency. The schools White Paper sets out a bold vision for SEND: a refocus on local provision within mainstream education and a significant reduction in the barriers to accessing support. I recognise that SEND provision often requires a multidisciplinary approach. I want to highlight the work of local charity Hope4More in my constituency, which provides children with SEND who are at risk of dropping out of school with a lifeline outside the classroom. I encourage the Minister to look at the work it does when considering these reforms. Sadly, many families have come to rely on the legal framework of an EHCP to secure the services their child needs. Every child diagnosed with SEND will have a legal right to an individual support plan from September 2029—a welcome expansion of support—with EHCPs reserved for students with the most complex requirements. I encourage the Ministe",
+   "name": "Connor Naismith",
+   "party": "Lab",
+   "seat": "Crewe and Nantwich"
+  },
+  {
+   "who": "Wera Hobhouse (in the Chair)",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "Order. Some Members have left the room—because of the popularity of the debate, they probably thought they would never get in. Unusually, I am now increasing the time limit to three minutes. I call David Simmonds.",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "David Simmonds (Ruislip, Northwood and Pinner) (Con)",
+   "member_id": 4872,
+   "type": "Contribution",
+   "text": "Timing is everything, Mrs Hobhouse; that affords me the opportunity to say what a pleasure it is to serve under your unexpected chairmanship this afternoon. Those of us who have been around in the education system for a long time will remember the previous transition from statutory statementing to the education, health and care plan system we have today. In that context, I wish the Government luck with reforming the system, which I think everyone in the room recognises needs significant reform. I have three points to put to the Minister that I hope will be considered as the Government ponder their way forward. First, one of the key strengths of the EHCP system is that it brings together the different statutory services, but one of its key weaknesses is that beyond the local authority, which has the duty to issue the plan, the NHS, the care system and other providers have different regulations, different rules and different incentives. Many of us will have seen, when we look below the bonnet at families who are struggling with an EHCP, that there is often a failure, in particular by the NHS, to provide the identified support.",
+   "name": "David Simmonds",
+   "party": "Con",
+   "seat": "Ruislip, Northwood and Pinner"
+  },
+  {
+   "who": "Gregory Stafford",
+   "member_id": 5351,
+   "type": "Contribution",
+   "text": "One of the key things that could bring together all the things my hon. Friend is talking about is the workforce plan. The Government promised it last summer. It has been delayed and delayed again. The last time we asked the Secretary of State, she said it would come “in the new year”. The real problem here is that if we do not have a workforce plan that meets the needs of the NHS, education and local authorities, the whole system will collapse.",
+   "name": "Gregory Stafford",
+   "party": "Con",
+   "seat": "Farnham and Bordon"
+  },
+  {
+   "who": "David Simmonds",
+   "member_id": 4872,
+   "type": "Contribution",
+   "text": "My hon. Friend makes a powerful point to which I am sure the Minister will respond. A situation where other players in the system that are critical to the delivery of a child’s statutory needs are not subject to the same degree of oversight or rigour remains a significant weakness. That also applies to some of the learning from not only the court system but the care system. For example, we have to juggle the consequences for some of my constituents when a child has to come into the care system because a residential school placement cannot be provided. When the Minister sums up, can she also respond to some of the financial pressures that I know her Department and other Ministries are placing on local authorities at the moment? We know that the Government have just paid around 90% of the historic deficits of local authorities. However, even with that, there is a prediction that 75% of those top-tier councils may hit the point of bankruptcy —a section 114 notice—by 2027. Can she tell us whether the Government will extend the statutory override to account for the SEND overspends? Can the Minister comment on the great pressure that her officials are placing local authorities under to r",
+   "name": "David Simmonds",
+   "party": "Con",
+   "seat": "Ruislip, Northwood and Pinner"
+  },
+  {
+   "who": "Helen Hayes (Dulwich and West Norwood) (Lab)",
+   "member_id": 4510,
+   "type": "Contribution",
+   "text": "It is a pleasure to see you in the Chair today, Mrs Hobhouse. I thank my hon. and learned Friend the Member for Folkestone and Hythe (Tony Vaughan) for opening the debate. I also thank Tee-Jay for starting the petition, and everybody who has signed it. This debate about rights and accountability goes to the heart of what the Government are seeking to do with their SEND reforms. The Education Committee, which I chair, conducted our inquiry, “Solving the SEND Crisis”, in 2025. On the basis of evidence from hundreds of parents and carers across the country, we concluded that the current system is broken; that access to support, and access to redress when things go wrong, are inequitable; and that children with special educational needs and disabilities are being routinely failed in our education system. Our current system, based on the Children and Families Act 2014, is a rights-based system. The Act was a well-intentioned attempt to guarantee support for children, but it failed in its mission. It did not anticipate need going up to the level that it has, and it was not backed up by a funding mechanism to support rising levels of need.",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood"
+  },
+  {
+   "who": "Anneliese Dodds (Oxford East) (Lab/Co-op)",
+   "member_id": 4657,
+   "type": "Contribution",
+   "text": "Hundreds of constituents have contacted me about issues with SEND provision in Oxfordshire, including massive tribunal backlogs, delays at every level of the system and inconsistent provision. They feel that time is running out for their children. Does my hon. Friend agree, on the basis of her Committee’s work, that we urgently need to see reform?",
+   "name": "Anneliese Dodds",
+   "party": "Lab/Co-op",
+   "seat": "Oxford East"
+  },
+  {
+   "who": "Helen Hayes",
+   "member_id": 4510,
+   "type": "Contribution",
+   "text": "I agree that reform in this area is urgent, and it must also be the right reform, so I hope the Government have been taking some time to that end. The reforms to the education system that happened simultaneously with the 2014 Act have also made it harder to deliver, tying local education authorities’ hands on admissions and place planning, and failing to guarantee any accountability for the healthcare part of the system, which is so important for meeting children’s needs. Our report recommended wholesale reform of the education system to deliver a mainstream school system that can meet the needs of children with SEND who are already in it, and currently being failed by it.",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood"
+  },
+  {
+   "who": "Graham Stuart (Beverley and Holderness) (Con)",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "Will the hon. Lady give way?",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Helen Hayes",
+   "member_id": 4510,
+   "type": "Contribution",
+   "text": "I will not give way again, if that is okay, due to the time pressures. The recommendations included expanding the number of specialist school places for children who need them, increasing access to expertise in the system and making health services accountable. The Government took forward some of those recommendations in the reforms that were published for consultation. We welcome their intentions to ensure an inclusive mainstream, experts at hand, additional funding for specialist places and the adapted curriculum announced today, but my Committee is concerned about the proposed changes to accountability mechanisms. While the Government’s intention to create a system that works for every child is very welcome, parents and carers should not have to battle again and again for the support that their child needs. No public service is ever perfect 100% of the time. There will be times when even a much-improved system fails. When that happens, a legally protected, rights-based recourse to redress will remain important. That is why my Committee has continued to press the importance of legal rights and binding accountability in the SEND system. We recommended no change to the tribunal but",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood"
+  },
+  {
+   "who": "Sir Iain Duncan Smith (Chingford and Woodford Green) (Con)",
+   "member_id": 152,
+   "type": "Contribution",
+   "text": "It is always a pleasure to serve under your stewardship, Mrs Hobhouse. Many of my points have been made; I will try not to repeat many of them, but I am in agreement with pretty much everything that has been said so far. On many occasions, I have met parents and various organisations in Redbridge and in Waltham Forest—two very different councils with two very different approaches to meeting the needs of those parents. In a way, Redbridge council was literally in special needs in the end, because it had so discounted the idea of needing to help parents through the SEND mechanism that it had pretty much collapsed. Parents were left having to fight for scraps of help and support, which must not be allowed in future. I have raised this on the Floor of the House: it is all well and good to set a programme of change that will help parents with children who have special needs, but the reality is that, in the end, it comes down to councils and local authorities being able to pursue it with the same importance that a Government may lend to it, and that has not been the case for some considerable time. The main thing that I wanted to raise is that time and again, when I went around visiting ",
+   "name": "Sir Iain Duncan Smith",
+   "party": "Con",
+   "seat": "Chingford and Woodford Green"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "Does my right hon. Friend have the same misgivings that I do about a rights-based system? It seems a fundamental thing that everybody would want, except that it leads to legal challenge, defensive behaviour by local authorities and schools, and a huge amount of the funding available being spent on those activities rather than on looking after the interests of children with special educational needs. Perhaps we need a radical change to our outlook, even if that might be rather hard to sell to the public.",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Sir Iain Duncan Smith",
+   "member_id": 152,
+   "type": "Contribution",
+   "text": "I understand my right hon. Friend’s concerns about rights being named endlessly. Rights are only any good if they are backed up by responsibilities for those who are meant to enforce those rights for the parents. I hate to think of parents, with some of the worst conditions that they can possibly imagine for their children, having to continue the fight with everybody while trying to work and to get their own care in. There are stories about parents picking up their children who are covered in faeces because the school did not have the right support for them. Those are horrifying stories, but they are the reality.",
+   "name": "Sir Iain Duncan Smith",
+   "party": "Con",
+   "seat": "Chingford and Woodford Green"
+  },
+  {
+   "who": "Ms Stella Creasy (Walthamstow) (Lab/Co-op)",
+   "member_id": 4088,
+   "type": "Contribution",
+   "text": "I am sure that the right hon. Member would, like me, pay tribute to the Waltham Forest Parent Forum, which has done exactly that. He will also share my concerns, which the forum has raised too, not just about the need to get SEND funding to the frontline in Waltham Forest, but about the increasing number of stories of children with special educational needs being sanctioned for non-attendance—that is the first engagement with their needs that is happening on the ground. If we get reform right, that will stop as well, will it not?",
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow"
+  },
+  {
+   "who": "Sir Iain Duncan Smith",
+   "member_id": 152,
+   "type": "Contribution",
+   "text": "I agree with my constituency neighbour; we have both battled through all this. There are very different problems in the two councils, which leads me to worry that parents will not be treated equally all the way through the council system. She is right, and I give her and those organisations my greatest support in that regard. The reality is that we have a group of parents who have had to fight and struggle for much. When the changes were originally made, there were high hopes that they would work, but if plans are not made for how the process is run, the reality is that the chain will break down somewhere along the line. A council will think that it is not as important as it is and basically turn it over, as was done in Redbridge, to part-time workers—people who come in as consultants, and not people who have been there for a period or who really know or care about the parents. That was a total collapse, and at the end of the day, the people who suffer are the parents. I have a criticism of the consultation: almost all the parents told me that it was not long enough for them to get their opinions and views across. It was very difficult to get through the bureaucratic chain, and man",
+   "name": "Sir Iain Duncan Smith",
+   "party": "Con",
+   "seat": "Chingford and Woodford Green"
+  },
+  {
+   "who": "Warinder Juss (Wolverhampton West) (Lab)",
+   "member_id": 5230,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. We would all agree in this House that the SEND system is under enormous strain and in need of reform. Families are facing lengthy waits for assessments, schools are under increasing pressure to provide adequate SEND support, and local authorities face significant financial challenges. As a result, support is not delivered early enough, and too many families are forced to fight for provisions that should already be in place to ensure that their children thrive. Many parents tell me that they are battling against the system rather than being supported by it. One of my constituents—this is a common example—has had her education severely adversely impacted because she has not been able to secure appropriate educational provision. She has been forced to go to a tribunal, which has had a significant impact on the entire family’s physical and emotional wellbeing. We must understand that reform to the SEND system must be centred on families and a recognition that parents are experts in their own children’s needs.",
+   "name": "Warinder Juss",
+   "party": "Lab",
+   "seat": "Wolverhampton West"
+  },
+  {
+   "who": "Jess Brown-Fuller",
+   "member_id": 5335,
+   "type": "Contribution",
+   "text": "I want to pick up on the hon. Member’s use of the word “battle”. All the parents I have spoken to in my constituency are constantly using the words “battle” and “fight”. They already feel that they are fighting with one hand tied behind their back, and the whole process is adversarial. Does he agree that it is totally understandable that parents are panicking at the idea of the one mechanism they have—the legal right to a tribunal—being stripped back when they have no trust in a system that pits them into a battle?",
+   "name": "Jess Brown-Fuller",
+   "party": "LD",
+   "seat": "Chichester"
+  },
+  {
+   "who": "Warinder Juss",
+   "member_id": 5230,
+   "type": "Contribution",
+   "text": "I agree with the hon. Member; that is absolutely correct. Many parents tell me that the proposed changes should not make it even harder to challenge decisions independently; they want the existing routes of appeal to remain. I have heard of many families whose child’s assessment was initially refused, but, when they went to the tribunal or to mediation, the decision was overturned. In Wolverhampton, over 90% of cases are eventually overturned on appeal in favour of parents. Those independent appeal mechanisms should be protected. Parents value education, health and care plans because they are tailored to the needs of their individual child and create a legal entitlement to support. Parents are seeking reassurance that a reformed EHCP system will continue to provide robust, enforceable protections. I of course welcome the Government’s extra £1 billion of funding, but there are legitimate concerns about capacity in the system. There are simply not enough specialist school places available. Greater inclusion must be matched by properly trained staff, specialist expertise and adequate resources.",
+   "name": "Warinder Juss",
+   "party": "Lab",
+   "seat": "Wolverhampton West"
+  },
+  {
+   "who": "Alex Brewer (North East Hampshire) (LD)",
+   "member_id": 5263,
+   "type": "Contribution",
+   "text": "Parents in North East Hampshire tell me repeatedly that they want their children with special educational needs to attend mainstream settings, but often those schools lack capacity or the specialist skills. Does the hon. Gentleman agree that if we are serious about creating an inclusive education system, mainstream schools must be properly funded and supported to deliver it?",
+   "name": "Alex Brewer",
+   "party": "LD",
+   "seat": "North East Hampshire"
+  },
+  {
+   "who": "Warinder Juss",
+   "member_id": 5230,
+   "type": "Contribution",
+   "text": "I completely agree. I have gone into schools and spoken to teachers who want to be able to provide that support and inclusivity but are concerned about not having the expertise or proper resources to do so. I have three basic questions for the Minister. First, how will the Government ensure that existing legal protections are maintained while they deliver their ambitions for inclusion and early intervention? Secondly, how will individual support plans be enforced if the support is not delivered, and what independent routes of redress will remain for families? Finally, what safeguards will be in place for children who require specialist provision or support that falls outside the nationally determined packages? Families in my constituency do not oppose change, but we need to be able to reassure them that the Government will enact reforms that strengthen support, preserve accountability and better meet the needs of SEND children across the country. We must get this right. SEND needs are not properly met at the moment. Our young people are more likely to experience poor educational outcomes, fall out of education altogether and then face barriers to employment later in life if we do n",
+   "name": "Warinder Juss",
+   "party": "Lab",
+   "seat": "Wolverhampton West"
+  },
+  {
+   "who": "Adam Dance (Yeovil) (LD)",
+   "member_id": 5191,
+   "type": "Contribution",
+   "text": "I thank the hundreds of my constituents who signed the petition, and the many more who have been campaigning with me. I declare an interest as chair of the APPG on attention deficit hyperactivity disorder and of the APPG for SEND parent and carer expertise. Jon from Brympton wrote to me about how he found out as an adult that he had dyslexia and ADHD. For his nephew, it was different: his sister and her husband got him an EHCP, but they only got him into the secondary school that he needed by starting the tribunal process to ensure that the EHCP was honoured. They were lucky, but that came at real financial cost to Jon’s sister and her husband, both of whom work part-time due to caring for their son. Chelsea from Chard has not been so lucky. She had hoped to go to a special school, but, after more than a year of back and forth, the council rejected that placement. Now, the only way that she can get into a school that can support her more complex needs is by challenging the decision at tribunal. The case was supposed to be heard in the coming weeks, but it has been delayed until November 2027. In both those cases, it is clear that mainstream settings are failing SEND children and th",
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil"
+  },
+  {
+   "who": "Shockat Adam (Leicester South) (Ind)",
+   "member_id": 5120,
+   "type": "Contribution",
+   "text": "On the point about tribunals—they are so adversarial, yet more than 90% of cases go in the family’s favour in the end anyway —does the hon. Member agree that we would save ourselves so much time, money and effort if we just got the process right in the first place?",
+   "name": "Shockat Adam",
+   "party": "Ind",
+   "seat": "Leicester South"
+  },
+  {
+   "who": "Adam Dance",
+   "member_id": 5191,
+   "type": "Contribution",
+   "text": "I totally agree; so much time and money are wasted through not doing the right thing at the beginning. There is so much to say and so many more stories from Yeovil to share, but in the interest of time, I will wrap up with a few questions.",
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil"
+  },
+  {
+   "who": "Andrew George (St Ives) (LD)",
+   "member_id": 227,
+   "type": "Contribution",
+   "text": "Was my hon. Friend not encouraged by the remarks of the Chair of the Select Committee, the hon. Member for Dulwich and West Norwood (Helen Hayes)? She made it clear that the legal protection of parents’ ability to appeal when they feel a decision is wrong should be retained and that the Government should think again in that regard.",
+   "name": "Andrew George",
+   "party": "LD",
+   "seat": "St Ives"
+  },
+  {
+   "who": "Adam Dance",
+   "member_id": 5191,
+   "type": "Contribution",
+   "text": "My hon. Friend must be reading my mind—I will come on to that point in a second. For a universal offer to work, we need to be able to identify every child’s needs early on. Can the Minister update us on the progress of projects developing universal screening, which she knows I am passionate about? For classrooms to be accessible, schools need the tools to make them so. Can the Minister update us on progress towards better continuing professional development training for teachers? What investment is going into more teaching assistants, occupational therapists and assisted technology for schools? At the same time, we cannot just keep putting more burdens on schools. What work is being done to cut out unnecessary admin for teachers? It is still unclear how more specialised provision packages will work and will not be one-size-fits-all packages that are not needs-led. I am also really concerned that support for Experts at Hand and inclusion bases could become a postcode lottery. We need a clear commitment that rural schools will get the funding and resources to make those work. Let us forget about No. 10 North and have a “No. 10 Rural”. Ultimately, what SEND families need is a promise ",
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil"
+  },
+  {
+   "who": "Samantha Niblett (South Derbyshire) (Lab)",
+   "member_id": 5150,
+   "type": "Contribution",
+   "text": "It is an honour to speak in this debate, and I congratulate Tee-Jay on securing it. I recognise the 117,000 people, including 220 of my constituents, who signed the petition. My hon. Friend the Member for Amber Valley (Linsey Farnsworth) laid out our shared criticisms of and frustrations with Derbyshire county council, which is getting additional financial support for debt from this Labour Government to help it to deliver better SEND provision. The Minister knows that I prioritise SEND in South Derbyshire, and I am grateful that she holds regular stakeholder meetings for us all to share insights with each other. As I have shared previously, parents are concerned about proposals for specialist packages. How do we avoid boxing children into categories, when their needs are complex, overlapping and individual?",
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire"
+  },
+  {
+   "who": "Kevin Bonavia (Stevenage) (Lab)",
+   "member_id": 5051,
+   "type": "Contribution",
+   "text": "A few months ago, I held a roundtable for parents, educators and children affected by SEND. Those people said many things, but one phrase stuck with me: as my hon. Friend was saying, not every child fits a system, but every child deserves a system that fits them. That is why I welcome the flexibility that individual support plans might provide, but as my hon. Friend the Member for Leeds South West and Morley (Mark Sewards) said, what certainty do parents have if mediation breaks down?",
+   "name": "Kevin Bonavia",
+   "party": "Lab",
+   "seat": "Stevenage"
+  },
+  {
+   "who": "Samantha Niblett",
+   "member_id": 5150,
+   "type": "Contribution",
+   "text": "Many of us have held roundtables with desperately concerned parents and professionals who are craving that security; I will come on to that in more detail shortly. As I said, children have overlapping and individual needs. Who designs the packages, who delivers them and what happens when they fail? We must not allow standardisation to override individual need or prevent children from accessing therapies that can be transformative. One parent in my constituency, Keeley, asked how children could possibly be categorised when diagnoses and the ways that children present are so varied. She spent 22 months fighting for the right provision for her child, and the situation was only resolved four weeks before the tribunal date. She described the impact on her wellbeing as profound and told me that she is terrified of facing the same battle for her younger child. That brings me to the central issue in the petition.",
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire"
+  },
+  {
+   "who": "Baggy Shanker (Derby South) (Lab/Co-op)",
+   "member_id": 5176,
+   "type": "Contribution",
+   "text": "We know that too many SEND families are going to tribunal, often as a last resort in their fight to secure a school place for their child. That cannot be right. Derby residents tell me that they are stuck in long queues and are waiting months—sometimes, it is more likely to be years. During that time, their child misses out on valuable education. Does my hon. Friend agree that leaving our SEND children on waiting lists, while they lose valuable education time, is something that needs to stop, and that the system has to be reformed?",
+   "name": "Baggy Shanker",
+   "party": "Lab/Co-op",
+   "seat": "Derby South"
+  },
+  {
+   "who": "Samantha Niblett",
+   "member_id": 5150,
+   "type": "Contribution",
+   "text": "My hon. Friend is absolutely right. Any situation where children are out of education for an extreme period is a damning indictment of this country. Equally, as my hon. Friend the Member for Walthamstow (Ms Creasy) talked about, in the incredibly powerful short film “Unauthorised Absence”, a huge amount of blame is put on a parent trying to navigate a broken system, who then incurs additional financial costs. Tribunals are not the first choice for SEND families; they are their last resort and often the only reliable way to secure the right provision. Many children are in appropriate placements today because of tribunal decisions. I am particularly concerned about proposals that would remove the tribunal’s power to name a specific school. If trust from families to get these decisions right is already so low, surely legal protections become more important, not less. Tilly told me that her child, Harry, is thriving in an independent special school that is the only setting available to meet his needs, yet she lives with the constant fear that the local authority could seek to move him. She said: “If we lose these rights, who will be accountable when it comes to the EHCP provision?” Tha",
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire"
+  },
+  {
+   "who": "Mr Lee Dillon (Newbury) (LD)",
+   "member_id": 5310,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. I thank you on behalf of the whole Chamber for forgoing your speaking rights in order to chair this debate so that our constituents could be heard. I also thank Tee-Jay and the 117,000 petitioners for bringing this vital debate forward; that includes the 359 of my constituents who signed the petition, many of whom are currently sat in the High Horse pub in Newbury watching a livestream of this debate. After visits to schools, speaking to families at Dingley’s Promise roundtables and sessions at Newbury SEND parent-carer café, I have seen the life-changing impact of appropriate support for children with SEND. Earlier this year, I surveyed families across my constituency. Hundreds shared their experiences: 75% of respondents told me that their child had gone without suitable education because their needs had not been met, 89% of parents reported severe or ongoing stress and a third of parents reported having stopped working altogether to support their child.",
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury"
+  },
+  {
+   "who": "Gregory Stafford",
+   "member_id": 5351,
+   "type": "Contribution",
+   "text": "Did the hon. Member’s survey include anything about home schooling? A lot of parents take their special educational needs children into home schooling, sometimes through choice, but often because they do not have the support from the local authority. Kate from Nurtured Neuro Kids in my constituency says that she does not think home schoolers are getting support from this Government. Did the hon. Member’s survey include anything on that?",
+   "name": "Gregory Stafford",
+   "party": "Con",
+   "seat": "Farnham and Bordon"
+  },
+  {
+   "who": "Mr Dillon",
+   "member_id": 5310,
+   "type": "Contribution",
+   "text": "We did not ask about home schooling specifically, but I know of many parents who have taken their children out of mainstream education because they did not have the support they felt they needed and the only way they as parents could stand up for their children was to educate them directly.",
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury"
+  },
+  {
+   "who": "Jess Brown-Fuller",
+   "member_id": 5335,
+   "type": "Contribution",
+   "text": "When I have brought families together to talk to the cabinet member for children and family services or held roundtables, I have frankly been horrified at the number of parents sat in the room who have had to give up work who are educational psychologists, teachers and nurses. There is a perverse incentive: we are losing these people from industries where they are desperately needed, because they are having to look after their own children. Does my hon. Friend agree that, if we put the funding in, it will pay dividends, because all those parents who are desperate to go back to work will be able to do so?",
+   "name": "Jess Brown-Fuller",
+   "party": "LD",
+   "seat": "Chichester"
+  },
+  {
+   "who": "Mr Dillon",
+   "member_id": 5310,
+   "type": "Contribution",
+   "text": "I absolutely agree. In a way, it is the same as the economic argument for making sure that we fund the NHS properly, because we would get people back into work; if we fund education properly, those parents can get back into work too. They are sacrificing their careers and showing immense determination to navigate a system that too often ends in dead ends and delays. But for so many, that determination has now turned to real fear—fear that the Government’s approach to reforms will strip away the legal protections that they have fought so hard to secure.",
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury"
+  },
+  {
+   "who": "Alison Bennett (Mid Sussex) (LD)",
+   "member_id": 5283,
+   "type": "Contribution",
+   "text": "I wonder whether my hon. Friend’s survey also looked at the impact on siblings in families where children have special educational needs. I am the chair of the all-party parliamentary group on young carers, and our committee has found massive impacts both on school attainment and on their going into work when they reach adulthood. Does he agree that young carers pay a heavy price as well?",
+   "name": "Alison Bennett",
+   "party": "LD",
+   "seat": "Mid Sussex"
+  },
+  {
+   "who": "Mr Dillon",
+   "member_id": 5310,
+   "type": "Contribution",
+   "text": "I absolutely agree with my hon. Friend. I am conscious of time and of others wanting to speak, so I will end by asking the Minister to give families in Newbury and across the country a simple assurance today that the reforms will not leave them with rights that are weaker and less enforceable than those they have now. Everyone in this room wants SEND reform to work. We recognise the sheer scale of the challenge that the Minister faces, but reform must strengthen existing rights and not weaken them.",
+   "name": "Mr Dillon",
+   "party": "LD",
+   "seat": "Newbury"
+  },
+  {
+   "who": "Sojan Joseph (Ashford) (Lab)",
+   "member_id": 5247,
+   "type": "Contribution",
+   "text": "This is an important debate, and I am grateful to my hon. and learned Friend the Member for Folkestone and Hythe (Tony Vaughan), who is my constituency neighbour, for introducing it on behalf of the Petitions Committee. I am also grateful to the 259 constituents from Ashford, Hawkinge and the nearby villages who signed the e-petition. As the Government continue with much-needed reform of the SEND system, it is important that the concerns of parents, carers and others with direct experience of the system are heard and addressed. One of the most important aims of the reforms must be to bring an end to the lengthy, bureaucratic and often adversarial process that too many families are forced to navigate in order to secure the support that their child deserves. For far too many parents and carers, obtaining appropriate provision becomes a battle of persistence rather than a straightforward process centred on the needs of the child. Families should not have to spend months or even years navigating complex procedures, repeatedly advocating for support that should be available from the outset.",
+   "name": "Sojan Joseph",
+   "party": "Lab",
+   "seat": "Ashford"
+  },
+  {
+   "who": "Jacob Collier (Burton and Uttoxeter) (Lab)",
+   "member_id": 5077,
+   "type": "Contribution",
+   "text": "One of the live issues in Staffordshire is the change to a digital families hub, which at the moment means that families are locked out of seeing their cases. Does my hon. Friend agree that Staffordshire county council urgently needs to fix this issue, and that Ofsted needs to be live to the issue of digitisation and ensure that it is part of the assessment process?",
+   "name": "Jacob Collier",
+   "party": "Lab",
+   "seat": "Burton and Uttoxeter"
+  },
+  {
+   "who": "Sojan Joseph",
+   "member_id": 5247,
+   "type": "Contribution",
+   "text": "I agree with my hon. Friend; my constituents often encounter similar issues with Kent county council and raise them with me. A reformed system must be more responsive, transparent and accessible, ensuring that children and young people receive the help they need at the earliest opportunity, and allowing families to focus on supporting their child rather than fighting for the services they need.",
+   "name": "Sojan Joseph",
+   "party": "Lab",
+   "seat": "Ashford"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "The hon. Gentleman is giving a powerful speech on the need for children’s needs to be met but, given that we have had a seven-fold increase in the number of tribunal cases over the last nine years at the same time as there has been a doubling of the budget, what in the system does he think needs to change? Given that nearly every speaker in the room wants to retain exactly the same legal rights, against an imperfect—if not impossible—funding position from the Government’s point of view, what on earth is the solution? At the moment, all I hear is everyone calling for more of the same, but the same has brought us to this terrible position right now.",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Sojan Joseph",
+   "member_id": 5247,
+   "type": "Contribution",
+   "text": "My understanding is that parents were sent to tribunals just so that local authorities could buy some time, because local authorities knew that 90% of the tribunals ruled in favour of parents. Sending parents to tribunals was unnecessary; it was just a delaying tactic for the local authorities to buy some time, rather than meeting the children’s needs. Although SEND tribunals will remain an important legal safeguard for families, I welcome the Government’s proposal to strengthen mediation services, and to encourage earlier and more constructive engagement between local authorities, schools and parents. Too often, disagreements escalate into lengthy adversarial disputes, which creates additional stress for families and delays the support that children and young people require. By strengthening mediation, I hope that we can create a more collaborative approach that enables all parties to work together to identify practical solutions that are in the best interests of the child. Schools are going to play an important role in the proposed SEND reform, so they should be adequately resourced. I ask my hon. Friend the Minister to ensure that the Government give particular consideration to ",
+   "name": "Sojan Joseph",
+   "party": "Lab",
+   "seat": "Ashford"
+  },
+  {
+   "who": "Sarah Dyke (Glastonbury and Somerton) (LD)",
+   "member_id": 4995,
+   "type": "Contribution",
+   "text": "For some children in rural areas the right specialist setting can be many miles away and parents already face long journeys and battles over school transport—that is certainly the case in large parts of my constituency. Does the hon. Member agree that removing school choice would hit rural families hardest, leaving children in settings that simply cannot meet their needs?",
+   "name": "Sarah Dyke",
+   "party": "LD",
+   "seat": "Glastonbury and Somerton"
+  },
+  {
+   "who": "Sojan Joseph",
+   "member_id": 5247,
+   "type": "Contribution",
+   "text": "I fully agree with the hon. Member. The challenges of rural schools can be particularly acute in supporting pupils with special educational needs and disabilities. Rural schools are rightly expected to meet the needs of all children in their communities, yet they often have fewer resources over which to spread the costs associated with SEND provision. In smaller schools the additional costs of supporting even a small number of pupils with high levels of needs can have a significant impact on their overall finances. Rural schools are often at the heart of their communities, and many go above and beyond to support children with additional needs. They should be empowered to continue to do so through a funding system that properly reflects the realities that they face, and that provides the certainty they need to plan for the long term.",
+   "name": "Sojan Joseph",
+   "party": "Lab",
+   "seat": "Ashford"
+  },
+  {
+   "who": "Iqbal Mohamed (Dewsbury and Batley) (Ind)",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Mrs Hobhouse. In the 2024-25 academic year, English local authorities spent £193 million fighting EHCP appeals yet were successful in just 1.1% of those cases. That extraordinary sum should have been invested in improving support for children with SEND. Instead, it was spent on legal battles with parents over their children. My first ask of the Government is this: what steps can they take to prevent authorities wasting council tax payers’ and taxpayers’ money on those futile appeals? The SEND system is at breaking point. Across the country, families face long delays of one, two, three or more years and inadequate support in just trying to access the education to which their children are entitled.",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Helen Maguire (Epsom and Ewell) (LD)",
+   "member_id": 5336,
+   "type": "Contribution",
+   "text": "A recent SEND inspection by the Care Quality Commission and Ofsted rated Surrey local area partnership as having “inconsistent experiences and outcomes”. A constituent of mine, aged 10, was out of school for six months and received just one hour of mentoring support—so no education at all—while struggling with suicidal thoughts. Does the hon. Member agree that that is totally unacceptable and that every child deserves some educational support, whether that is in or out of school?",
+   "name": "Helen Maguire",
+   "party": "LD",
+   "seat": "Epsom and Ewell"
+  },
+  {
+   "who": "Iqbal Mohamed",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "The hon. Member is absolutely right. No child should be failed by the system. They should be afforded every opportunity to achieve their potential through the appropriate, fit-for-purpose education that they need. In my Dewsbury and Batley constituency, around 40% of new EHCPs are delayed beyond the statutory 20 weeks. All 3,431 children with SEND in my constituency, like every child in this country, deserve the opportunity to unlock their full potential through a good education. I am in this debate to be their voice and the voice of constituents such as Ahmad, whose son Yusuf has autism and complex needs. Because Yusuf’s school is unable to adequately support him, he is regularly sent home. Ahmad has been trying to get Yusuf a place in a SEND school for two years, but has suffered delay after delay. During that time, Yusuf’s health has deteriorated, his education has suffered and his family have had to deal with immense stress and uncertainty about the future. I also think of my constituent Emma, who has been fighting for four years to get the right support for her daughter. She has been forced to stop working to pursue a SEND tribunal, all while carrying unimaginable emotional an",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Daniel Francis (Bexleyheath and Crayford) (Lab)",
+   "member_id": 5184,
+   "type": "Contribution",
+   "text": "At the outset, I need to declare that my wife is a SENCO and that one of our children has an EHCP. The hon. Member has set out some of the problems with the current system, including no health accountability and long delays with EHCPs. In many cases, getting individual support passports correct early on, alongside earlier intervention, will stop many of those problems. Does he agree that the Government need to listen to the small number of concerns heard during the consultation, but also to plough on with those parts of the changes, and get the balance right, based on what we heard in the consultation and the problems that we know are inherent in the system?",
+   "name": "Daniel Francis",
+   "party": "Lab",
+   "seat": "Bexleyheath and Crayford"
+  },
+  {
+   "who": "Iqbal Mohamed",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "I agree with the hon. Member and commend the Government for the steps they are taking to try to reform the system so that it is fair and fit for purpose for the children who it is meant to serve. I agree that there are elements that should be kept, and the Government should be commended for those. The recurring message from my constituents is that they are so afraid of losing their legal right to appeal because the system does not give them the support and outcomes that the child deserves to have right the first time.",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Peter Swallow (Bracknell) (Lab)",
+   "member_id": 5165,
+   "type": "Contribution",
+   "text": "Will the hon. Gentleman give way?",
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell"
+  },
+  {
+   "who": "Iqbal Mohamed",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "I will take one final intervention, because I know that other hon. Members need to speak.",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Peter Swallow",
+   "member_id": 5165,
+   "type": "Contribution",
+   "text": "This is a profoundly important debate, and I completely agree that we need a system with the correct safeguards and legal rights. I wish to press the hon. Gentleman on this point: although I welcome his support for many of the measures the Government are putting forward, will he clarify what he means, because the proposals the Government have put forward do not remove the right for parents to appeal when an EHCP has not been given?",
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell"
+  },
+  {
+   "who": "Iqbal Mohamed",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "The understanding of my constituents and many across the country is that these reforms will either remove or weaken their rights of appeal. If the Government believe that their reforms will be positive, why are they removing those rights? To conclude, I wish to ask the Minister: if children who do not meet undefined complex needs thresholds are moved from legally enforceable EHCPs into ISPs, what enforcement will be available?",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Ms Stella Creasy (Walthamstow) (Lab/Co-op)",
+   "member_id": 4088,
+   "type": "Contribution",
+   "text": "I am delighted to be part of the debate, which I think is doing all of our constituents proud. SEND is one of the issues that brought many of us into Parliament. In the short time I have, I will say that I grew up in a SEND school. My mother worked in that environment, and I saw it at first hand. I pay tribute to the teachers, teaching assistants and those who work around special educational needs; their commitment to those children has been everlasting. Over decades, political parties of all colours have created a system that has silted up those people’s ability to support those kids in the ways they want to. Parents have had to fight through all of that to try to make it work. Reforming the system requires not just the funding—I know the Minister will have heard the strong call for funding—but respect and the recognition that it takes a village to raise a child, and a child with additional needs requires a bigger village. All too often, the system has excluded rather than included the people who can support children. [Emma Lewell in the Chair ] Earlier, I paid tribute to the Waltham Forest Parents Forum. Let me pay tribute to every parent who has worked through that process, and ",
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow"
+  },
+  {
+   "who": "Kerry McCarthy (Bristol East) (Lab)",
+   "member_id": 1491,
+   "type": "Contribution",
+   "text": "I entirely endorse what my hon. Friend said about it taking a village to raise a child. I think we can all acknowledge just how much parents have struggled, the dedication of teaching staff and how children are being failed by delays in decision making. Does she acknowledge that adverse childhood experiences can make this even more of a battle? We need to address the causes of those adverse childhood experiences as well as the special needs.",
+   "name": "Kerry McCarthy",
+   "party": "Lab",
+   "seat": "Bristol East"
+  },
+  {
+   "who": "Ms Creasy",
+   "member_id": 4088,
+   "type": "Contribution",
+   "text": "I completely agree with my hon. Friend. I grew up watching how, although children had different additional needs, the system tried to put them into the same boxes, when trying to understand what they might need to do well in a mainstream system was not the same for different children. We need to see the child, but we also need to see the village around them. Worryingly, I am seeing a crossover between the legitimate concern about making sure that every child is in education—we know that education is a superpower—and the failure to understand that some of those children are so traumatised and struggling so much with mainstream school that their behaviour and their attendance becomes erratic, ending up in fines and sanctions. That breaks down the relationship between the parent and the school. It means that so many parents, who are already at the tail end of their confidence in dealing with education, first see a letter that tells them they have a fine rather than one that offers a plan for helping their child transition through that period of school. I do not doubt the Minister’s commitment to getting this right, but I share the concern that we should reform the system in stages. Wh",
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow"
+  },
+  {
+   "who": "Esther McVey (Tatton) (Con)",
+   "member_id": 4084,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your stewardship, Ms Lewell. I want to acknowledge the 507 Tatton constituents who signed the petition and helped to make today’s debate happen. My constituency sits across three local authority areas: Cheshire East, Cheshire West and Chester, and Warrington. According to the House of Commons Library, the number of pupils with an education, health and care plan across those areas has risen from 3,872 in 2015-16 to 8,846 in 2025-26. That is an increase of 128% in just a decade. That sharp rise reflects growing need and increasing pressures on an already stretched SEND system. Time and again, parents in my constituency tell me the same thing: they feel they are fighting a system rather than being supported by it. Many believe that local authorities too often favour the lowest-cost provision, even when professional advice indicates that a specialist setting would better meet their child’s need. Exhausted parents are forced into a war of attrition simply to secure the basic support their child needs. Right now, families have one vital safeguard, the SEND tribunal, which gives parents an independent way to challenge a local authority’s decision. The Gover",
+   "name": "Esther McVey",
+   "party": "Con",
+   "seat": "Tatton"
+  },
+  {
+   "who": "Daniel Francis",
+   "member_id": 5184,
+   "type": "Contribution",
+   "text": "I will talk from a personal perspective again. I was the leader of the opposition on my council, and my wife was a SENCO employed by a local authority, but we found challenging our own local authority the most difficult process. If parents like us, who are educated and working in the system, find it challenging, what on earth will other parents do? Does the right hon. Member agree that we need a system that is not just about conflict and legal challenges, but that works for everyone, whatever their background, to get the best education for their child?",
+   "name": "Daniel Francis",
+   "party": "Lab",
+   "seat": "Bexleyheath and Crayford"
+  },
+  {
+   "who": "Esther McVey",
+   "member_id": 4084,
+   "type": "Contribution",
+   "text": "The hon. Member talks with great knowledge, and he is right in his considered response. Equally, we need more SEND schools. The truth is that accountability cannot be strengthened by removing independent scrutiny, and a failing system cannot be fixed by making it harder for parents to hold that system to account. Families wait months for an assessment, and statutory 20-week deadlines are routinely ignored. In Cheshire East alone, 76% of plans missed the target in 2025. A system failing on that scale needs stronger oversight, not weaker appeal rights. I therefore ask the Minister how these reforms strengthen accountability. If they leave families with fewer rights and weaker routes to challenge, they do not put children with SEND first; they put the convenience of the system first. When that happens, it is children with SEND and their families who pay the price.",
+   "name": "Esther McVey",
+   "party": "Con",
+   "seat": "Tatton"
+  },
+  {
+   "who": "John McDonnell (Hayes and Harlington) (Lab)",
+   "member_id": 178,
+   "type": "Contribution",
+   "text": "Like others, I should declare an interest: my wife, Dr Cynthia Pinto, is an educational psychologist, the former chair of the educational psychologists committee at the British Psychological Society and a member of the Association of Educational Psychologists, which is the trade union representing ed psychs. I mention that because the AEP has circulated a very thoughtful briefing for the debate, and I urge hon. Members to have a brief look. The AEP has said that it welcomes the Government’s proposals in the White Paper, on the basis that the Government have made it clear that any future development of policy will be based on expertise, drawing on the expertise of educational psychologists. Whatever the system of adjudication that will be required, the emphasis will be on that expertise being accessible. It would therefore be helpful if the Minister could clarify how the expertise of educational psychologists will be accessed, and particularly the details of the Experts at Hand programme the Government have brought forward, including its funding and how it will be managed locally to ensure access. As hon. Members know, ed psychs have a statutory role in the EHCP process, and clarity",
+   "name": "John McDonnell",
+   "party": "Lab",
+   "seat": "Hayes and Harlington"
+  },
+  {
+   "who": "Wera Hobhouse (Bath) (LD)",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "In Bath and North Somerset, needs have increased by 50%. Is the right hon. Member not worried that already overstretched schools simply will not have the capacity to accommodate all the children who need help?",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "John McDonnell",
+   "member_id": 178,
+   "type": "Contribution",
+   "text": "That is why, from the ed psych perspective, it is encouraging that the Government are training and recruiting significant numbers after 2028, but that is just a staging post in terms of the need for expertise. At the moment, that expertise is being used on EHCP preparations, and that is preventing early intervention by educational psychologists on the ground, which could overcome some of the issues young people are confronting. On individual support plans, it is important to identify and have clarity about the role that will be played in developing them by experts, including ed psychs, as the AEP is requesting. In particular, the briefing makes it clear, reflecting the concerns of parents and families, that there must be a strong enforcement mechanism that is independent of the school itself. As has been mentioned, that will require drawing in the expertise of ed psychs and SENCOs to ensure that the system is fair. It is about funding to a certain extent, but it is also about getting clarity over the rights that people have, as well as the expert support they will have in exercising those rights. The thrust of the White Paper demonstrates the Government’s commitment on this issue, ",
+   "name": "John McDonnell",
+   "party": "Lab",
+   "seat": "Hayes and Harlington"
+  },
+  {
+   "who": "Tessa Munt (Wells and Mendip Hills) (LD)",
+   "member_id": 4089,
+   "type": "Contribution",
+   "text": "I absolutely recognise that everybody is trying to veer away from the funding point, but I have to say, as a former lead council member on children, education and families, that the most distressing thing is that so much private equity is involved in SEND provision. There really should be a profit cap on private SEND providers, not just a price cap. They want to extract money and shove it into offshore accounts, and there is no care for the children in that equation.",
+   "name": "Tessa Munt",
+   "party": "LD",
+   "seat": "Wells and Mendip Hills"
+  },
+  {
+   "who": "John McDonnell",
+   "member_id": 178,
+   "type": "Contribution",
+   "text": "I am not really interested in profit caps; I want those providers removed from the system altogether. It is not just SEND; I was dealing with a case this morning regarding private equity involvement in childcare provision, and the issue extends to foster care and other things as well. That is a whole new debate, and maybe we should apply for one at another stage. I think a profit cap is a half-measure, and I want these providers removed; this sort of provision should not be in the hands of private equity providers, full stop. To conclude, I think we can all support the thrust of the Government’s reforms, which is about trying to get clarity on the specific roles. I come back to the specific roles of ed psychs, because that expertise is the grounding on which a fair system can operate, as long it is sufficiently resourced in terms of the number of ed psychs. The training of the new numbers is significant, but we will need to have a discussion again about ensuring that there is a really solid ed psych link to every school. I would like to see an ed psych in every school; that might be an ambition for the future, but that is the level of expertise we need to draw on.",
+   "name": "John McDonnell",
+   "party": "Lab",
+   "seat": "Hayes and Harlington"
+  },
+  {
+   "who": "Manuela Perteghella (Stratford-on-Avon) (LD)",
+   "member_id": 5122,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell. I put on record that I am a member of the Education Committee. In May, I held a SEND forum with local parents and carers, and I have since received heartbreaking correspondence from families affected by the Government’s proposed reforms. We all agree that the current SEND system is broken, but we do not want changes to come at the expense of children’s rights and vital safeguards. We know that too many families wait too long for assessments and support. In my area, Warwickshire county council, under the Reform administration, issued only 5.3% of education, health and care plans within the 20-week deadline. Those delays are devastating for families and children, and I note that there are no Reform MPs in the debate. I welcome the Government’s focus on earlier intervention and their ambition to improve inclusion in mainstream schools. However, inclusion and legal protections must not be treated as competing objectives. The strongest concern raised with me by parents relates to legal safeguards, and particularly proposals that could weaken the powers of SEND tribunals. Parents and carers are deeply concerned by suggestions tha",
+   "name": "Manuela Perteghella",
+   "party": "LD",
+   "seat": "Stratford-on-Avon"
+  },
+  {
+   "who": "Lee Barron (Corby and East Northamptonshire) (Lab)",
+   "member_id": 5315,
+   "type": "Contribution",
+   "text": "It is a pleasure to be part of the debate, Ms Lewell. I want to say from the outset that, for me, this is about one right: the fundamental right of every child to an education. That is what we are trying to deliver. We should not lose focus on that; it is crucial. Over the past 18 months, I have been proud to bring together about half a dozen roundtables in my constituency to make sure we feed my constituents’ issues into the Department and the Select Committee.",
+   "name": "Lee Barron",
+   "party": "Lab",
+   "seat": "Corby and East Northamptonshire"
+  },
+  {
+   "who": "Jacob Collier",
+   "member_id": 5077,
+   "type": "Contribution",
+   "text": "Like my hon. Friend, I have hosted many SEND roundtables. The words “fight” and “battle” have come up many times, as have the lack of communication, the fact that people do not hear back from the county council and the fact that caseworkers change all the time, so families are not able to get answers. Does he agree that, as part of these reforms, the Government need to look into having dedicated caseworkers who can be person-centred?",
+   "name": "Jacob Collier",
+   "party": "Lab",
+   "seat": "Burton and Uttoxeter"
+  },
+  {
+   "who": "Lee Barron",
+   "member_id": 5315,
+   "type": "Contribution",
+   "text": "Definitely. I would agree about having dedicated support staff; that is really important, and it relates to earlier points about systems that are designed to meet the needs of every child. One thing we can all agree on—and have agreed on—is that the current system is failing. It is failing our schools, and it is failing families. I go round and see people, and they tell me they are having to give up work to look after their child, who cannot go into school because the school cannot meet their needs. What’s all that about? That is fundamentally wrong. As I said earlier, this is about the right to an education, regardless of need.",
+   "name": "Lee Barron",
+   "party": "Lab",
+   "seat": "Corby and East Northamptonshire"
+  },
+  {
+   "who": "Wera Hobhouse",
+   "member_id": 4602,
+   "type": "Contribution",
+   "text": "In the speech I planned to make, I would have mentioned that I visited Oldfield school in my constituency, which has fantastic, dedicated SEND educators and teachers. I would like to put on record how grateful we are to those who are doing this incredibly difficult job, but who are frustrated, because they would like to give a lot more support to a lot more children. We should thank them.",
+   "name": "Wera Hobhouse",
+   "party": "LD",
+   "seat": "Bath",
+   "role": "Chair"
+  },
+  {
+   "who": "Lee Barron",
+   "member_id": 5315,
+   "type": "Contribution",
+   "text": "Definitely. This system is designed to fail. I have been stunned at what parents have to go through to fight it. We talk about fights and battles because that is what they are. What we cannot do now, after parents have fought for every single right that they have got for their children, is say to them, “Can you give that back now?” That is the point. We have to transition to a new system that takes people with it—one that does not make them feel as though they will have to fight again or that we are taking something from them when they have spent every breathing hour trying to get their children what they are entitled to, which is the right to an education. That is the issue.",
+   "name": "Lee Barron",
+   "party": "Lab",
+   "seat": "Corby and East Northamptonshire"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "Will the hon. Member give way?",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Lee Barron",
+   "member_id": 5315,
+   "type": "Contribution",
+   "text": "No. Parents have become warriors. They learn the law and challenge decisions and authorities. They have to fight to get the education their children deserve and are entitled to. However, not every family can fight, so we have to make sure that they get what they are entitled to anyway and that people do not have to have that fight. We have all seen it. Carla Stafford walked up to me with her son and pleaded, “Do not leave my son behind.” The problem is that I cannot say to her that the system we currently have will deliver, because it will not. That is what we have to put right. That is why we have to make sure that we beat this broken system. I welcome the Government saying that all existing EHCPs and school places are protected, but that is not how families feel. We need to do more to reassure them that we are doing everything we can to change the system for the better. I will finish as I started: no child, regardless of need, should ever be denied the fundamental right to an education. We must ensure that we protect that right.",
+   "name": "Lee Barron",
+   "party": "Lab",
+   "seat": "Corby and East Northamptonshire"
+  },
+  {
+   "who": "Pippa Heylings (South Cambridgeshire) (LD)",
+   "member_id": 5078,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell. I thank the petitioners who brought forward this important debate. Behind every statistic and story that we have heard is a child waiting for support. As one parent told me, there are enormous hidden financial and professional costs for families when they fight for their children’s education and when they have to step in because the statutory services fail. Joseph’s mother described hundreds of hours of acting as an amateur lawyer and caseworker simply to secure support for her child. That right to challenge is the last line of defence when the system is failing a child, so any SEND reform must reassure our constituents that it will protect parents’ legal rights and meaningful routes of appeal. Although I support greater inclusion in mainstream settings, a lot of the challenges result from the lack of specialist provision. Schools in South Cambridgeshire are increasingly being asked to support children with complex needs because the specialist places are not available. It was eye-opening to visit the Granta community special school in Linton last week—a wonderful example of specialist provision at its best, where young peop",
+   "name": "Pippa Heylings",
+   "party": "LD",
+   "seat": "South Cambridgeshire"
+  },
+  {
+   "who": "Ben Obese-Jecty (Huntingdon) (Con)",
+   "member_id": 5089,
+   "type": "Contribution",
+   "text": "As a fellow Cambridgeshire MP, I too have huge concerns about EHCP rates. Does the hon. Lady agree that the rate of just 7% of EHCPs approved in under 20 weeks in Cambridgeshire —the lowest in East Anglia—is unsustainable and is putting incredible pressure on schools in our constituencies?",
+   "name": "Ben Obese-Jecty",
+   "party": "Con",
+   "seat": "Huntingdon"
+  },
+  {
+   "who": "Pippa Heylings",
+   "member_id": 5078,
+   "type": "Contribution",
+   "text": "I completely agree. We are both fighting for the revised funding formula for Cambridgeshire to reverse the historical low funding for our schools. We want to look closely at the details, but we are grateful that there is a revised funding formula. I am frustrated that there has been radio silence from the Minister since our successful campaign to build the two promised new special schools in Gamlingay and March. They were originally supposed to open in 2025 and would have provided 270 desperately needed places. Will she confirm that legal rights for families and carers will be maintained? Will she also meet me to discuss accelerating the delivery of those special schools and how the revised funding formula for Cambridgeshire will support schools such as the Granta community special school?",
+   "name": "Pippa Heylings",
+   "party": "LD",
+   "seat": "South Cambridgeshire"
+  },
+  {
+   "who": "Neil Duncan-Jordan (Poole) (Lab)",
+   "member_id": 5359,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve with you in the Chair, Ms Lewell. Like many Members, I have spent time listening to parents, carers and young people talk about their experience of the SEND system, which is clearly not working for families in Poole and around the country. Those at the sharp end of the system know that their child’s needs go unmet and that every day is a battle to get what they need. Reform of the system should improve inclusion, early intervention and support for children with SEND without weakening the current legal rights, but my constituents are concerned that the proposals in the White Paper do not address the reasons for failure. After years of being let down, it is hardly surprising that families are sceptical about promises of reform and are worried that further changes will leave them worse off. At the heart of any reform must be increased and improved funding. One issue that parents raise repeatedly is the importance of upholding legal rights. If we can agree on anything, it is that the problem in the SEND system has never been that children have too many rights or protections; it is that the system has failed to deliver the existing rights properly. A major reas",
+   "name": "Neil Duncan-Jordan",
+   "party": "Lab",
+   "seat": "Poole"
+  },
+  {
+   "who": "Kerry McCarthy",
+   "member_id": 1491,
+   "type": "Contribution",
+   "text": "My hon. Friend talks about parents’ home educating as a choice, but is it not also the case that many children with SEND are suspended from school and their parents have no choice but to home educate? It must be an absolute priority that we try to stop those suspensions of SEND kids from schools.",
+   "name": "Kerry McCarthy",
+   "party": "Lab",
+   "seat": "Bristol East"
+  },
+  {
+   "who": "Neil Duncan-Jordan",
+   "member_id": 5359,
+   "type": "Contribution",
+   "text": "I could not agree more. In fact, I did make the point that people sometimes feel they have no other choice but to home educate their children, for the very reasons that my hon. Friend outlined. Although there is support in principle for inclusive mainstream education, my constituents were clear that schools are not currently equipped to deliver it properly, and that increasing the number of children with SEND in mainstream settings without first addressing these problems risks making things worse for those children and for other pupils. Alongside that, there is an urgent need for more specialist school places in local communities. However, that cannot mean a portacabin at the back of a school filled with children with varying needs and staff trying to do their best. That just will not do. In my view, specialist schools should be provided in the public sector and closer to home, so that children are not forced to travel long distances by taxi to get the education they need. I know the Minister is working hard to get this right, and I would welcome her reflections on the concerns that families have raised, because without listening to parents and addressing the failures at the heart ",
+   "name": "Neil Duncan-Jordan",
+   "party": "Lab",
+   "seat": "Poole"
+  },
+  {
+   "who": "Steff Aquarone (North Norfolk) (LD)",
+   "member_id": 5164,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell. I draw Members’ attention to my entry in the Register of Members’ Financial Interests as a former Norfolk county councillor. At the moment, the education system in rural areas such as North Norfolk is really tough. The sums just do not add up for many schools, and some of the pupils suffering most are those with special educational needs and disabilities. Since the Education Act 1944—the Butler Act—they have had the right to an education suitable to their age, ability and aptitude, but we all know that without further rights, that legislation is barely meaningful. Being an advocate for a child is like a full-time job on top of all the other responsibilities and commitments that parents face, and I have been approached by dozens of them with their own war stories of fighting a system that seems to be failing them. It is the system, not the people, at fault here. If there is a way to make SEND outcomes even worse in Norfolk, shutting small rural schools where many SEND children have been able to find stability and progress would be a major one. However, that is exactly the situation we face in North Norfolk, with three school",
+   "name": "Steff Aquarone",
+   "party": "LD",
+   "seat": "North Norfolk"
+  },
+  {
+   "who": "Darren Paffey (Southampton Itchen) (Lab)",
+   "member_id": 5270,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairmanship, Ms Lewell. I thank all my constituents who signed this petition, but most of all, of course, Tee-Jay for having the incredible initiative to get it going in the first place. I speak both as a member of the Education Committee, which, as we heard earlier from its Chair, my hon. Friend the Member for Dulwich and West Norwood (Helen Hayes), has looked at this issue in great detail, and as a proud SEND dad. I want to be clear from the start that I absolutely support the thrust of the reforms. No one is looking at the status quo and saying, “Yes, we’ll just have a bit more of that and try a bit harder.” Most people recognise—families more than anyone—that the system we inherited is not working. Since day one of being an MP, I have had constituents telling me, as others have reflected, about the battle. Their message has been clear. They are not saying, “Don’t reform,” and that they want more of the same, but they are saying that reform must not weaken the rights they have, which are some of their only tools at the moment. That is exactly what the Education Committee concluded in our report. We recognise that what is happening to the rat",
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen"
+  },
+  {
+   "who": "Mike Martin (Tunbridge Wells) (LD)",
+   "member_id": 5219,
+   "type": "Contribution",
+   "text": "On the delivery of EHCPs, my constituent Donna’s 17-year-old son has been out of school this year because of a lack of an EHCP. In that age group, universal credit is tied to an education placement, so the family’s benefits have been cut, and Donna is worried about food, fuel and all the other things she has to pay for. Does the hon. Gentleman agree that stripping away legal rights is likely to make situations like that worse, rather than better?",
+   "name": "Mike Martin",
+   "party": "LD",
+   "seat": "Tunbridge Wells"
+  },
+  {
+   "who": "Darren Paffey",
+   "member_id": 5270,
+   "type": "Contribution",
+   "text": "I thank the hon. Gentleman for representing his constituents. I come back to what my hon. Friend the Member for Corby and East Northamptonshire (Lee Barron) said earlier: the fundamental right is to have a child in education, and for them to not be excluded. If there are other family supports tied to that, we need to tread carefully as we go forwards. There is much to welcome and to be ambitious about in what is coming down the line: a new system consisting of support without the fight for a plan; experts on hand for every school, which is already beginning in Southampton; an end to profiteering by some independent providers; and a guarantee that no child’s EHCP support will change before 2030. The same Southampton parents who have come to see me have set two tests. The first is: will the new individual support plans have proper legal force? Families just want to know who will deliver the support and what they can do if that does not happen. We all look forward to seeing the right support at the right time. Some of us are part of the inquiry and have travelled to parts of the world where they are doing better. There is some excellent practice, and the rate of and need for tribunals",
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "Does the hon. Gentleman, as a member of the Education Committee, have any thoughts on the quantum of funding that might be required in order not to have the tension between the rights of parents and children and local and national Government? It has doubled in cash terms in the last nine years. Does the Committee or the hon. Gentleman have a view as what might be required to have a sustainable system that genuinely meets the needs of children?",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Darren Paffey",
+   "member_id": 5270,
+   "type": "Contribution",
+   "text": "I am grateful for that intervention, and I am deeply grateful that it is well above my pay grade to be thinking about the cash in total—that is obviously for the Chancellor and the DFE. I am also grateful that they are not waiting for the reforms before cash begins to be released; we are seeing investment in specialist settings and the release of cash for experts at hand already. That staging is important, and the Government have shown their commitment in cash terms. For some, we know that a specialist setting will always be the right place—places such as Polygon and Springwell in Southampton. Inclusion must not become a one-size-fits-all. In closing, I commend the Minister and thank her for the way she has engaged, and not just with MPs—I have heard parents speak very highly of the way she has engaged with them throughout the process. I am grateful for how she is leading the reforms. In her response to the debate, would the Minister take the opportunity to confirm that specialist provision will be protected and that decisions about a child’s setting will be made around that child, with their parents, as part of their individual support plan? Can she commit that the education for a",
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen"
+  },
+  {
+   "who": "Ian Byrne (Liverpool West Derby) (Lab)",
+   "member_id": 4831,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell, and I speak on behalf of the 241 Liverpool West Derby constituents who signed this petition, and the many families who have shared their deeply personal concerns with me. At our packed SEND summit at Dovecot multi-activity centre in September, families spoke powerfully about their experiences. No one disputed that the SEND system needs reform; in fact, the Government were commended for grasping the nettle and bringing forward the White Paper. However, the overwhelming call was that reform must not come at the expense of children’s legal rights. In Liverpool West Derby, 18% of children require SEND support compared with 15% of children nationally, yet only 4% of children in my constituency have an EHCP compared with 6% of children nationally. Families are really struggling to secure assessments and provision, and face having to go through mediation and lengthy tribunals. My office has had to establish legal advice clinics with the University of Liverpool at its Centre for People’s Justice, because parents are completely overwhelmed and need help to secure support. That should tell us everything about how broken the system is",
+   "name": "Ian Byrne",
+   "party": "Lab",
+   "seat": "Liverpool West Derby"
+  },
+  {
+   "who": "Victoria Collins (Harpenden and Berkhamsted) (LD)",
+   "member_id": 5201,
+   "type": "Contribution",
+   "text": "I have a constituent, Astrid, whose daughter is 16, and has complex needs and Down’s syndrome. My constituent works full time. Her daughter cannot travel on her own but, because she is over 16, she does not have the statutory support she needs and has had to fight for it. Does the hon. Member agree that it is important to secure that statutory right for over-16s as well, to help them and their families?",
+   "name": "Victoria Collins",
+   "party": "LD",
+   "seat": "Harpenden and Berkhamsted"
+  },
+  {
+   "who": "Ian Byrne",
+   "member_id": 4831,
+   "type": "Contribution",
+   "text": "The hon. Member makes a great point. As for the young people themselves, how can we begin to discuss an approach to reduce the number of young people not in education, employment or training while we are not providing young people with the SEND support they need to make the most of their education and find work when the time comes? My greatest concern is the proposed weakening of legal protections. EHCPs are legally enforceable documents. Individual support plans must not become a replacement that promises support but removes the right to challenge when support is not delivered. An internal complaints process is no substitute for independent legal redress, and that is what is scaring so many parents in my constituency. Parents must retain access to an independent tribunal or equivalent enforceable appeal when their child’s provision is denied or ignored. I ask the Minister: what happens when a school fails to deliver support and parents have exhausted its complaints procedure? Who protects the child’s interests? A right that cannot be enforced is not a right. I have four questions for the Minister. Will the Government guarantee that no child will lose their existing enforceable rig",
+   "name": "Ian Byrne",
+   "party": "Lab",
+   "seat": "Liverpool West Derby"
+  },
+  {
+   "who": "Tom Collins (Worcester) (Lab)",
+   "member_id": 5087,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell. I start by thanking the families who have spent their time and energy meeting me and sharing their experiences. They have told me about how they felt unheard, rebutted and resisted, and how they have faced inaction. They fought hard for EHCPs as the only way to get support for their children, and that impact has been felt by the whole family. This crisis exists in parents as much as it does in children whose needs have been unmet. The families I spoke to also reminded me about the families they are deeply and painfully aware of who cannot fight, who do not have the capacity and the skills to fight. That is where the deepest injustice lies, as it does for children who are now totally out of the system altogether—lost by it, forgotten by it and unseen by it— and totally out of formal education. Families are therefore concerned about legal rights being weakened or lost. They are worried about the local authority not doing what it is meant to do and about schools simply not getting it. They have lost trust. I will talk a bit about the situation in Worcestershire. There are some examples of absolute excellence in Worcestershire,",
+   "name": "Tom Collins",
+   "party": "Lab",
+   "seat": "Worcester"
+  },
+  {
+   "who": "Chris Hinchliff (North East Hertfordshire) (Lab)",
+   "member_id": 5244,
+   "type": "Contribution",
+   "text": "It is an honour to serve with you in the Chair, Ms Lewell. To begin, I thank the Minister for the work of the Government to tackle the special educational needs crisis in Hertfordshire: the record increase in high-needs funding for our county, the largest in the country; the millions of pounds for creating new specialist school places; and 90% of the county council’s SEND deficit being paid off. I also want to recognise that many schools across my constituency go to incredible lengths to deliver excellent education for all children, whatever their needs. At Sandon JMI school, Hormead first school and Roger de Clare first school in Puckeridge, as well as many others, school leaders and staff work incredibly hard to give as close as possible to specialist school provision on a fraction of the funding. The truth remains, however, that families in North East Hertfordshire are still being pushed to crisis point—having to fight, fight and fight again to get their children the education they deserve and are entitled to. While we may hope that everything will be better under a reformed system, that does not mean it always will be. A legal backstop to ensure that parents can enforce their c",
+   "name": "Chris Hinchliff",
+   "party": "Lab",
+   "seat": "North East Hertfordshire"
+  },
+  {
+   "who": "Jonathan Davies (Mid Derbyshire) (Lab)",
+   "member_id": 5256,
+   "type": "Contribution",
+   "text": "One of the drivers of this tribunal culture has been that councils have had a perverse incentive not to deliver on their SEND responsibilities. Does my hon. Friend agree that another factor in this mix is the fact that the importance of local education authorities has declined as the role of the academies has expanded, and that having a county-wide and local authority area view is very important to driving progress in this area?",
+   "name": "Jonathan Davies",
+   "party": "Lab",
+   "seat": "Mid Derbyshire"
+  },
+  {
+   "who": "Chris Hinchliff",
+   "member_id": 5244,
+   "type": "Contribution",
+   "text": "My hon. Friend is spot on.",
+   "name": "Chris Hinchliff",
+   "party": "Lab",
+   "seat": "North East Hertfordshire"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "The hon. Member is being most generous. I wonder whether he thinks that the system needs to be changed. Local authorities are behaving rationally: they are not evil people; they are trying to defend the indefensible because they would otherwise be going bankrupt. As I understand it, Department for Work and Pensions expenditure is triggered by the need presenting itself, and then the Treasury has to pay. Is the hon. Member suggesting that we should have a similar system for this? The bill would then come to the Treasury; someone would present and have the need, and that need would have to be met. That would be a delivery of the legal right without putting local authorities in the middle to be castigated by us when perhaps they are just behaving rationally.",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Chris Hinchliff",
+   "member_id": 5244,
+   "type": "Contribution",
+   "text": "That is a genuinely interesting suggestion. To pick up on the points that the right hon. Member has made throughout this debate around the challenge of funding for legal rights for children with special educational needs, for me, the answer is quite simple: we need to direct more of our national resources to the education of our children. I cannot think of an investment that would deliver a better return. I cannot think of a better use of our national resources. As to where that money would come from, there are more than 100 non-structural tax breaks costing this country more than £200 billion a year; we could use some of that money much more efficiently in supporting the special educational needs of children around the country.",
+   "name": "Chris Hinchliff",
+   "party": "Lab",
+   "seat": "North East Hertfordshire"
+  },
+  {
+   "who": "Tessa Munt",
+   "member_id": 4089,
+   "type": "Contribution",
+   "text": "Will the hon. Member give way?",
+   "name": "Tessa Munt",
+   "party": "LD",
+   "seat": "Wells and Mendip Hills"
+  },
+  {
+   "who": "Chris Hinchliff",
+   "member_id": 5244,
+   "type": "Contribution",
+   "text": "I am going to finish my speech. In almost all circumstances, appeals and tribunals are necessary only because of the failings of local authorities. We cannot let them escape accountability, and we ought to be holding them financially responsible for the damage they have done to so many families.",
+   "name": "Chris Hinchliff",
+   "party": "Lab",
+   "seat": "North East Hertfordshire"
+  },
+  {
+   "who": "Rachael Maskell (York Central) (Lab/Co-op)",
+   "member_id": 4471,
+   "type": "Contribution",
+   "text": "I recognise the tenacity of parents who, year in, year out, have stood their ground in fighting for their children—fighting a system that often seems quite impenetrable, whether at school, with the local authority or in the tribunal system, to ensure that their children have their rights underpinned in accessing education, healthcare and social care. As we develop a new approach, it is really important that children’s rights underpin the whole process. That must be fundamental throughout. There are two stages at which parents battle: determining what needs to be delivered with regard to the provision for their child and the delivery itself. It is often at the point of delivery that the battles really begin. Ensuring that we have legal rights is a fundamental principle to ensure delivery. We know that funding has been inadequate in this space for far too long. I see that in my locality, where decisions are often being made on the basis of cost. I congratulate City of York council on trying to innovate in different ways to deliver a system that works for parents and children and includes health workers, educators and the whole system in one space. We have SEND Central, which is a for",
+   "name": "Rachael Maskell",
+   "party": "Lab/Co-op",
+   "seat": "York Central"
+  },
+  {
+   "who": "Leigh Ingham (Stafford) (Lab)",
+   "member_id": 5290,
+   "type": "Contribution",
+   "text": "One of the things that has struck me in conversations with parents and schools in my constituency is that the needs of EHCPs and young people do not really align to budget life cycles. One of the frustrating things is that, when unexpected needs arise mid-term, schools are often abandoned to cope with that in their budget cycle, and they do not have the means to do so. I have found that that particularly affects local authority-funded schools. Does my hon. Friend agree that we must have better flexibility in our funding arrangements to make sure that schools can respond mid-term as well?",
+   "name": "Leigh Ingham",
+   "party": "Lab",
+   "seat": "Stafford"
+  },
+  {
+   "who": "Rachael Maskell",
+   "member_id": 4471,
+   "type": "Contribution",
+   "text": "My hon. Friend makes a pertinent point. We need to ensure that things such as Experts at Hand reflect the need as opposed to the system. Reform is needed—there is no doubt about that. I hope to see that reflected in the White Paper, when we eventually get to see it. The second point I want to raise is the inequality baked into the system. Parents who have agency tend to be able to progress through a tribunal or appeals system far more readily than parents who do not, which broadens the inequality that children with special educational needs face. We must have proper advocacy for all children to ensure that their needs are well represented, ironing out the inequality that the system creates. Thirdly, we know that the way the tribunal system is working means it has almost become an industry in itself. We need earlier dispute resolution. Mediation can of course be used in the EHCP system but, if we have a proper system of co-production, the second phase should be equivalent to Martha’s rule in the NHS: a second opinion, to address the question in good time and ensure that children are not waiting around, often for 12 months or more, for appeals processes to take place. An equivalent o",
+   "name": "Rachael Maskell",
+   "party": "Lab/Co-op",
+   "seat": "York Central"
+  },
+  {
+   "who": "Caroline Voaden (South Devon) (LD)",
+   "member_id": 5216,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairship, Ms Lewell. I congratulate Tee-Jay on creating this petition, and I thank the 117,336 people who signed it, including more than 300 from my constituency. I thank the hon. and learned Member for Folkestone and Hythe (Tony Vaughan) for leading the debate today, and all those Members across the House who have participated this afternoon and have spoken up so passionately for their constituents. It could not be clearer how strongly parents feel about this issue. I have seen it in my mail bag from the day I was elected to this place, and I know that I am not alone. It is shameful that we are here debating parents’ legal right to secure an education for their children, which is something that most parents take for granted and should not even be in question—yet it is clear from what we have heard from Members across the House in this debate that our SEND system is in crisis. Far too many children, who already face considerable physical or mental challenges, are being left on waiting lists for assessment or support. Some are told that they will have to travel miles away from home every day, alone in a taxi, just to get to school, or that their",
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon"
+  },
+  {
+   "who": "Charlie Maynard (Witney) (LD)",
+   "member_id": 5325,
+   "type": "Contribution",
+   "text": "At Carterton community college, one in four children have special educational needs, which is higher than the national average. If the Government are dead set on these reforms, does my hon. Friend agree that we need a cast-iron commitment that they will provide the funding to the schools that will provide for all the required needs of all those children in these schools?",
+   "name": "Charlie Maynard",
+   "party": "LD",
+   "seat": "Witney"
+  },
+  {
+   "who": "Caroline Voaden",
+   "member_id": 5216,
+   "type": "Contribution",
+   "text": "Funding is a real question in this debate, and I will come to it shortly. I am encouraged that the Government have acknowledged the scale of the crisis and are attempting to work out how to respond; I welcome the fact that the Schools Minister has engaged with parents and campaign groups, because theirs are some of the most important voices in the conversation and they must be heard if we are going to fix this system. The Government must outline, however, how schools and local authorities that are already at breaking point are supposed to deliver even more, including running two systems in parallel, during the proposed transition when the required funding does not seem to be there. They must recognise why parents are terrified by the stripping away of EHCPs from all but the most complex cases, thereby removing the legal protection that those EHCPs offer and the accountability that injects into the system. While the Government’s ideal of a more inclusive SEND system should see more children being offered suitable education in a mainstream setting, we all know that this type of change will take years to embed and will come at a very high cost. Every child has potential; every child d",
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon"
+  },
+  {
+   "who": "Saqib Bhatti (Meriden and Solihull East) (Con)",
+   "member_id": 4818,
+   "type": "Contribution",
+   "text": "It is a pleasure to serve under your chairmanship, Ms Lewell. I start by thanking Tee-Jay and the 117,336 people who signed the e-petition, including the 362 people from my own constituency. I also thank the hon. and learned Member for Folkestone and Hythe (Tony Vaughan) for leading this important debate; I agreed with many of the important questions he posed, and I hope the Minister can answer them. I thank my right hon. Friends the Members for Chingford and Woodford Green (Sir Iain Duncan Smith) and for Tatton (Esther McVey), and my hon. Friends the Members for Spelthorne (Lincoln Jopp) and for Ruislip, Northwood and Pinner (David Simmonds), for their contributions to the debate. They asked some of the same questions that I also want to pose. In addition, the sheer number of people here today reflects both the importance of getting support for children with special educational needs, and where that must sit within our agenda. This debate could not be timelier, given some of the profound changes that the Government are seeking to make to special educational needs provision via the education for all Bill. With the Government’s publication of the White Paper in February, and the ann",
+   "name": "Saqib Bhatti",
+   "party": "Con",
+   "seat": "Meriden and Solihull East"
+  },
+  {
+   "who": "Emma Lewell (in the Chair)",
+   "member_id": 4277,
+   "type": "Contribution",
+   "text": "Order. The sitting is suspended for 15 minutes for a Division in the House and will be suspended for a further 10 minutes for any subsequent Divisions.",
+   "name": "Emma Lewell",
+   "role": "Chair"
+  },
+  {
+   "who": "Saqib Bhatti",
+   "member_id": 4818,
+   "type": "Contribution",
+   "text": "What a pleasure it was to have that break, Ms Lewell. I was just about to talk about the importance of parental rights, around which the debate has revolved and on which a number of Members have made representations. The Opposition believe that it is of paramount importance that legislation enhances protections for children and does not erode their rights. That is why the Conservative party is absolutely clear that no child with an EHCP should lose support that has been fought for. That concern was mentioned by my hon. Friend the Member for Farnham and Bordon (Gregory Stafford) and by the hon. and learned Member for Folkestone and Hythe.",
+   "name": "Saqib Bhatti",
+   "party": "Con",
+   "seat": "Meriden and Solihull East"
+  },
+  {
+   "who": "Iqbal Mohamed",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "Will the hon. Gentleman give way?",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Saqib Bhatti",
+   "member_id": 4818,
+   "type": "Contribution",
+   "text": "I will make some progress. We are deeply concerned that the Government are not matching us on this. The Government’s proposals have caused significant concerns for many of our constituents, as a number of Members mentioned, so I hope the Minister can explain what legal enforcement there will be around ISPs and what backstops there will be to protect rights. Two of my constituents, Natasha and Lindy, have asked why the dilution of rights is necessary and why, if parent carers win on appeal in 98% of cases, the Government are removing the legal right to appeal. I have met a number of groups across my constituency, including the North Solihull Additional Needs Support Group, Solihull Parent Carer Voice, and many others who have shared those concerns. Many parents are also concerned about the potential for reassessment further down the line. As we have heard throughout the debate, children and families often have to go through arduous and intense processes to qualify for support, and the prospect of reassessment fills them with dread. I hope the Minister will take the opportunity to provide some clarity on that. Today of all days, with the new curriculum on the table, how does she inte",
+   "name": "Saqib Bhatti",
+   "party": "Con",
+   "seat": "Meriden and Solihull East"
+  },
+  {
+   "who": "The Minister for School Standards (Georgia Gould)",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "It is an honour to serve under your chairship, Ms Lewell. I thank you and I thank the hon. Member for Bath (Wera Hobhouse), who stepped in so admirably to chair some of the debate and gave up her right to speak; I know she is passionate about these issues. I also thank my hon. and learned Friend the Member for Folkestone and Hythe (Tony Vaughan) for his important opening speech, for the passion with which he spoke and, most importantly, for bringing Tee-Jay’s voice into the Chamber. I congratulate Tee-Jay on securing this debate. It is so important that we hear directly from young people. I know he is here today. He has shown such courage in sharing his own experiences and the challenges that he has faced and in fighting for others not to go through the same things, so I thank Tee-Jay. I have had the honour of speaking to many young people with special educational needs and disabilities, and I have heard about the challenges they face and their commitment to being part of the solution. A group of young people that I talked to at the Kids charity said to me, “Nothing about us without us”, which has been in my thoughts ever since, so I think it is really important that this debate ha",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Alistair Strathern (Hitchin) (Lab)",
+   "member_id": 5000,
+   "type": "Contribution",
+   "text": "A lot of my families would recognise the pain that the Minister is setting out: having to fight schools and local authorities every step of the way for the very basics of support. Many of them would be the first to accept that the current system is far from perfect in ensuring they can access it, but they are understandably highly concerned about how in any future system they could guarantee that they would be able to get the support their young person needs. As we go through the process of these important reforms, will she continue to engage with them to make sure we can give them the confidence that there really will be recourse where they need it?",
+   "name": "Alistair Strathern",
+   "party": "Lab",
+   "seat": "Hitchin"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "I appreciate that intervention. I engage regularly with families and disabled children’s organisations on exactly those questions. Our ambition for the new system is one where parents do not have to fight, where support is available much earlier, where specialists are available around schools, and where specialist provision for young people who need it is available in their communities so that they do not have to travel long distances.",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Graham Stuart",
+   "member_id": 1482,
+   "type": "Contribution",
+   "text": "The Minister is being most generous in giving way. I remember an equally well-informed, equally caring and equally passionate Minister 12 or 13 years ago in the form of Ed Timpson when I chaired the Education Committee, and the conversation was exactly the same, but we did not get the system right. I do not know whether that is because the incentives were wrong—unless someone had an EHCP, they were not going to get the improvements that parents wanted, so parents would fight to get over the wall and the costs would go up and up—or whether we failed to change the system so that rather than a rights-based approach, we would set a budget and ask the authorities to do their best with it. What does the Minister think is the way forward to ensure that 10 years from now we do not have exactly the same conversations, despite her sincerity matching that of her predecessor?",
+   "name": "Graham Stuart",
+   "party": "Con",
+   "seat": "Beverley and Holderness"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "I thank the right hon. Member for that question. It is important that we learn from what happened previously. The promise of 2014 was greater integration between health, education and children’s social care, but many families tell me that what they experience is fragmentation between different systems. The promise was that it would be faster to access support, but many families tell me that they are having to fight, and even when they have fought all those systems and have an EHCP, it can still be hard to guarantee that support. We need to learn from what happened and try to build a system with strong incentives and duties at the earliest possible point, so that we resolve some of those issues without the fight. That is what we have committed to do. Many hon. Members have mentioned the response to the consultation. Parents, teachers, SENCOs, teaching assistants and people from around the country gave their views on these really complex and difficult issues, and we have taken the time to go through all those matters in detail and to work with those wider groups to understand the trade-offs involved. We want to get this right, which is why we have taken the time to respond to the con",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Ben Obese-Jecty",
+   "member_id": 5089,
+   "type": "Contribution",
+   "text": "rose —",
+   "name": "Ben Obese-Jecty",
+   "party": "Con",
+   "seat": "Huntingdon"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "If the hon. Member gives me one second, I will bring him in. We have had an independent panel working on the specialist provision packages, because among the questions I have heard are: how is the new system going to work, and what is the definition of complex needs? It is important that we are transparent about some of the thinking that is happening. The packages will be drafts, and we expect to engage with hon. Members, families and many others on their content. Alongside those draft packages, we will publish draft national inclusion standards. One of the Education Committee’s recommendations was that we needed clear standards for schools around the country on what ordinarily available provision looks like, what the different layers of support in schools should be and—as the hon. Member for Yeovil (Adam Dance) asked—how we assess needs. That work will all be included in the national inclusion standards, which are being written by special school heads, academics, ed psychs, and health and education leaders to ensure that we get it right.",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Ben Obese-Jecty",
+   "member_id": 5089,
+   "type": "Contribution",
+   "text": "The Minister will be well aware of the problems we face in Cambridgeshire. As I outlined in an intervention earlier, our approval rates are the lowest in the east of England, at just 7% within 20 weeks, and we have the highest average wait time for an EHCP, at over 53 weeks. She will know that the Cambridgeshire SEND reform plan was initially rejected by the Department for Education but was due to be resubmitted by the end of November—that is, today. Is she aware of whether it has been resubmitted? Beyond that, what help does she think the Government can give Cambridgeshire, as one of the worst-funded areas in the country, to get on top of that awful approval rate?",
+   "name": "Ben Obese-Jecty",
+   "party": "Con",
+   "seat": "Huntingdon"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "I appreciate that question. There have been a number of questions about local authority accountability and performance and, as the hon. Member sets out, that performance is not acceptable. We have asked every council in the country to develop a SEND reform plan, co-produced with families—that is one of the things we are holding them to account for. Where we were not convinced of the quality of a plan, we did not pass it.",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Claire Young",
+   "member_id": 5140,
+   "type": "Contribution",
+   "text": "Will the Minister give way?",
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "I will have to make some progress, because there is a lot to come to, but I will bring others in if I can. We are holding local authorities to account through those SEND reform plans. We are getting regular data from local authorities around the country and reviewing it quarterly, and where we see persistent failure, we will act. As for whether the Cambridgeshire SEND reform plan has come forward, I do not know, but I will find out and let the hon. Member for Huntingdon (Ben Obese-Jecty) know. The important thing is that we are absolutely determined to hold local authorities to account. We have heard from the stories here that too often it has been left to families—individual parents—to fight the system through costly tribunal processes. I have spoken to many families who have spent tens of thousands on those processes. They did not want to have to become lawyers to get what their children need. As we have also heard, that route is just not available to some families, and there is huge inequity in the system. No parent should have to be in that fight. That is why we, as the Department for Education and as Government, need to hold every part of the system to account—whether local au",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "David Reed (Exmouth and Exeter East) (Con)",
+   "member_id": 5347,
+   "type": "Contribution",
+   "text": "It is genuinely heartening to see cross-party support for much-needed SEND reform, but the anxiety that parents are feeling at the moment is about the timing of these reforms. The Minister said that things will hopefully be locked in for early next year, but she also talked a lot about the challenges that we are facing. Is that an accurate timeline?",
+   "name": "David Reed",
+   "party": "Con",
+   "seat": "Exmouth and Exeter East"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "Absolutely. We will introduce the reforms early next year, but we have already started the investment I talked about—the £1.8 billion into Experts at Hand and the £3.7 billion into creating 60,000 new specialist places, which can be new special schools, specialist inclusion bases or adaptations to mainstream schools. We have invested in supporting local authorities with their deficits. We have said that as we go forward, we will take a similarly proportionate approach to the deficits that local authorities are building up, but on the basis that they are making change and producing better outcomes for children and young people. It is right that with that extra funding and support comes greater accountability. We are really determined.",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Claire Young",
+   "member_id": 5140,
+   "type": "Contribution",
+   "text": "Authorities such as South Gloucestershire that have traditionally had big deficits have been urged to get on with their plans, yet the reforms have been delayed. I know the Minister is putting the funding in, but their concern is that if they produce the plans now, what they need to do may change later, so they might do work unnecessarily that they cannot afford to do.",
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "The SEND reform plans are about improving the current system. There are things that we have been asked to improve by families, teachers and those in the system. We are trying to ensure that children who do not have a place in education find one, that we have better planning for places that is co-produced with families and that we build up the new Experts at Hand service. Those are things that should be happening and they are right for the system. We urge local authorities to use the investment that has gone in to improve things at the moment. As we have heard today, the need is desperate; we cannot wait to get on with providing that support and making that change. A number of Members also asked why we are moving to specialist provision packages and how they will work. The important thing we are trying to do with specialist provision packages is to ensure that there is consistent provision around the country. Too often, we find that although there might be some specialist provision in an area, it does not meet lots of the children’s needs. We are setting national expectations on what every area should commission for a range of needs. That way, when a young person needs a specialist ",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Ms Creasy",
+   "member_id": 4088,
+   "type": "Contribution",
+   "text": "The Minister is making a really powerful case for the process of change. She will have heard a number of us ask why we cannot not see the results from the first level of investment before we move to some of the things that people are concerned about and that reflect the lack of trust, such as removing the tribunals. Will she comment on the idea of sequencing things, perhaps?",
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow"
+  },
+  {
+   "who": "Georgia Gould",
+   "member_id": 5305,
+   "type": "Contribution",
+   "text": "We have really carefully sequenced and staged what we are setting out. We have started the investment now, which we will be doing over the next three years. We have taken the decision to invest in that new system and to put those resources in place before we make those changes, so we have a carefully sequenced plan of reform. I think it is really important to say that the tribunal will remain in the new system as a backstop for some of those key decisions. We will fully respond to the consultation, but my commitment is to continue to work with everyone here to ensure that the new system genuinely works. I greatly feel the responsibility to listen to all the voices who have spoken and to the young people whose voices have been brought into the Chamber, and to ensure that things change for them.",
+   "name": "Georgia Gould",
+   "role": "The Minister for School Standards"
+  },
+  {
+   "who": "Tony Vaughan",
+   "member_id": 5067,
+   "type": "Contribution",
+   "text": "All right hon. and hon. Members who have spoken today agree that the SEND system is not working. We agree that we must move away from this system of fighting, litigating and challenging, because some people cannot fight and some cannot challenge, and that we must move towards improving the SEND offer for all children and not just for those whose families can pursue matters all the way through the courts. How the Government will do that is the question. On the key issue that was quite rightly raised by the petitioner, people may well accept the replacement of legal rights in the 2014 Act with new legal rights in the SEND reforms, provided that those new legal rights can be delivered across the board, are sufficiently flexible to meet the needs of children, and can be enforceable through a fair and independent process that has teeth. That includes ISPs, because I agree that that issue, which was raised by the petitioner, fundamentally is at the root of the question of how we win back public trust in the process. I thank the Minister for her continued engagement. I am encouraged to hear that there will be a response to the consultation in January and to hear that the content of the su",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe"
+  }
+ ],
+ "fetched": "2026-12-02T00:18:37Z"
+}
