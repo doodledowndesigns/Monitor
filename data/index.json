@@ -9569,7 +9569,7 @@
   "file": "data/debates/2026/2026-11-30-Commons-9FAD74E7-E0DA-4797-B692-75C8456EC376.json",
   "speakers": 3,
   "contributions": 6,
-  "fetched": "2026-12-02T00:18:35Z"
+  "fetched": "2026-12-03T05:34:04Z"
  },
  {
   "date": "2026-11-30",
@@ -9584,7 +9584,7 @@
   "file": "data/debates/2026/2026-11-30-Commons-D3DFF75E-E99D-48E4-BF59-1E0638F34F5A.json",
   "speakers": 70,
   "contributions": 167,
-  "fetched": "2026-12-02T00:18:37Z"
+  "fetched": "2026-12-03T05:34:05Z"
  },
  {
   "date": "2026-11-30",
@@ -9599,7 +9599,7 @@
   "file": "data/debates/2026/2026-11-30-Commons-E991E9C7-DFCA-4A7A-AF37-8015845E3913.json",
   "speakers": 50,
   "contributions": 107,
-  "fetched": "2026-12-02T00:18:36Z"
+  "fetched": "2026-12-03T05:34:04Z"
  },
  {
   "date": "2026-11-30",
@@ -9616,6 +9616,53 @@
   "file": "data/debates/2026/2026-11-30-Commons-7F276732-DC57-45B1-A5D8-8F50BEE90AC5.json",
   "speakers": 1,
   "contributions": 1,
-  "fetched": "2026-12-02T00:18:38Z"
+  "fetched": "2026-12-03T05:34:06Z"
+ },
+ {
+  "date": "2026-12-02",
+  "house": "Commons",
+  "section": "WestHall",
+  "title": "Digital Exclusion",
+  "parents": [
+   "Westminster Hall"
+  ],
+  "subtitles": [],
+  "ext_id": "FC8526BF-91B9-4B63-8A57-9D287C3E6E3B",
+  "file": "data/debates/2026/2026-12-02-Commons-FC8526BF-91B9-4B63-8A57-9D287C3E6E3B.json",
+  "speakers": 18,
+  "contributions": 35,
+  "fetched": "2026-12-03T05:34:17Z"
+ },
+ {
+  "date": "2026-12-02",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Education",
+  "parents": [
+   "Written Statements"
+  ],
+  "subtitles": [
+   "School Food Standards Regulations"
+  ],
+  "ext_id": "45F8B200-6AFB-4340-8686-4B191D58D13E",
+  "file": "data/debates/2026/2026-12-02-Commons-45F8B200-6AFB-4340-8686-4B191D58D13E.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-03T05:34:18Z"
+ },
+ {
+  "date": "2026-12-02",
+  "house": "Lords",
+  "section": "Debate",
+  "title": "Teachers’ Standards: Antisemitism",
+  "parents": [
+   "Lords Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "8558231A-32B3-4E14-8773-D8F27EC9923A",
+  "file": "data/debates/2026/2026-12-02-Lords-8558231A-32B3-4E14-8773-D8F27EC9923A.json",
+  "speakers": 10,
+  "contributions": 21,
+  "fetched": "2026-12-03T05:34:20Z"
  }
 ]
