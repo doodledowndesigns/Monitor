@@ -9605,6 +9605,22 @@
   "date": "2026-11-30",
   "house": "Commons",
   "section": "WMS",
+  "title": "Curriculum and Assessment Reform",
+  "parents": [
+   "Written Statements",
+   "Education"
+  ],
+  "subtitles": [],
+  "ext_id": "2611308000010",
+  "file": "data/debates/2026/2026-11-30-Commons-2611308000010.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-04T06:19:41Z"
+ },
+ {
+  "date": "2026-11-30",
+  "house": "Commons",
+  "section": "WMS",
   "title": "Education",
   "parents": [
    "Written Statements"
@@ -9631,7 +9647,7 @@
   "file": "data/debates/2026/2026-12-02-Commons-FC8526BF-91B9-4B63-8A57-9D287C3E6E3B.json",
   "speakers": 18,
   "contributions": 35,
-  "fetched": "2026-12-03T05:34:17Z"
+  "fetched": "2026-12-04T06:19:49Z"
  },
  {
   "date": "2026-12-02",
@@ -9648,7 +9664,7 @@
   "file": "data/debates/2026/2026-12-02-Commons-45F8B200-6AFB-4340-8686-4B191D58D13E.json",
   "speakers": 1,
   "contributions": 1,
-  "fetched": "2026-12-03T05:34:18Z"
+  "fetched": "2026-12-04T06:19:50Z"
  },
  {
   "date": "2026-12-02",
@@ -9663,6 +9679,55 @@
   "file": "data/debates/2026/2026-12-02-Lords-8558231A-32B3-4E14-8773-D8F27EC9923A.json",
   "speakers": 10,
   "contributions": 21,
-  "fetched": "2026-12-03T05:34:20Z"
+  "fetched": "2026-12-04T06:19:53Z"
+ },
+ {
+  "date": "2026-12-03",
+  "house": "Commons",
+  "section": "Debate",
+  "title": "Church of England Schools: Funding",
+  "parents": [
+   "Commons Chamber",
+   "Oral Answers to Questions",
+   "Church Commissioners"
+  ],
+  "subtitles": [],
+  "ext_id": "956154B6-35AA-48E0-89D1-A28F839082C6",
+  "file": "data/debates/2026/2026-12-03-Commons-956154B6-35AA-48E0-89D1-A28F839082C6.json",
+  "speakers": 2,
+  "contributions": 4,
+  "fetched": "2026-12-04T06:19:54Z"
+ },
+ {
+  "date": "2026-12-03",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Education",
+  "parents": [
+   "Written Statements"
+  ],
+  "subtitles": [
+   "Digital Devices and Video Surveillance in Early Years Settings"
+  ],
+  "ext_id": "0B1E1EB4-23D5-4F52-BC6F-25790B9418D1",
+  "file": "data/debates/2026/2026-12-03-Commons-0B1E1EB4-23D5-4F52-BC6F-25790B9418D1.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-04T06:19:56Z"
+ },
+ {
+  "date": "2026-12-03",
+  "house": "Lords",
+  "section": "Debate",
+  "title": "Curriculum and Assessment Reform",
+  "parents": [
+   "Lords Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "3259E59F-9D57-4B5B-9926-A4DE615A34EC",
+  "file": "data/debates/2026/2026-12-03-Lords-3259E59F-9D57-4B5B-9926-A4DE615A34EC.json",
+  "speakers": 16,
+  "contributions": 29,
+  "fetched": "2026-12-04T06:19:58Z"
  }
 ]
