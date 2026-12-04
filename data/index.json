@@ -9647,7 +9647,7 @@
   "file": "data/debates/2026/2026-12-02-Commons-FC8526BF-91B9-4B63-8A57-9D287C3E6E3B.json",
   "speakers": 18,
   "contributions": 35,
-  "fetched": "2026-12-04T06:19:49Z"
+  "fetched": "2026-12-04T22:43:34Z"
  },
  {
   "date": "2026-12-02",
@@ -9664,7 +9664,7 @@
   "file": "data/debates/2026/2026-12-02-Commons-45F8B200-6AFB-4340-8686-4B191D58D13E.json",
   "speakers": 1,
   "contributions": 1,
-  "fetched": "2026-12-04T06:19:50Z"
+  "fetched": "2026-12-04T22:43:36Z"
  },
  {
   "date": "2026-12-02",
@@ -9679,7 +9679,7 @@
   "file": "data/debates/2026/2026-12-02-Lords-8558231A-32B3-4E14-8773-D8F27EC9923A.json",
   "speakers": 10,
   "contributions": 21,
-  "fetched": "2026-12-04T06:19:53Z"
+  "fetched": "2026-12-04T22:43:39Z"
  },
  {
   "date": "2026-12-03",
@@ -9696,7 +9696,7 @@
   "file": "data/debates/2026/2026-12-03-Commons-956154B6-35AA-48E0-89D1-A28F839082C6.json",
   "speakers": 2,
   "contributions": 4,
-  "fetched": "2026-12-04T06:19:54Z"
+  "fetched": "2026-12-04T22:43:41Z"
  },
  {
   "date": "2026-12-03",
@@ -9713,7 +9713,7 @@
   "file": "data/debates/2026/2026-12-03-Commons-0B1E1EB4-23D5-4F52-BC6F-25790B9418D1.json",
   "speakers": 1,
   "contributions": 1,
-  "fetched": "2026-12-04T06:19:56Z"
+  "fetched": "2026-12-04T22:43:42Z"
  },
  {
   "date": "2026-12-03",
@@ -9728,6 +9728,36 @@
   "file": "data/debates/2026/2026-12-03-Lords-3259E59F-9D57-4B5B-9926-A4DE615A34EC.json",
   "speakers": 16,
   "contributions": 29,
-  "fetched": "2026-12-04T06:19:58Z"
+  "fetched": "2026-12-04T22:43:44Z"
+ },
+ {
+  "date": "2026-12-04",
+  "house": "Commons",
+  "section": "Debate",
+  "title": "Relationships and Sex Education (Further Education Sector) Bill",
+  "parents": [
+   "Commons Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "CEDF5AF2-CFB0-4CAF-832C-09E0779FC2FB",
+  "file": "data/debates/2026/2026-12-04-Commons-CEDF5AF2-CFB0-4CAF-832C-09E0779FC2FB.json",
+  "speakers": 16,
+  "contributions": 20,
+  "fetched": "2026-12-04T22:43:45Z"
+ },
+ {
+  "date": "2026-12-04",
+  "house": "Commons",
+  "section": "Debate",
+  "title": "Work Experience (Schools) Bill",
+  "parents": [
+   "Commons Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "462E1C37-1580-471C-A0DB-3141B44E90D9",
+  "file": "data/debates/2026/2026-12-04-Commons-462E1C37-1580-471C-A0DB-3141B44E90D9.json",
+  "speakers": 5,
+  "contributions": 7,
+  "fetched": "2026-12-04T22:43:45Z"
  }
 ]
