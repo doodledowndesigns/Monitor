@@ -9668,6 +9668,22 @@
  },
  {
   "date": "2026-12-02",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "School Food Standards Regulations",
+  "parents": [
+   "Written Statements",
+   "Education"
+  ],
+  "subtitles": [],
+  "ext_id": "26120247000006",
+  "file": "data/debates/2026/2026-12-02-Commons-26120247000006.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-07T17:31:05Z"
+ },
+ {
+  "date": "2026-12-02",
   "house": "Lords",
   "section": "Debate",
   "title": "Teachers’ Standards: Antisemitism",
@@ -9697,6 +9713,22 @@
   "speakers": 2,
   "contributions": 4,
   "fetched": "2026-12-04T22:43:41Z"
+ },
+ {
+  "date": "2026-12-03",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Digital Devices and Video Surveillance in Early Years Settings",
+  "parents": [
+   "Written Statements",
+   "Education"
+  ],
+  "subtitles": [],
+  "ext_id": "26120347000006",
+  "file": "data/debates/2026/2026-12-03-Commons-26120347000006.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-07T17:31:09Z"
  },
  {
   "date": "2026-12-03",
@@ -9743,7 +9775,7 @@
   "file": "data/debates/2026/2026-12-04-Commons-CEDF5AF2-CFB0-4CAF-832C-09E0779FC2FB.json",
   "speakers": 16,
   "contributions": 20,
-  "fetched": "2026-12-04T22:43:45Z"
+  "fetched": "2026-12-07T17:31:12Z"
  },
  {
   "date": "2026-12-04",
@@ -9758,6 +9790,6 @@
   "file": "data/debates/2026/2026-12-04-Commons-462E1C37-1580-471C-A0DB-3141B44E90D9.json",
   "speakers": 5,
   "contributions": 7,
-  "fetched": "2026-12-04T22:43:45Z"
+  "fetched": "2026-12-07T17:31:12Z"
  }
 ]

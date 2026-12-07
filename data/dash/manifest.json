@@ -1,61 +1,61 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "docs": [
   {
    "collection": "meta",
    "doc_id": "trends",
    "file": "data/trends.json",
-   "sha": "b512da6ea016",
+   "sha": "c3fb5713b7a7",
    "bytes": 12952
   },
   {
    "collection": "meta",
    "doc_id": "emerging",
    "file": "data/emerging.json",
-   "sha": "46366042e853",
-   "bytes": 18084
+   "sha": "e54bc26c9dca",
+   "bytes": 18323
   },
   {
    "collection": "meta",
    "doc_id": "calendar",
    "file": "data/dash/calendar.json",
-   "sha": "1e0100959440",
-   "bytes": 2883
+   "sha": "bf2310735f90",
+   "bytes": 2196
   },
   {
    "collection": "meta",
    "doc_id": "deadlines",
    "file": "data/dash/deadlines.json",
-   "sha": "5dd15dd9d431",
-   "bytes": 15037
+   "sha": "0ea988ae216b",
+   "bytes": 15303
   },
   {
    "collection": "meta",
    "doc_id": "consultations",
    "file": "data/dash/consultations.json",
-   "sha": "7a058dfd5ed2",
+   "sha": "a57eb4e2bac1",
    "bytes": 34661
   },
   {
    "collection": "meta",
    "doc_id": "citations",
    "file": "data/dash/citations.json",
-   "sha": "9f299a5211b0",
-   "bytes": 76977
+   "sha": "d3c94892731c",
+   "bytes": 77526
   },
   {
    "collection": "meta",
    "doc_id": "parties",
    "file": "data/dash/parties.json",
-   "sha": "b716f76a98d4",
+   "sha": "5aec63417e71",
    "bytes": 1721
   },
   {
    "collection": "meta",
    "doc_id": "bills",
    "file": "data/dash/bills.json",
-   "sha": "c6e14789e105",
-   "bytes": 12926
+   "sha": "86b6d10c273f",
+   "bytes": 12844
   },
   {
    "collection": "meta",
@@ -68,15 +68,15 @@
    "collection": "meta",
    "doc_id": "profiles-1",
    "file": "data/dash/profiles-1.json",
-   "sha": "51e309b8f9f5",
-   "bytes": 180610
+   "sha": "2842aaff17c4",
+   "bytes": 180684
   },
   {
    "collection": "meta",
    "doc_id": "profiles-2",
    "file": "data/dash/profiles-2.json",
-   "sha": "cbf338964a8d",
-   "bytes": 180808
+   "sha": "b1817cc8dc02",
+   "bytes": 180800
   },
   {
    "collection": "meta",
@@ -257,21 +257,21 @@
    "collection": "bills",
    "doc_id": "4171",
    "file": "data/dash/bills/4171.json",
-   "sha": "fe6655d89ae2",
-   "bytes": 735
+   "sha": "2f9697454c6e",
+   "bytes": 832
   },
   {
    "collection": "bills",
    "doc_id": "4179",
    "file": "data/dash/bills/4179.json",
-   "sha": "49c580aba6be",
-   "bytes": 692
+   "sha": "089b50c6a598",
+   "bytes": 705
   },
   {
    "collection": "bills",
    "doc_id": "4206",
    "file": "data/dash/bills/4206.json",
-   "sha": "19e9c1353dc8",
+   "sha": "a51881c3d204",
    "bytes": 911
   },
   {
