@@ -1,60 +1,60 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "docs": [
   {
    "collection": "meta",
    "doc_id": "trends",
    "file": "data/trends.json",
-   "sha": "c3fb5713b7a7",
-   "bytes": 12952
+   "sha": "2325251e5a29",
+   "bytes": 12948
   },
   {
    "collection": "meta",
    "doc_id": "emerging",
    "file": "data/emerging.json",
-   "sha": "e54bc26c9dca",
-   "bytes": 18323
+   "sha": "763a7ba6af98",
+   "bytes": 18754
   },
   {
    "collection": "meta",
    "doc_id": "calendar",
    "file": "data/dash/calendar.json",
-   "sha": "bf2310735f90",
-   "bytes": 2196
+   "sha": "b8a2160ee287",
+   "bytes": 2694
   },
   {
    "collection": "meta",
    "doc_id": "deadlines",
    "file": "data/dash/deadlines.json",
-   "sha": "0ea988ae216b",
+   "sha": "eac797bdaebb",
    "bytes": 15303
   },
   {
    "collection": "meta",
    "doc_id": "consultations",
    "file": "data/dash/consultations.json",
-   "sha": "a57eb4e2bac1",
-   "bytes": 34661
+   "sha": "fae1986535fc",
+   "bytes": 34742
   },
   {
    "collection": "meta",
    "doc_id": "citations",
    "file": "data/dash/citations.json",
-   "sha": "d3c94892731c",
+   "sha": "bc8ac93a9932",
    "bytes": 77526
   },
   {
    "collection": "meta",
    "doc_id": "parties",
    "file": "data/dash/parties.json",
-   "sha": "5aec63417e71",
+   "sha": "72409a1a4ab9",
    "bytes": 1721
   },
   {
    "collection": "meta",
    "doc_id": "bills",
    "file": "data/dash/bills.json",
-   "sha": "86b6d10c273f",
+   "sha": "496f154b3384",
    "bytes": 12844
   },
   {
@@ -68,22 +68,22 @@
    "collection": "meta",
    "doc_id": "profiles-1",
    "file": "data/dash/profiles-1.json",
-   "sha": "2842aaff17c4",
-   "bytes": 180684
+   "sha": "2ea7f18b57c1",
+   "bytes": 180698
   },
   {
    "collection": "meta",
    "doc_id": "profiles-2",
    "file": "data/dash/profiles-2.json",
-   "sha": "b1817cc8dc02",
-   "bytes": 180800
+   "sha": "33678ddf6ed2",
+   "bytes": 180740
   },
   {
    "collection": "meta",
    "doc_id": "profiles-3",
    "file": "data/dash/profiles-3.json",
-   "sha": "efba6cf9de69",
-   "bytes": 36435
+   "sha": "b975643286d5",
+   "bytes": 36897
   },
   {
    "collection": "bills",
@@ -257,14 +257,14 @@
    "collection": "bills",
    "doc_id": "4171",
    "file": "data/dash/bills/4171.json",
-   "sha": "2f9697454c6e",
+   "sha": "a06fc758966c",
    "bytes": 832
   },
   {
    "collection": "bills",
    "doc_id": "4179",
    "file": "data/dash/bills/4179.json",
-   "sha": "089b50c6a598",
+   "sha": "f0b92dd18717",
    "bytes": 705
   },
   {

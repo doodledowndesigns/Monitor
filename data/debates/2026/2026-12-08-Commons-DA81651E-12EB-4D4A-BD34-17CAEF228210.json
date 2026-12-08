@@ -1,0 +1,776 @@
+{
+ "ext_id": "DA81651E-12EB-4D4A-BD34-17CAEF228210",
+ "date": "2026-12-08",
+ "house": "Commons",
+ "section": "Debate",
+ "title": "School Accountability",
+ "parents": [
+  "Commons Chamber"
+ ],
+ "location": "Commons Chamber",
+ "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/DA81651E-12EB-4D4A-BD34-17CAEF228210/SchoolAccountability",
+ "subtitles": [],
+ "speakers": [
+  {
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education",
+   "member_id": 4263
+  },
+  {
+   "name": "Chair",
+   "role": "Chair",
+   "member_id": 467
+  },
+  {
+   "name": "Laura Trott",
+   "party": "Con",
+   "seat": "Sevenoaks",
+   "member_id": 4780
+  },
+  {
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood",
+   "member_id": 4510
+  },
+  {
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon",
+   "member_id": 5216
+  },
+  {
+   "name": "Sureena Brackenridge",
+   "party": "Lab",
+   "seat": "Wolverhampton North East",
+   "member_id": 5152
+  },
+  {
+   "name": "Greg Smith",
+   "party": "Con",
+   "seat": "Mid Buckinghamshire",
+   "member_id": 4778
+  },
+  {
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell",
+   "member_id": 5165
+  },
+  {
+   "name": "Sir Desmond Swayne",
+   "party": "Con",
+   "seat": "New Forest West",
+   "member_id": 55
+  },
+  {
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen",
+   "member_id": 5270
+  },
+  {
+   "name": "Monica Harding",
+   "party": "LD",
+   "seat": "Esher and Walton",
+   "member_id": 5299
+  },
+  {
+   "name": "Peter Dowd",
+   "party": "Lab",
+   "seat": "Bootle",
+   "member_id": 4397
+  },
+  {
+   "name": "Simon Hoare",
+   "party": "Con",
+   "seat": "North Dorset",
+   "member_id": 4494
+  },
+  {
+   "name": "Paula Barker",
+   "party": "Lab",
+   "seat": "Liverpool Wavertree",
+   "member_id": 4828
+  },
+  {
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil",
+   "member_id": 5191
+  },
+  {
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire",
+   "member_id": 5150
+  },
+  {
+   "name": "Mark Pritchard",
+   "party": "Con",
+   "seat": "The Wrekin",
+   "member_id": 1576
+  },
+  {
+   "name": "Gareth Snell",
+   "party": "Lab/Co-op",
+   "seat": "Stoke-on-Trent Central",
+   "member_id": 4595
+  },
+  {
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate",
+   "member_id": 5140
+  },
+  {
+   "name": "Adam Thompson",
+   "party": "Lab",
+   "seat": "Erewash",
+   "member_id": 5044
+  },
+  {
+   "name": "Sir Ashley Fox",
+   "party": "Con",
+   "seat": "Bridgwater",
+   "member_id": 5101
+  },
+  {
+   "name": "Josh Fenton-Glynn",
+   "party": "Lab",
+   "seat": "Calder Valley",
+   "member_id": 5295
+  },
+  {
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley",
+   "member_id": 5268
+  },
+  {
+   "name": "Deirdre Costigan",
+   "party": "Lab",
+   "seat": "Ealing Southall",
+   "member_id": 5075
+  },
+  {
+   "name": "Vikki Slade",
+   "party": "LD",
+   "seat": "Mid Dorset and North Poole",
+   "member_id": 5327
+  },
+  {
+   "name": "John Whitby",
+   "party": "Lab",
+   "seat": "Derbyshire Dales",
+   "member_id": 5342
+  },
+  {
+   "name": "Richard Foord",
+   "party": "LD",
+   "seat": "Honiton and Sidmouth",
+   "member_id": 4942
+  },
+  {
+   "name": "Josh Newbury",
+   "party": "Lab",
+   "seat": "Cannock Chase",
+   "member_id": 5034
+  },
+  {
+   "name": "Perran Moon",
+   "party": "Ind",
+   "seat": "Camborne and Redruth",
+   "member_id": 5208
+  },
+  {
+   "name": "Jim Shannon",
+   "party": "DUP",
+   "seat": "Strangford",
+   "member_id": 4131
+  },
+  {
+   "name": "Chris Vince",
+   "party": "Lab/Co-op",
+   "seat": "Harlow",
+   "member_id": 5237
+  }
+ ],
+ "contributions": [
+  {
+   "who": "The Secretary of State for Education (Lucy Powell)",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "With permission, Mr Speaker, I will make a statement to update the House on accountability in our schools. Strong accountability has been an important part of raising standards in our schools over many decades, so Ofsted is here to stay, inspections are here to stay and grades are here to stay. Indeed, we are extending inspection to multi-academy trusts for the first time. However, getting accountability right in the interests of children and school leaders is a shared ambition between the Government, Ofsted and the profession. That is a responsibility we all take incredibly seriously. Members will know of the tragic case of Ruth Perry, the headteacher who took her own life following an Ofsted inspection. Ruth’s death was a wake-up call and the coroner’s report was clear that the inspection “lacked fairness, respect and sensitivity”. That was a big part of why we introduced a new framework two years ago. One-word judgments not only raised the stakes; they failed to provide a fuller picture to drive improvement and left too many schools stuck without the right support. Our changes created the foundations for a system based on greater professional judgment, continual improvement and ",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "I call the shadow Secretary of State.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Laura Trott (Sevenoaks) (Con)",
+   "member_id": 4780,
+   "type": "Contribution",
+   "text": "Another week, another change for schools from the Government. The Labour party seems to have forgotten that the current Ofsted framework was brought in just a year ago and was its own doing. It was in Labour’s manifesto. At the time, I made no secret of my concerns about the new framework, and those concerns have come to pass. Instead of one headline judgment, we now have six. Schools are confused by what they are being assessed on. Parents do not know what a good school is, and stress has not gone down—it has gone up. That is not Ofsted’s fault. It is the Labour party’s fault—it is Labour’s framework. It is completely unacceptable that the Education Secretary hung the chief inspector out to dry for days, after refusing to say that she had confidence in him. The chief inspector was just doing the bidding of the Education Secretary’s predecessor. Turning to today’s changes: why now? Why this urgent change? It seems more than a coincidence that the National Education Union dropped its strike ballot despite economic conditions worsening the pay deal and school funding situation, and now we have these changes coming in so quickly. Was a deal done? Backroom deals, which are not based on",
+   "name": "Laura Trott",
+   "party": "Con",
+   "seat": "Sevenoaks"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Another week, another load of baloney, and another load of scaremongering from the Opposition. If the right hon. Lady had sat in on some of my meetings in recent days and weeks with headteachers, who have been telling me about being on the brink of suicide over this issue—",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Laura Trott",
+   "member_id": 4780,
+   "type": "Contribution",
+   "text": "It’s your framework!",
+   "name": "Laura Trott",
+   "party": "Con",
+   "seat": "Sevenoaks"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The right hon. Lady says that it is our framework, but this is a historical and continuing issue. Headteachers, some of whom have served their school for decades, face undue pressure and are on the absolute brink. If she had sat in on those meetings, she would understand the urgency of getting this right, and would not say what she said this morning. I will correct the right hon. Lady on the point around context, because it is really important that we understand this. Under the current framework, national data is used, and that actually penalises the schools serving our most disadvantaged communities, and schools with high numbers of children with special educational needs; it does not result in a level playing field. Similar schools data is much better for ensuring progress in every single school. It will also stretch those that are coasting. Michael Gove once said that he wanted all schools to be above average; I studied maths, Mr Speaker, and that is just not mathematically possible. That is the issue we face with the national data comparison. Once again, the right hon. Lady acts as though the Opposition hold the mantle when it comes to standards in our schools. Should we remind",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "I call the Chair of the Education Committee.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Helen Hayes (Dulwich and West Norwood) (Lab)",
+   "member_id": 4510,
+   "type": "Contribution",
+   "text": "In October, the Association of School and College Leaders passed a motion of no confidence in the ability of Ofsted’s leadership to address the significant wellbeing pressures on school and college leaders caused by Ofsted inspections. These are concerns that have continued to be raised by Julia Waters, the sister of Ruth Perry, who tragically took her own life following an Ofsted inspection. Does the Secretary of State believe that the further reforms announced today by Ofsted will be sufficient to allay the very serious concerns expressed by school and college leaders? As the Secretary of State knows, we are midway through significant reforms to our education system—reforms with a cumulative impact on school and college leaders. Reform of special educational needs and disabilities provision, which will have an impact on and relationship to the Ofsted inclusion criteria, is yet to come. In that context, what impact does she expect these reforms to have on the retention of senior leaders in our education system?",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "First, I thank my hon. Friend for all the work her Committee has done on this important issue. I know that the chief inspector, Sir Martyn Oliver, is coming to her Committee next week, and I am sure that she will discuss some of these issues with him. The National Association of Head Teachers, the Association of School and College Leaders and the Confederation of School Trusts have worked closely with me, my Department and Ofsted on this package of reforms, and they all support what we are announcing today. My hon. Friend is right, though, that the proof of the pudding will be in the eating, and that restoring trust and delivering culture change takes some time. That is why I am particularly pleased that the Ofsted board will hold the executive to account to ensure that those trust metrics significantly improve over time. My hon. Friend is right to raise the issues around workload. I think what we are announcing today will reduce the pressures and workload that she outlines, but I am, as ever, very conscious of those issues.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "I call the Liberal Democrat spokesperson.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Caroline Voaden (South Devon) (LD)",
+   "member_id": 5216,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for advance sight of her statement. Ofsted exists for one reason: to ensure that every child gets an excellent education that sets them up for life. That must be the test for every change announced today. The current system is clearly not working. The new system has a reduced focus on the curriculum, yet two thirds of staff inspected under this system say that it is worse, and more than half of headteachers are now considering leaving the profession early. Pausing inspections during SATs and before Christmas is sensible and welcome, but is the decision to pause before Christmas not just acknowledgement of how stressful the inspection process is? No headteacher should be told that an inspection must go ahead while they are having cancer treatment. Easier deferral must be for genuine emergencies, however; it should not simply be used to allow schools a warning period and extra time to prepare. How can the Secretary of State ensure that standards will not fall because of contextual grading if the bar is lowered for some schools and not others? Should every school not strive for a nationally excellent rating for the sake of their pupils, and should every ",
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Lady for her questions. Once again, I want to clarify a point about context that has been misunderstood. As a result of the way that schools are measured under the framework, schools with a very small number of disadvantaged children or children with special educational needs can, and often do, get “exceptional” for inclusion, because that is a measure of the provision for that small number of children; but a school with a high number of children with special educational needs or disadvantaged children has a ceiling on what it is able to get, with “expected” usually being the ceiling for inclusion. That is not the system that we all want to judge schools by. I want to see what progress and good practice there is in all our schools, in order to deliver better outcomes for all our children. Everyone, including those from the multi-academy trust chains, Michael Wilshaw and Ofsted itself, which supports what we are announcing today, accepts this. This move is welcome because it will mean that we can see what is actually happening in our schools, whereas nationally available data does not tell us very much at all. I think that is really important. On progress 8, no one ",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sureena Brackenridge (Wolverhampton North East) (Lab)",
+   "member_id": 5152,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for her commitment to further reform of Ofsted. She will know that I have made many representations, calling for change, and for us to strike the right balance. School leaders, staff and I would like to hear more about what assessment she has made of how “secure fit” grading and national averages disadvantage schools serving deprived communities and children with SEND. What are the timescales for those changes, and what about schools that have already been unfairly affected?",
+   "name": "Sureena Brackenridge",
+   "party": "Lab",
+   "seat": "Wolverhampton North East"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for all her support, interventions and input on these issues; I always listen to her carefully. She is right: the move to a secure judgment gives the right balance between inspector-led judgment, which is what inspections were always supposed to be about—seeing what is actually happening in the school by talking to teachers, pupils, parents and others—national data and similar schools data. That will give a much richer picture of what is really happening schools, so that we can drive improvement where it is needed, rather than letting some schools languish and remain stuck, and letting others go without inspection at all.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Greg Smith (Mid Buckinghamshire) (Con)",
+   "member_id": 4778,
+   "type": "Contribution",
+   "text": "Can I push the Secretary of State on the addition of the contextual element to any judgment? I understand the argument that she makes, but for parents, trying to compare one school against another will be like wading through treacle. On a practical level, how will she explain, in the clearest possible way, what those different contexts mean to parents who are trying to choose the best school for their child?",
+   "name": "Greg Smith",
+   "party": "Con",
+   "seat": "Mid Buckinghamshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "This actually levels the playing field, as I keep saying. A good judgment—whether “strong” or “exceptional”—reflects what is happening in the school, rather than just a national data trawl, which is already available through league tables and so on. If parents want to look at a school, our website already has comparative data. A “similar schools” comparative data check has always been there for parents to look at. It shows what progress similar schools, in similar circumstances, are making for their children, and how they compare. That is the measure that we all want to understand. We do not want a measure that just tells us about the cohort; we want a measure that tells us what is actually happening in the school.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Peter Swallow (Bracknell) (Lab)",
+   "member_id": 5165,
+   "type": "Contribution",
+   "text": "I should declare that I have just been re-elected chair of the all-party parliamentary group on schools, learning and assessment. Ruth Perry taught at a school just up the road from my constituency, and her tragic death reminds us all how badly this can go wrong when it does go wrong. I really welcome today’s announcement that inspections will be paused before Christmas and during SATs, that accountability will be extended to multi-academy trusts, and that schools will be given more support before inspections. Those are all incredibly sensible changes that I know will be welcome. How will the changes feed into our wider reform of special educational needs provision, so that schools in Bracknell Forest and across the country can give young people the support that they need?",
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Order. Before I call the Secretary of State, I remind Members that if they do not face me when speaking, I cannot always hear what is being said—that is all that I am bothered about.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is right. We are all interested in real school improvement. That means having that richer picture of what is really happening in our schools, so that we can support them in doing better. We can go in earlier, before an inspection; we can offer serious wraparound support—significantly greater support than was ever offered under the previous Government. We can help schools to deliver better outcomes for children. That is what we are all about. My hon. Friend asks about SEND reforms. We are considering all those issues in the round. What good inclusion looks like is something that schools, Ofsted and others have struggled to assess. We will continue to work with the sector, so that when we publish our SEND reforms early in the new year, we will have a very clear definition of what good inclusion looks like.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Desmond Swayne (New Forest West) (Con)",
+   "member_id": 55,
+   "type": "Contribution",
+   "text": "What demands by the unions did the Secretary of State choose not to concede, and what is she going to do about the growing problem faced by many headteachers, whereby a campaign of agitprop has been initiated by the National Education Union to undermine them?",
+   "name": "Sir Desmond Swayne",
+   "party": "Con",
+   "seat": "New Forest West"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I actually did not discuss these reforms with the NEU until yesterday, when I briefed the unions on some of these measures in private. I do struggle with the Conservatives’ position on this. They once supported headteachers—they thought they were the party of good, honourable headteachers—and now they seem to be turning their backs on them. We have been working with all the headteacher unions and representatives, including the Confederation of School Trusts and multi-academy trust leaders. Sir Hamid Patel—someone the Conservatives once used to hail—has welcomed these reforms as well. This is not about lowering standards or excusing underperformance; it is about making inspection fairer, sharper and more rigorous, recognising excellence wherever it exists, and ensuring that no school settles for less than its pupils deserve. The Conservatives used to hail Sir Hamid. I do not know what they are saying about that now.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Darren Paffey (Southampton Itchen) (Lab)",
+   "member_id": 5270,
+   "type": "Contribution",
+   "text": "I welcome these reforms. Ofsted should never be just about obsessive league tables and punishing teachers; it should be about fixing problems and securing the improvements that our teachers exist to achieve. Will my right hon. Friend welcome and commend the approach of Southampton’s headteachers, who came together a couple of years ago and signed the Caversham covenant, which is all about supervision, support and sharing the experience of Ofsted leaders before, during and after inspections? Does she agree that this sensible framework, plus that kind of collaboration among leaders, is exactly how we secure the best start for children?",
+   "name": "Darren Paffey",
+   "party": "Lab",
+   "seat": "Southampton Itchen"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for all that he does on these issues in his constituency and in this place. He mentioned the Caversham covenant. I would like to place on record my thanks to Julia Waters, Ruth Perry’s sister, who has been a tireless advocate in the most tragic of circumstances, bringing together and supporting many other headteachers facing a similar situation to her sister’s. I want to thank her for that, and I support everything my hon. Friend just said.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Monica Harding (Esher and Walton) (LD)",
+   "member_id": 5299,
+   "type": "Contribution",
+   "text": "This spring, under the new framework, Esher high school had an inspection where the deputy head was left in tears in the final feedback meeting, and the lead inspector did not acknowledge it. The headteacher said that the process was not transparent, collaborative or consistent, and that there was no communication or indication of the inspection’s emerging view of the likely direction of the grading, which left leaders cautious about being collaborative. What will guarantee that school leaders can see the emerging judgments and challenge them during the inspection, who will hold the inspectors to account when that does not happen, and will today’s announcement stop Ofsted reducing teachers to tears?",
+   "name": "Monica Harding",
+   "party": "LD",
+   "seat": "Esher and Walton"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I am sorry to hear of that incident. Unfortunately, it is all too familiar from what I hear. I really hope that these changes will lead to a different experience for the deputy head and other teachers, and to different outcomes for a school in that position. The proof will be in the pudding when it comes to rolling the changes out effectively. The board is taking a very clear position that it will now hold the executive to account for improving, quite significantly and quickly, the trust ratings that Ofsted commands, which are currently extremely low among school leaders across the country.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Peter Dowd (Bootle) (Lab)",
+   "member_id": 4397,
+   "type": "Contribution",
+   "text": "First, as we approach Christmas, may I say a big thank you to all the teachers, headteachers and support staff across my constituency and the whole country for all the fantastic hard work they do day in, day out? I thank the Secretary of State for her statement on accountability. Accountability extends not only to schools but to Ofsted, the Department and organisations such as the Archdiocese of Liverpool, which wants to move along the path of 200 schools going into multi-academy trusts. I welcome its “reflection”, as it calls it—its withdrawal from the proposals for the moment to reflect—but this needs more than reflection. Does the Secretary of State agree that further accountability is needed, with respect to headteachers, schools, councillors, local authorities and beyond?",
+   "name": "Peter Dowd",
+   "party": "Lab",
+   "seat": "Bootle"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "First, it was remiss of me in the run-up to Christmas not also to offer my thanks to all the heads and teachers out there for the work they do. I hope that they all have a well-earned rest at Christmas. I am very much aware of the issue with the Catholic schools in the Merseyside area, thanks to my hon. Friend and other colleagues who have raised it with me. I know that there is a lot of concern about the proposals, especially among parents and others, and I am happy to meet my hon. Friend and other colleagues to discuss it.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Simon Hoare (North Dorset) (Con)",
+   "member_id": 4494,
+   "type": "Contribution",
+   "text": "I declare an interest as a governor of William Barnes primary school in my constituency. I was interested in what the Secretary of State said with regards to local context. She is right to ensure that we are always trying to compare apples with apples and oranges with oranges, but can she give me an assurance that that will not just lead to a comfort zone mentality? That is important. Parents, teachers and pupils want to see aspiration to drive social mobility, as that is key for all our young people’s futures. The Secretary of State spoke about levelling the playing field. Of course, playing fields can be levelled up, but they can also be levelled down or just stay level. Will she assure us that the comparisons will not condemn like-for-like schools just to be compared with each other?",
+   "name": "Simon Hoare",
+   "party": "Con",
+   "seat": "North Dorset"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Member for that thoughtful contribution—I have to say, it was in contrast to what we sometimes hear from Conservative Front Benchers. I assure him that the level playing field is about the starting point, not the progress and achievement that schools are making. Comparisons do not necessarily need to be with local schools; they could be with similar schools operating in different areas, so that we can really see the progress that is happening. As Ofsted has been doing the work on similar schools for a few weeks, I can assure the hon. Member that it is also about making coasting schools—perhaps those with large numbers of children with high prior attainment, who do well on the national data board—really step up and stretch their pupils. This is about excellence in every school, with stretch for every child, and making sure that we really get those aspirations right.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Order. I am going to have to help a little bit. We are going to finish this statement at a quarter to 2, so let us see how many questions we can get in. It is in everybody’s hands now.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Paula Barker (Liverpool Wavertree) (Lab)",
+   "member_id": 4828,
+   "type": "Contribution",
+   "text": "I welcome the Secretary of State’s statement, and in particular what she said about multi-academy trusts. As my hon. Friend the Member for Bootle (Peter Dowd) said, the Archdioceses of Liverpool and of Lancashire are trying to push Catholic schools into multi-academy trusts. I welcome the period of reflection that has been announced, but significant evidence suggests that governors who oppose the plans will be forcibly removed. Does the Secretary of State share my concern that the governance of some multi-academy trusts can make them less accountable and less transparent than maintained schools, particularly when governors who challenge senior leaders or disagree with the position of the Archdiocese can subsequently be removed? Far from protecting the Catholic ethos, the behaviour to date has resulted in many parents telling me that they are starting to question their faith.",
+   "name": "Paula Barker",
+   "party": "Lab",
+   "seat": "Liverpool Wavertree"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "That is an important matter—I think we need to give you an Adjournment debate.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for raising that point, as she has also done with me privately. I extend the offer of a meeting to her. What she described relates to what we are trying to achieve in our approach to accountability: to create an atmosphere where challenge is welcome and taken on board, and people are not in fear of their positions as a result of challenge. It is when we reinforce that, and have a culture and atmosphere for constructive challenge, that we really get improvement.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Adam Dance (Yeovil) (LD)",
+   "member_id": 5191,
+   "type": "Contribution",
+   "text": "It is great that there is a focus on SEND and the context in which a school finds itself—that is welcome for many rural schools—but what mandatory training materials on SEND will the Government make Ofsted give all its staff? It is not long since I was calling out Ofsted for having training material that said that autistic people were more likely to be radical extremists, just because they develop special interests.",
+   "name": "Adam Dance",
+   "party": "LD",
+   "seat": "Yeovil"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "We will obviously have more support, guidance and training alongside our SEND reforms, and that will extend to Ofsted, which is already doing significantly more training for its inspectors so that they can approach their inspections and some of these issues with more sensitivity than they hitherto have.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Samantha Niblett (South Derbyshire) (Lab)",
+   "member_id": 5150,
+   "type": "Contribution",
+   "text": "I welcome the Secretary of State saying that the Government, in their forthcoming response to the SEND consultation, will define what good inclusion looks like, which Ofsted will then bring into the framework. I can tell her what good inclusion looks like for SEND: Fairmeadows school in my constituency. Last summer, it applied for funding to build an enhanced resource centre, but it is still chasing Derbyshire county council for funding. In the absence of Ofsted updating its standards, the school still cannot be “brilliant brilliant” without the resource it needs to deliver what its students need.",
+   "name": "Samantha Niblett",
+   "party": "Lab",
+   "seat": "South Derbyshire"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "It is good to hear about the brilliant work that my hon. Friend’s local school is doing, especially in supporting those with the most needs in her community. That is exactly the kind of good school improvement and good school performance that we want to see. We have put a significant amount of money—I think £3.7 billion—into more specialist provision, including in schools like hers. I hope that the school is successful in its bid.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mark Pritchard (The Wrekin) (Con)",
+   "member_id": 1576,
+   "type": "Contribution",
+   "text": "I am sure that the Secretary of State was never put into detention when she was at school, but she is being a little mischievous this afternoon. All parts of the House will want to recognise the professionalism, the dedication and the vocation of the headteachers, teachers, teaching assistants, cleaners and cooks in schools in our constituencies; I thank them all. In the statement, the Secretary of State said that “inspections should not be seen as a personal performance management exercise.” I hope she will agree that headteachers so often lead the culture and the academic performance of schools, so there should be an element of accountability, whether contextual or not. We have to call out bad headteachers when we see them, as well as give praise, as I have just done.",
+   "name": "Mark Pritchard",
+   "party": "Con",
+   "seat": "The Wrekin"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the right hon. Member for recognising the good work of headteachers and all those who work in our schools. I meet headteachers every single day—I had a group of them in with me yesterday—and it is the feedback from all those amazing headteachers that has propelled me, Ofsted and others to act as we have with the reforms we have brought forward. In supporting heads, he should also be supporting what we are saying. I want to be clear that Ofsted inspections are not personal performance management. That is a different process that a trust or a local authority would embark on with a headteacher. This is about school improvement and how schools can be supported.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Gareth Snell (Stoke-on-Trent Central) (Lab/Co-op)",
+   "member_id": 4595,
+   "type": "Contribution",
+   "text": "I put on record my governorship of a special school, a secondary school and a sixth-form college in my constituency. May I ask the Secretary of State specifically what this change will mean for attendance grading? I see primary schools across my constituency that run walking buses, send out minibuses and have a whole host of activities to get children into school, but because of the national framework comparison, they can never get the higher grades—the achievements of the school do not match the small number of children who do not attend. How will these new frameworks apply to attendance as a measure of success?",
+   "name": "Gareth Snell",
+   "party": "Lab/Co-op",
+   "seat": "Stoke-on-Trent Central"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend, as ever, makes a really important point. This is about the progress that schools are making, and the actions and policies they are effectively implementing to make significant improvements. The similar schools data, alongside national data, will apply across the framework, and that will include attendance. If a school is doing much better on attendance than similar schools, it will get recognised for that.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Claire Young (Thornbury and Yate) (LD)",
+   "member_id": 5140,
+   "type": "Contribution",
+   "text": "The Secretary of State talks about not deterring headteachers from doing what is right on SEND inclusion, but I know from my constituency surgeries that despairing parents are removing struggling children from school altogether, which removes them from attendance and attainment targets. Does she concede that removing legal rights from parents, as proposed in the SEND reforms, would tip the balance even further away from parents and their children? How will the inspection system ensure that schools are not engaging in unofficial off-rolling?",
+   "name": "Claire Young",
+   "party": "LD",
+   "seat": "Thornbury and Yate"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Of course, I do not want to see any schools engaging in unofficial off-rolling. The whole Government are geared towards making sure that no child is left behind and that we have an inclusive school system that supports all our children to stretch to be the best they can be and to make really good progress. That is what our changes to the curriculum and assessment, our changes to accountability and our SEND reforms, which are coming in the new year, are all about.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Adam Thompson (Erewash) (Lab)",
+   "member_id": 5044,
+   "type": "Contribution",
+   "text": "I remember well the Ofsted inspection that one of my schools went through when I was training as a teacher. It was stressful, brutal and took a huge toll on all my colleagues. I welcome the Secretary of State’s intervention, which will give Erewash teachers much-needed space during already busy times of the year, such as the pre-Christmas and SATs periods. Will she elaborate on how the measures that she has introduced today will improve both school standards and teachers’ mental health?",
+   "name": "Adam Thompson",
+   "party": "Lab",
+   "seat": "Erewash"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is right: improving teacher and headteacher mental health is one of the ways we will support standards. If we have devalued, degraded and stressed heads who want to leave and are leaving schools, especially schools that need inspiring heads the most, we cannot improve standards. That is why we have to take this deeper, richer approach to ensure that we understand what is really happening in schools and make the intervention early, often and in a sustained way, to make sure that schools improve.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Sir Ashley Fox (Bridgwater) (Con)",
+   "member_id": 5101,
+   "type": "Contribution",
+   "text": "The purpose of Ofsted is to ensure high standards in our schools. The Secretary of State is guilty of dumbing down expectations of schools in poorer areas. Arguing that greater emphasis on context will improve standards is double-speak, so it is no wonder that she wants to remove Orwell from the curriculum. Is she not guilty of the soft bigotry of low expectations?",
+   "name": "Sir Ashley Fox",
+   "party": "Con",
+   "seat": "Bridgwater"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "Oh dear. Did the Whips give him that one, Mr Speaker? Let us have another myth taken off the table: George Orwell is firmly on the school curriculum. It is a great book, and now all kids will get to read it earlier in their school career. As I have tried to explain—of course, Lord Gove did not quite get the maths right—all schools cannot be above the national average. If we want to understand what good and exceptional practice really is—that is what parents want and what we all need to know about schools—as was said earlier by his hon. Friend the Member for North Dorset (Simon Hoare), who is a very honourable gentleman, it is about comparing apples with apples, and pears with pears. That is how we will actually judge what really good performance is about.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Josh Fenton-Glynn (Calder Valley) (Lab)",
+   "member_id": 5295,
+   "type": "Contribution",
+   "text": "Fundamentally, the changes show an ideological difference between both sides of the House. On the Government side, we believe inspection is about improving schools; on the Opposition side, they believe it is about ranking schools. Having worked for a medical training regulator before, I know that the best regulation happens when there is a conversation between colleagues and not on a clipboard. Will the Secretary of State please tell me how we will ensure that schools do improve across the piece with the new regime?",
+   "name": "Josh Fenton-Glynn",
+   "party": "Lab",
+   "seat": "Calder Valley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend is right: in the medical profession there is a culture of being able to bring forward problems and admit mistakes without that leading to dramatic consequences for someone’s professional career. That is how standards have improved in the national health service. We have seen some great improvements in some of our schools in some regards, but we need to take the next leap forward. It is about having a richer picture, more support earlier on and really helping schools to take that next leap forward.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Iqbal Mohamed (Dewsbury and Batley) (Ind)",
+   "member_id": 5268,
+   "type": "Contribution",
+   "text": "I welcome and support all measures that this Government are taking to improve standards in schools and prevent the tragedy that has brought us to this place. I pay tribute to all the headteachers, teachers and other members of staff across my constituency who do their best for our children—many go above and beyond. Attendance and behaviour share a single grade in the Ofsted inspection, so a school with a calm, well-managed classroom can be marked down because of attendance, giving parents a misleading picture and leaving staff and pupils feeling labelled. Schools in deprived areas such as mine may also have more pupils with SEND and attention deficit hyperactivity disorder. Will the Secretary of State consider separating the grade for attendance and behaviour and move to a more secure judgment, giving schools a more accurate grading?",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Gentleman for welcoming the moves, especially the overall move from secure fit to secure judgment. That will do exactly what he hopes it will: give a richer picture of what is really happening in our schools, where heads and school leaders strive and make really good progress in areas such as attendance or behaviour, as well as in attainment, and fairly reflect that.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Deirdre Costigan (Ealing Southall) (Lab)",
+   "member_id": 5075,
+   "type": "Contribution",
+   "text": "Earlier this year, I visited St Anselm’s primary school, one of the many fantastic schools in Ealing Southall. St Anselm’s had an Ofsted inspection last year and was found to be a good school with high expectations and standards of achievement for all pupils, whatever their starting point. Does the Secretary of State agree that introducing a clearer timetable for schools such as St Anselm’s to expect their next Ofsted inspection will allow their teachers and headteachers to focus on the job that they are clearly very good at, which is helping Ealing Southall’s young people to achieve great things in life?",
+   "name": "Deirdre Costigan",
+   "party": "Lab",
+   "seat": "Ealing Southall"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "It is great to hear about the work that St Anselm’s is doing and how it has been recognised for that. I want schools to be recognised for their great work and not face undue pressures or be penalised when they do the right thing for their children. I want more schools like the one that my hon. Friend has spoken about.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Vikki Slade (Mid Dorset and North Poole) (LD)",
+   "member_id": 5327,
+   "type": "Contribution",
+   "text": "May I add thanks to all the teaching assistants and pastoral staff? Some of our SEND children really could not get through school without them. I include in that our young carers. It was good to see them included in the last Ofsted framework, but we need to go one step further and ensure that what is in the framework gets delivered. Charities such as MYTIME Young Carers have been working with schools in my area and have seen real differences where discretionary work is done to support those young carers and build a framework around them. Will the Secretary of State commit to including a young carers champion in the education for all Bill?",
+   "name": "Vikki Slade",
+   "party": "LD",
+   "seat": "Mid Dorset and North Poole"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank the hon. Lady for all her work and advocacy for young carers. She is right: we want to ensure that good inclusion practice, including on young carers, is recognised and rewarded.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "John Whitby (Derbyshire Dales) (Lab)",
+   "member_id": 5342,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for what she has announced and, in particular, for empowering inspectors to use context to assess a school rather than relying on comparisons with national data. Will she take the opportunity to offer reassurance to those headteachers who champion inclusivity, and make it clear that those who make efforts to include children with SEND or from disadvantaged backgrounds will never be penalised for doing the right thing?",
+   "name": "John Whitby",
+   "party": "Lab",
+   "seat": "Derbyshire Dales"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank my hon. Friend for that important question. He is right. Some of our brilliant schools, which have high numbers of children on education, health and care plans, with special educational needs or who are disadvantaged, find themselves with a ceiling and are penalised for doing the right thing. That is what we are addressing in the changes that we are making today.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Richard Foord (Honiton and Sidmouth) (LD)",
+   "member_id": 4942,
+   "type": "Contribution",
+   "text": "I welcome the bringing in of more senior headteachers as senior local inspectors, which is a really good thing. On the “swifter, shorter and more focused monitoring inspections”, will those be done alongside leadership teams rather than done to them?",
+   "name": "Richard Foord",
+   "party": "LD",
+   "seat": "Honiton and Sidmouth"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The hon. Gentleman is right about local inspectors. Having more existing headteachers coming in as His Majesty’s inspectors locally and better understanding the schools that they are inspecting will enhance things. The swifter inspections will sit alongside the targeted RISE support that those schools will have. We are getting more wraparound and really big and deep support into schools that are struggling or need improvement, and that will sit alongside the swifter, shorter monitoring visits.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Josh Newbury (Cannock Chase) (Lab)",
+   "member_id": 5034,
+   "type": "Contribution",
+   "text": "The changes to inspections will be welcomed by many. I bring the voice of Louise Lawrence to this Chamber. She is the headteacher of Longford primary academy in Cannock, which serves a deprived part of the town and prides itself on inclusion, so it has a big SEND cohort. She and her staff have done brilliant work to raise attendance, but she has told me that Ofsted’s attendance measure disadvantages schools, such as hers, that will never have assemblies packed with pupils getting 100% attendance awards. Will the Secretary of State set out how the greater emphasis on context in Ofsted reports might highlight excellent work on raising attendance, such as that at Longford primary?",
+   "name": "Josh Newbury",
+   "party": "Lab",
+   "seat": "Cannock Chase"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "I thank Louise Lawrence and everyone at the school that my hon. Friend describes. We need to compare schools with similar schools, so if attendance could be higher, go further or enough is or is not being done, we can support them with that, rather than just taking a blanket look.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Perran Moon (Camborne and Redruth) (Ind)",
+   "member_id": 5208,
+   "type": "Contribution",
+   "text": "Two and a half years ago, in my deprived constituency, a third of secondary school children were persistently absent, SEND children were being off-rolled, communities were divided and headteachers were at breaking point. We on this side of the House should never forget that that is the legacy of 14 years of Conservative education policy. I am absolutely delighted with these inspection regime changes, but can the Secretary of State elaborate on how multi-academy trusts will be assessed to ensure that inclusion takes a far higher priority?",
+   "name": "Perran Moon",
+   "party": "Ind",
+   "seat": "Camborne and Redruth"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The hon. Member is absolutely right: we had 1.5 million children persistently absent from school at the general election. We have worked incredibly hard to start getting those figures down, and they have been coming down since the general election. This is part of the Conservatives’ legacy that they just do not want to own up to. They want to focus just on the few good things and on none of the bad things that they are responsible for. The hon. Member is absolutely right: we will shortly be working with Ofsted on bringing in the new framework for trust inspections and, of course, one of the key roles of trusts is to support improvement in all their schools.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Jim Shannon (Strangford) (DUP)",
+   "member_id": 4131,
+   "type": "Contribution",
+   "text": "I thank the Secretary of State for her statement; there is much to welcome in it today. Many young people go from school into skilled trades, apprenticeships and family-run businesses, and I believe that the Government must value vocational routes every bit as much as university routes, but each young person will still need the basics. Whether they are a plumber, a farmer or a shop owner, they will still need to be able to spell, do their sums and price a job properly. How will the Secretary of State ensure that strong standards in core English and maths are non- negotiable, whether pupils take the vocational or the academic pathway?",
+   "name": "Jim Shannon",
+   "party": "DUP",
+   "seat": "Strangford"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "The hon. Gentleman is absolutely right. The core subjects are really important and we are strengthening standards in core subjects. We are strengthening reading, not just in primary school but through secondary school. We are strengthening writing and literacy throughout our schools. We are strengthening maths and maths mastery, and that is why our reforms to the curriculum have been welcomed by Nick Gibb, the former adviser on maths and other things. Many others have welcomed them, too. This is about raising the aspirations and expectations for all children so that they can succeed in life. [Interruption.]",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  },
+  {
+   "who": "Mr Speaker",
+   "member_id": 467,
+   "type": "Contribution",
+   "text": "Order. I remind Members not to walk in front of the Chair while questions are being answered, please. Sir John, you should know better.",
+   "name": "Chair",
+   "role": "Chair"
+  },
+  {
+   "who": "Chris Vince (Harlow) (Lab/Co-op)",
+   "member_id": 5237,
+   "type": "Contribution",
+   "text": "They say that long after the words are forgotten, the way that people make you feel lingers. Standing here as an ex-teacher in a debate about Ofsted has made me feel really uncomfortable, and I remember the dread and the pressure that my colleagues and I felt when we got that phone call telling us that the Ofsted inspectors were on their way. Quite often I saw those inspectors as not supporting schools, but actually punishing them. What will the Secretary of State do to ensure that this new Ofsted inspectorate actually supports schools to improve, in Harlow and across the country?",
+   "name": "Chris Vince",
+   "party": "Lab/Co-op",
+   "seat": "Harlow"
+  },
+  {
+   "who": "Lucy Powell",
+   "member_id": 4263,
+   "type": "Contribution",
+   "text": "My hon. Friend got Harlow in, of course. He speaks from the perspective of when he was, I am sure, an outstanding teacher. To improve school performance, and therefore to begin to really change the lives of the children that those schools serve, we need to ensure that we are supporting and collaborating with schools. Yes, we are holding them to account, but we need to create a much richer picture about what is really happening in our schools so that we can put in the intervention that is necessary, rather than leaving them languishing and stuck, which is what the Conservatives did while branding other schools as good or outstanding. That really did not serve anybody at all.",
+   "name": "Lucy Powell",
+   "role": "The Secretary of State for Education"
+  }
+ ],
+ "fetched": "2026-12-08T17:09:21Z"
+}
