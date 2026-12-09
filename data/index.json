@@ -9795,6 +9795,23 @@
  {
   "date": "2026-12-08",
   "house": "Commons",
+  "section": "WMS",
+  "title": "Education",
+  "parents": [
+   "Written Statements"
+  ],
+  "subtitles": [
+   "School Accountability"
+  ],
+  "ext_id": "34ABFEDB-D34A-4F93-9C6A-76227AD68D20",
+  "file": "data/debates/2026/2026-12-08-Commons-34ABFEDB-D34A-4F93-9C6A-76227AD68D20.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-09T19:24:56Z"
+ },
+ {
+  "date": "2026-12-08",
+  "house": "Commons",
   "section": "Debate",
   "title": "School Accountability",
   "parents": [
@@ -9805,6 +9822,36 @@
   "file": "data/debates/2026/2026-12-08-Commons-DA81651E-12EB-4D4A-BD34-17CAEF228210.json",
   "speakers": 31,
   "contributions": 68,
-  "fetched": "2026-12-08T17:09:21Z"
+  "fetched": "2026-12-09T19:24:55Z"
+ },
+ {
+  "date": "2026-12-09",
+  "house": "Commons",
+  "section": "Debate",
+  "title": "Curriculum Review",
+  "parents": [
+   "Commons Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "153F4988-7342-4F3C-AE19-58758E462B16",
+  "file": "data/debates/2026/2026-12-09-Commons-153F4988-7342-4F3C-AE19-58758E462B16.json",
+  "speakers": 30,
+  "contributions": 121,
+  "fetched": "2026-12-09T19:25:00Z"
+ },
+ {
+  "date": "2026-12-09",
+  "house": "Lords",
+  "section": "Debate",
+  "title": "Schools: SEND Budgets",
+  "parents": [
+   "Lords Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "A43E3F03-4BC5-4898-BCB7-CDB563932DAA",
+  "file": "data/debates/2026/2026-12-09-Lords-A43E3F03-4BC5-4898-BCB7-CDB563932DAA.json",
+  "speakers": 10,
+  "contributions": 20,
+  "fetched": "2026-12-09T19:25:02Z"
  }
 ]
