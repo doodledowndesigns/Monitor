@@ -12,8 +12,8 @@
    "collection": "meta",
    "doc_id": "emerging",
    "file": "data/emerging.json",
-   "sha": "0b1aa4210e59",
-   "bytes": 19200
+   "sha": "2dd3da9f1790",
+   "bytes": 19024
   },
   {
    "collection": "meta",
@@ -40,14 +40,14 @@
    "collection": "meta",
    "doc_id": "citations",
    "file": "data/dash/citations.json",
-   "sha": "9c9d6dafa353",
-   "bytes": 77964
+   "sha": "f11bf201c5ae",
+   "bytes": 78036
   },
   {
    "collection": "meta",
    "doc_id": "parties",
    "file": "data/dash/parties.json",
-   "sha": "ae89707b1b24",
+   "sha": "675669a660aa",
    "bytes": 1694
   },
   {
@@ -68,15 +68,15 @@
    "collection": "meta",
    "doc_id": "profiles-1",
    "file": "data/dash/profiles-1.json",
-   "sha": "efb83790f68c",
-   "bytes": 180423
+   "sha": "f47d72c87c4a",
+   "bytes": 180502
   },
   {
    "collection": "meta",
    "doc_id": "profiles-2",
    "file": "data/dash/profiles-2.json",
-   "sha": "5ec913f39344",
-   "bytes": 180783
+   "sha": "b11e32f0ab2e",
+   "bytes": 180781
   },
   {
    "collection": "meta",
