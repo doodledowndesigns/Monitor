@@ -9886,5 +9886,38 @@
   "speakers": 10,
   "contributions": 20,
   "fetched": "2026-12-11T22:23:01Z"
+ },
+ {
+  "date": "2026-12-14",
+  "house": "Commons",
+  "section": "Petitions",
+  "title": "Education",
+  "parents": [
+   "Petitions",
+   "Observations"
+  ],
+  "subtitles": [
+   "Reedswood Park"
+  ],
+  "ext_id": "5AED43A4-DC65-4580-B2A9-9CB5DE97266E",
+  "file": "data/debates/2026/2026-12-14-Commons-5AED43A4-DC65-4580-B2A9-9CB5DE97266E.json",
+  "speakers": 0,
+  "contributions": 0,
+  "fetched": "2026-12-16T01:30:52Z"
+ },
+ {
+  "date": "2026-12-15",
+  "house": "Lords",
+  "section": "Debate",
+  "title": "School Accountability",
+  "parents": [
+   "Lords Chamber"
+  ],
+  "subtitles": [],
+  "ext_id": "5C6C7C79-9695-41D2-AB3C-D26FDA49A6E2",
+  "file": "data/debates/2026/2026-12-15-Lords-5C6C7C79-9695-41D2-AB3C-D26FDA49A6E2.json",
+  "speakers": 8,
+  "contributions": 13,
+  "fetched": "2026-12-16T01:30:57Z"
  }
 ]
