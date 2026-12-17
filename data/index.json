@@ -9903,7 +9903,7 @@
   "file": "data/debates/2026/2026-12-14-Commons-5AED43A4-DC65-4580-B2A9-9CB5DE97266E.json",
   "speakers": 0,
   "contributions": 0,
-  "fetched": "2026-12-16T16:18:04Z"
+  "fetched": "2026-12-17T11:53:58Z"
  },
  {
   "date": "2026-12-15",
@@ -9918,6 +9918,39 @@
   "file": "data/debates/2026/2026-12-15-Lords-5C6C7C79-9695-41D2-AB3C-D26FDA49A6E2.json",
   "speakers": 8,
   "contributions": 13,
-  "fetched": "2026-12-16T16:18:09Z"
+  "fetched": "2026-12-17T11:54:03Z"
+ },
+ {
+  "date": "2026-12-16",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Education",
+  "parents": [
+   "Written Statements"
+  ],
+  "subtitles": [
+   "School Funding"
+  ],
+  "ext_id": "7AE0C18E-413A-4FEE-AAB1-BD106E9DEF6A",
+  "file": "data/debates/2026/2026-12-16-Commons-7AE0C18E-413A-4FEE-AAB1-BD106E9DEF6A.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-17T11:54:06Z"
+ },
+ {
+  "date": "2026-12-16",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Review of Education in Young Offender Institutions: Government Response",
+  "parents": [
+   "Written Statements",
+   "Justice"
+  ],
+  "subtitles": [],
+  "ext_id": "26121623000020",
+  "file": "data/debates/2026/2026-12-16-Commons-26121623000020.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-17T11:54:07Z"
  }
 ]
