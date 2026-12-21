@@ -9971,6 +9971,22 @@
   "fetched": "2026-12-18T20:00:45Z"
  },
  {
+  "date": "2026-12-16",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "School Funding",
+  "parents": [
+   "Written Statements",
+   "Education"
+  ],
+  "subtitles": [],
+  "ext_id": "26121623000016",
+  "file": "data/debates/2026/2026-12-16-Commons-26121623000016.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-21T13:29:59Z"
+ },
+ {
   "date": "2026-12-17",
   "house": "Commons",
   "section": "WMS",
@@ -9986,6 +10002,22 @@
   "speakers": 1,
   "contributions": 1,
   "fetched": "2026-12-18T20:00:48Z"
+ },
+ {
+  "date": "2026-12-17",
+  "house": "Commons",
+  "section": "WMS",
+  "title": "Teachers’ Pension Scheme",
+  "parents": [
+   "Written Statements",
+   "Education"
+  ],
+  "subtitles": [],
+  "ext_id": "26121729000015",
+  "file": "data/debates/2026/2026-12-17-Commons-26121729000015.json",
+  "speakers": 1,
+  "contributions": 1,
+  "fetched": "2026-12-21T13:30:02Z"
  },
  {
   "date": "2026-12-17",
