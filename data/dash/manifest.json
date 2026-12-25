@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "docs": [
   {
    "collection": "meta",
@@ -12,49 +12,49 @@
    "collection": "meta",
    "doc_id": "emerging",
    "file": "data/emerging.json",
-   "sha": "ca1be6a57781",
-   "bytes": 15400
+   "sha": "b29609e07f04",
+   "bytes": 15126
   },
   {
    "collection": "meta",
    "doc_id": "calendar",
    "file": "data/dash/calendar.json",
-   "sha": "95443efa4edf",
-   "bytes": 3143
+   "sha": "6385063fc1c8",
+   "bytes": 3719
   },
   {
    "collection": "meta",
    "doc_id": "deadlines",
    "file": "data/dash/deadlines.json",
-   "sha": "d275e620b70a",
+   "sha": "1dc760b1e5d2",
    "bytes": 14069
   },
   {
    "collection": "meta",
    "doc_id": "consultations",
    "file": "data/dash/consultations.json",
-   "sha": "41d5b35910dc",
+   "sha": "bf1af82b0262",
    "bytes": 35077
   },
   {
    "collection": "meta",
    "doc_id": "citations",
    "file": "data/dash/citations.json",
-   "sha": "89d86c17a2b8",
+   "sha": "b6c3536850bc",
    "bytes": 78036
   },
   {
    "collection": "meta",
    "doc_id": "parties",
    "file": "data/dash/parties.json",
-   "sha": "9b6d9e1ef92c",
+   "sha": "b06866d03cde",
    "bytes": 1710
   },
   {
    "collection": "meta",
    "doc_id": "bills",
    "file": "data/dash/bills.json",
-   "sha": "34b5ed8e051e",
+   "sha": "4e7a6f0594ed",
    "bytes": 12941
   },
   {
